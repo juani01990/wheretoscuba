@@ -1,0 +1,117 @@
+{
+  "id": "lembeh-strait",
+  "name": "Lembeh Strait",
+  "country": {
+    "es": "Indonesia",
+    "en": "Indonesia"
+  },
+  "region": {
+    "es": "Sulawesi Norte",
+    "en": "North Sulawesi"
+  },
+  "coordinates": [
+    125.2367,
+    1.4567
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 5,
+    "avg": 14,
+    "max": 24
+  },
+  "types": [
+    "muck",
+    "macro",
+    "night"
+  ],
+  "headingDeg": 130,
+  "cameraPreset": {
+    "zoom": 8.2,
+    "pitch": 42,
+    "headingDeg": 130
+  },
+  "summary": {
+    "es": "Capital mundial del muck diving sobre arena volcánica oscura. Hogar de pulpos mimo, peces rana peludos, caballitos pigmeos y criaturas raras de noche y de día.",
+    "en": "The world capital of black-sand muck diving, renowned for mimic octopuses, hairy frogfish, pygmy seahorses, and surreal critters day and night."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "good"
+    },
+    {
+      "month": 2,
+      "rating": "good"
+    },
+    {
+      "month": 3,
+      "rating": "shoulder"
+    },
+    {
+      "month": 4,
+      "rating": "shoulder"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "good"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "peak"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "good"
+    },
+    {
+      "month": 12,
+      "rating": "good"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 18,
+      "depthM": 3.8
+    },
+    {
+      "distancePct": 38,
+      "depthM": 12.9
+    },
+    {
+      "distancePct": 58,
+      "depthM": 24
+    },
+    {
+      "distancePct": 78,
+      "depthM": 14
+    },
+    {
+      "distancePct": 92,
+      "depthM": 5
+    },
+    {
+      "distancePct": 100,
+      "depthM": 2.5
+    }
+  ]
+}

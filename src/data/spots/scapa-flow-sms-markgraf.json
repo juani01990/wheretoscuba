@@ -1,0 +1,115 @@
+{
+  "id": "scapa-flow-sms-markgraf",
+  "name": "SMS Markgraf",
+  "country": {
+    "es": "Reino Unido",
+    "en": "United Kingdom"
+  },
+  "region": {
+    "es": "Scapa Flow, Orcadas",
+    "en": "Scapa Flow, Orkney"
+  },
+  "coordinates": [
+    -3.1653,
+    58.8989
+  ],
+  "minCert": "technical",
+  "depthM": {
+    "min": 28,
+    "avg": 38,
+    "max": 46
+  },
+  "types": [
+    "wreck"
+  ],
+  "headingDeg": 15,
+  "cameraPreset": {
+    "zoom": 8,
+    "pitch": 46,
+    "headingDeg": 15
+  },
+  "summary": {
+    "es": "Acorazado alemán de la Primera Guerra Mundial hundido en 1919 y reposando invertido sobre el fondo de Scapa Flow. Inmersión fría y técnica de gran valor histórico.",
+    "en": "World War I German battleship scuttled in 1919, lying inverted across the Scapa Flow seabed—a cold-water historic wreck ideal for deep/technical divers."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "off"
+    },
+    {
+      "month": 2,
+      "rating": "off"
+    },
+    {
+      "month": 3,
+      "rating": "off"
+    },
+    {
+      "month": 4,
+      "rating": "shoulder"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "shoulder"
+    },
+    {
+      "month": 11,
+      "rating": "off"
+    },
+    {
+      "month": 12,
+      "rating": "off"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 18,
+      "depthM": 28
+    },
+    {
+      "distancePct": 36,
+      "depthM": 31
+    },
+    {
+      "distancePct": 52,
+      "depthM": 38
+    },
+    {
+      "distancePct": 68,
+      "depthM": 46
+    },
+    {
+      "distancePct": 84,
+      "depthM": 40
+    },
+    {
+      "distancePct": 100,
+      "depthM": 30.8
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "revillagigedo-el-boiler",
+  "name": "El Boiler",
+  "country": {
+    "es": "México",
+    "en": "Mexico"
+  },
+  "region": {
+    "es": "Archipiélago de Revillagigedo",
+    "en": "Revillagigedo Archipelago"
+  },
+  "coordinates": [
+    -114.725,
+    19.3125
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 12,
+    "avg": 24,
+    "max": 38
+  },
+  "types": [
+    "pelagic",
+    "pinnacle"
+  ],
+  "headingDeg": -80,
+  "cameraPreset": {
+    "zoom": 7.6,
+    "pitch": 48,
+    "headingDeg": -80
+  },
+  "summary": {
+    "es": "Aguja volcánica sumergida en aguas oceánicas famosa por la interacción cercana con mantas gigantes del Pacífico y el paso de delfines nariz de botella.",
+    "en": "Submerged volcanic spire in the open Pacific famous for close encounters with giant oceanic manta rays and curious bottlenose dolphins."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "shoulder"
+    },
+    {
+      "month": 6,
+      "rating": "off"
+    },
+    {
+      "month": 7,
+      "rating": "off"
+    },
+    {
+      "month": 8,
+      "rating": "off"
+    },
+    {
+      "month": 9,
+      "rating": "off"
+    },
+    {
+      "month": 10,
+      "rating": "shoulder"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 32.3
+    },
+    {
+      "distancePct": 18,
+      "depthM": 38
+    },
+    {
+      "distancePct": 36,
+      "depthM": 24
+    },
+    {
+      "distancePct": 50,
+      "depthM": 12
+    },
+    {
+      "distancePct": 66,
+      "depthM": 22.8
+    },
+    {
+      "distancePct": 82,
+      "depthM": 34.2
+    },
+    {
+      "distancePct": 100,
+      "depthM": 27.4
+    }
+  ]
+}

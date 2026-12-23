@@ -1,0 +1,116 @@
+{
+  "id": "tiger-beach",
+  "name": "Tiger Beach",
+  "country": {
+    "es": "Bahamas",
+    "en": "Bahamas"
+  },
+  "region": {
+    "es": "Gran Bahama",
+    "en": "Grand Bahama"
+  },
+  "coordinates": [
+    -79.1389,
+    26.8667
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 6,
+    "avg": 10,
+    "max": 14
+  },
+  "types": [
+    "pelagic",
+    "drift"
+  ],
+  "headingDeg": -10,
+  "cameraPreset": {
+    "zoom": 7.9,
+    "pitch": 42,
+    "headingDeg": -10
+  },
+  "summary": {
+    "es": "Banco de arena turquesa y poco profundo reconocido mundialmente por encuentros controlados con tiburones tigre, limón y de arrecife.",
+    "en": "Shallow turquoise sandbank world-famous for reliable, clear-water encounters with tiger, lemon, and Caribbean reef sharks."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "good"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "shoulder"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 18,
+      "depthM": 4.5
+    },
+    {
+      "distancePct": 38,
+      "depthM": 9.2
+    },
+    {
+      "distancePct": 58,
+      "depthM": 14
+    },
+    {
+      "distancePct": 78,
+      "depthM": 10
+    },
+    {
+      "distancePct": 92,
+      "depthM": 6
+    },
+    {
+      "distancePct": 100,
+      "depthM": 3
+    }
+  ]
+}

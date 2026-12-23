@@ -1,0 +1,117 @@
+{
+  "id": "malpelo-the-cathedral",
+  "name": "La Catedral",
+  "country": {
+    "es": "Colombia",
+    "en": "Colombia"
+  },
+  "region": {
+    "es": "Isla de Malpelo",
+    "en": "Malpelo Island"
+  },
+  "coordinates": [
+    -81.6111,
+    3.9986
+  ],
+  "minCert": "deep",
+  "depthM": {
+    "min": 18,
+    "avg": 30,
+    "max": 42
+  },
+  "types": [
+    "pelagic",
+    "wall",
+    "pinnacle"
+  ],
+  "headingDeg": 52,
+  "cameraPreset": {
+    "zoom": 7.7,
+    "pitch": 52,
+    "headingDeg": 52
+  },
+  "summary": {
+    "es": "Caverna monumental abierta al océano en el santuario de Malpelo, rodeada por paredes abruptas, bancos de martillos y tiburones sedosos.",
+    "en": "Monumental ocean-facing cavern in Colombia’s Malpelo sanctuary flanked by sheer walls, schooling hammerheads, and silky sharks."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "shoulder"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "good"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 16,
+      "depthM": 11.7
+    },
+    {
+      "distancePct": 30,
+      "depthM": 18
+    },
+    {
+      "distancePct": 46,
+      "depthM": 35.3
+    },
+    {
+      "distancePct": 64,
+      "depthM": 42
+    },
+    {
+      "distancePct": 84,
+      "depthM": 35.4
+    },
+    {
+      "distancePct": 100,
+      "depthM": 37
+    }
+  ]
+}

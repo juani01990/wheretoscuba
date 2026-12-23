@@ -1,0 +1,117 @@
+{
+  "id": "tiputa-pass-rangiroa",
+  "name": "Tiputa Pass",
+  "country": {
+    "es": "Polinesia Francesa",
+    "en": "French Polynesia"
+  },
+  "region": {
+    "es": "Rangiroa, Tuamotu",
+    "en": "Rangiroa, Tuamotu"
+  },
+  "coordinates": [
+    -147.6283,
+    -14.9717
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 10,
+    "avg": 24,
+    "max": 40
+  },
+  "types": [
+    "drift",
+    "pelagic",
+    "wall"
+  ],
+  "headingDeg": 40,
+  "cameraPreset": {
+    "zoom": 7.9,
+    "pitch": 48,
+    "headingDeg": 40
+  },
+  "summary": {
+    "es": "Uno de los canales de deriva más emocionantes del planeta. El flujo oceánico reúne decenas de tiburones grises de arrecife, delfines nariz de botella y grandes rayas.",
+    "en": "One of the planet’s most exhilarating drift passes, where incoming ocean tides assemble walls of gray reef sharks, playful dolphins, and eagle rays."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "good"
+    },
+    {
+      "month": 2,
+      "rating": "good"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "good"
+    },
+    {
+      "month": 8,
+      "rating": "good"
+    },
+    {
+      "month": 9,
+      "rating": "peak"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "good"
+    },
+    {
+      "month": 12,
+      "rating": "good"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 16,
+      "depthM": 6.5
+    },
+    {
+      "distancePct": 30,
+      "depthM": 10
+    },
+    {
+      "distancePct": 46,
+      "depthM": 33.6
+    },
+    {
+      "distancePct": 64,
+      "depthM": 40
+    },
+    {
+      "distancePct": 84,
+      "depthM": 31.2
+    },
+    {
+      "distancePct": 100,
+      "depthM": 35.2
+    }
+  ]
+}

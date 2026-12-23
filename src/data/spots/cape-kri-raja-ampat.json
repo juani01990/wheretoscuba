@@ -1,0 +1,117 @@
+{
+  "id": "cape-kri-raja-ampat",
+  "name": "Cape Kri",
+  "country": {
+    "es": "Indonesia",
+    "en": "Indonesia"
+  },
+  "region": {
+    "es": "Estrecho de Dampier, Raja Ampat",
+    "en": "Dampier Strait, Raja Ampat"
+  },
+  "coordinates": [
+    130.6919,
+    -0.5567
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 8,
+    "avg": 18,
+    "max": 30
+  },
+  "types": [
+    "reef",
+    "drift",
+    "macro"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "good"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "shoulder"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "summary": {
+    "es": "Sitio emblemático de biodiversidad marina récord. La unión de corrientes en la punta alimenta corales exuberantes, mantas, tiburones wobbegong y enormes bancos de peces.",
+    "en": "Legendary biodiversity hotspot holding a record fish-species count on a single dive. Converging currents fuel lush corals, patrolling sharks, wobbegongs, and dense fish schools."
+  },
+  "headingDeg": 95,
+  "cameraPreset": {
+    "zoom": 8,
+    "pitch": 48,
+    "headingDeg": 95
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 18,
+      "depthM": 6
+    },
+    {
+      "distancePct": 36,
+      "depthM": 16.2
+    },
+    {
+      "distancePct": 56,
+      "depthM": 30
+    },
+    {
+      "distancePct": 76,
+      "depthM": 18
+    },
+    {
+      "distancePct": 90,
+      "depthM": 8
+    },
+    {
+      "distancePct": 100,
+      "depthM": 4
+    }
+  ]
+}

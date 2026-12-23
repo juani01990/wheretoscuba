@@ -1,0 +1,117 @@
+{
+  "id": "cousin-island",
+  "name": "Cousin Island",
+  "country": {
+    "es": "Seychelles",
+    "en": "Seychelles"
+  },
+  "region": {
+    "es": "Islas Interiores, Praslin",
+    "en": "Inner Islands, Praslin"
+  },
+  "coordinates": [
+    55.6617,
+    -4.3317
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 8,
+    "avg": 15,
+    "max": 24
+  },
+  "types": [
+    "reef",
+    "pelagic",
+    "macro"
+  ],
+  "headingDeg": -28,
+  "cameraPreset": {
+    "zoom": 8.1,
+    "pitch": 43,
+    "headingDeg": -28
+  },
+  "summary": {
+    "es": "Reserva marina frente a Praslin con aguas claras y arrecifes de granito poco profundos donde abundan tortugas carey, rayas águila, tiburones punta blanca y peces de arrecife.",
+    "en": "Marine reserve off Praslin featuring clear water and shallow granite-reef habitats teeming with hawksbill turtles, eagle rays, whitetip sharks, and schooling reef fish."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "shoulder"
+    },
+    {
+      "month": 2,
+      "rating": "shoulder"
+    },
+    {
+      "month": 3,
+      "rating": "good"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "shoulder"
+    },
+    {
+      "month": 12,
+      "rating": "shoulder"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 18,
+      "depthM": 6
+    },
+    {
+      "distancePct": 38,
+      "depthM": 13.8
+    },
+    {
+      "distancePct": 58,
+      "depthM": 24
+    },
+    {
+      "distancePct": 78,
+      "depthM": 15
+    },
+    {
+      "distancePct": 92,
+      "depthM": 8
+    },
+    {
+      "distancePct": 100,
+      "depthM": 4
+    }
+  ]
+}

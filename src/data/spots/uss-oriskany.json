@@ -1,0 +1,116 @@
+{
+  "id": "uss-oriskany",
+  "name": "USS Oriskany",
+  "country": {
+    "es": "Estados Unidos",
+    "en": "United States"
+  },
+  "region": {
+    "es": "Pensacola, Florida",
+    "en": "Pensacola, Florida"
+  },
+  "coordinates": [
+    -87.0067,
+    30.0419
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 21,
+    "avg": 34,
+    "max": 45
+  },
+  "types": [
+    "wreck",
+    "drift"
+  ],
+  "headingDeg": 118,
+  "cameraPreset": {
+    "zoom": 8,
+    "pitch": 48,
+    "headingDeg": 118
+  },
+  "summary": {
+    "es": "El mayor arrecife artificial hundido intencionalmente: un portaaviones de 270 metros cuya superestructura recibe pelágicos, barracudas y grandes meros.",
+    "en": "The world’s largest intentionally sunk artificial reef: a 270-meter aircraft carrier whose massive island attracts barracuda, amberjack, and reef sharks."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "off"
+    },
+    {
+      "month": 2,
+      "rating": "off"
+    },
+    {
+      "month": 3,
+      "rating": "shoulder"
+    },
+    {
+      "month": 4,
+      "rating": "shoulder"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "peak"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "shoulder"
+    },
+    {
+      "month": 12,
+      "rating": "off"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 18,
+      "depthM": 21
+    },
+    {
+      "distancePct": 36,
+      "depthM": 24
+    },
+    {
+      "distancePct": 52,
+      "depthM": 34
+    },
+    {
+      "distancePct": 68,
+      "depthM": 45
+    },
+    {
+      "distancePct": 84,
+      "depthM": 36.8
+    },
+    {
+      "distancePct": 100,
+      "depthM": 23.1
+    }
+  ]
+}

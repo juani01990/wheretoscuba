@@ -1,0 +1,117 @@
+{
+  "id": "yonaguni-monument",
+  "name": "Yonaguni Monument",
+  "country": {
+    "es": "Japón",
+    "en": "Japan"
+  },
+  "region": {
+    "es": "Islas Yaeyama, Okinawa",
+    "en": "Yaeyama Islands, Okinawa"
+  },
+  "coordinates": [
+    123.0128,
+    24.4328
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 12,
+    "avg": 20,
+    "max": 30
+  },
+  "types": [
+    "wall",
+    "drift",
+    "pelagic"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "good"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "shoulder"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "summary": {
+    "es": "Imponente formación rocosa escalonada bajo el mar con terrazas y paredes rectas. Suele presentar corrientes fuertes y en invierno destaca por los avistamientos de tiburones martillo.",
+    "en": "Dramatic stepped underwater sandstone formation with flat terraces and sharp angles. Often swept by strong currents and famous in winter for schooling hammerhead sharks."
+  },
+  "headingDeg": 162,
+  "cameraPreset": {
+    "zoom": 8,
+    "pitch": 50,
+    "headingDeg": 162
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 18,
+      "depthM": 12
+    },
+    {
+      "distancePct": 32,
+      "depthM": 12
+    },
+    {
+      "distancePct": 48,
+      "depthM": 20
+    },
+    {
+      "distancePct": 64,
+      "depthM": 20
+    },
+    {
+      "distancePct": 80,
+      "depthM": 30
+    },
+    {
+      "distancePct": 100,
+      "depthM": 30
+    }
+  ]
+}

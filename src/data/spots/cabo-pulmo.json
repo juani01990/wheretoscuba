@@ -1,0 +1,116 @@
+{
+  "id": "cabo-pulmo",
+  "name": "Cabo Pulmo",
+  "country": {
+    "es": "México",
+    "en": "Mexico"
+  },
+  "region": {
+    "es": "Mar de Cortés, Baja California Sur",
+    "en": "Sea of Cortez, Baja California Sur"
+  },
+  "coordinates": [
+    -109.4239,
+    23.4381
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 8,
+    "avg": 15,
+    "max": 24
+  },
+  "types": [
+    "reef",
+    "pelagic"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "shoulder"
+    },
+    {
+      "month": 2,
+      "rating": "shoulder"
+    },
+    {
+      "month": 3,
+      "rating": "good"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "shoulder"
+    },
+    {
+      "month": 6,
+      "rating": "shoulder"
+    },
+    {
+      "month": 7,
+      "rating": "good"
+    },
+    {
+      "month": 8,
+      "rating": "good"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "summary": {
+    "es": "Reserva marina ejemplar que alberga el único arrecife de coral duro del Mar de Cortés. Famoso por sus gigantescos bancos de jureles y avistamientos de tiburones toro.",
+    "en": "Celebrated marine reserve protecting the Sea of Cortez's only hard coral reef. Famous for massive baitball tornadoes of jacks and seasonal bull shark encounters."
+  },
+  "headingDeg": -25,
+  "cameraPreset": {
+    "zoom": 7.6,
+    "pitch": 44,
+    "headingDeg": -25
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 18,
+      "depthM": 6
+    },
+    {
+      "distancePct": 36,
+      "depthM": 13.5
+    },
+    {
+      "distancePct": 56,
+      "depthM": 24
+    },
+    {
+      "distancePct": 76,
+      "depthM": 15
+    },
+    {
+      "distancePct": 90,
+      "depthM": 8
+    },
+    {
+      "distancePct": 100,
+      "depthM": 4
+    }
+  ]
+}

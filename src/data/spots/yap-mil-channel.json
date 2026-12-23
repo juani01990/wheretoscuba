@@ -1,0 +1,116 @@
+{
+  "id": "yap-mil-channel",
+  "name": "Mi’l Channel",
+  "country": {
+    "es": "Micronesia",
+    "en": "Micronesia"
+  },
+  "region": {
+    "es": "Isla de Yap",
+    "en": "Yap Island"
+  },
+  "coordinates": [
+    138.075,
+    9.5417
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 8,
+    "avg": 16,
+    "max": 25
+  },
+  "types": [
+    "pelagic",
+    "drift"
+  ],
+  "headingDeg": -75,
+  "cameraPreset": {
+    "zoom": 8,
+    "pitch": 44,
+    "headingDeg": -75
+  },
+  "summary": {
+    "es": "Canal somero de Yap famoso por sus estaciones de limpieza donde las mantas de arrecife planean con calma frente a los buceadores sobre el fondo arenoso.",
+    "en": "Shallow Yap lagoon channel famous for tranquil cleaning stations where resident reef manta rays glide gracefully overhead."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "shoulder"
+    },
+    {
+      "month": 6,
+      "rating": "shoulder"
+    },
+    {
+      "month": 7,
+      "rating": "good"
+    },
+    {
+      "month": 8,
+      "rating": "good"
+    },
+    {
+      "month": 9,
+      "rating": "shoulder"
+    },
+    {
+      "month": 10,
+      "rating": "shoulder"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 18,
+      "depthM": 6
+    },
+    {
+      "distancePct": 38,
+      "depthM": 14.7
+    },
+    {
+      "distancePct": 58,
+      "depthM": 25
+    },
+    {
+      "distancePct": 78,
+      "depthM": 16
+    },
+    {
+      "distancePct": 92,
+      "depthM": 8
+    },
+    {
+      "distancePct": 100,
+      "depthM": 4
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "chuuk-fujikawa-maru",
+  "name": "Fujikawa Maru",
+  "country": {
+    "es": "Micronesia",
+    "en": "Micronesia"
+  },
+  "region": {
+    "es": "Laguna de Chuuk (Truk)",
+    "en": "Chuuk (Truk) Lagoon"
+  },
+  "coordinates": [
+    151.8833,
+    7.3458
+  ],
+  "minCert": "deep",
+  "depthM": {
+    "min": 10,
+    "avg": 24,
+    "max": 35
+  },
+  "types": [
+    "wreck"
+  ],
+  "headingDeg": 95,
+  "cameraPreset": {
+    "zoom": 8,
+    "pitch": 46,
+    "headingDeg": 95
+  },
+  "summary": {
+    "es": "Uno de los pecios más fotogénicos de Chuuk Lagoon: en sus bodegas reposan aviones Zero de la Segunda Guerra Mundial cubiertos de esponjas y corales blandos.",
+    "en": "One of Chuuk Lagoon’s most photogenic wrecks, holding remarkably preserved WWII Zero aircraft inside coral-encrusted cargo holds."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "good"
+    },
+    {
+      "month": 7,
+      "rating": "good"
+    },
+    {
+      "month": 8,
+      "rating": "good"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 18,
+      "depthM": 10
+    },
+    {
+      "distancePct": 36,
+      "depthM": 13
+    },
+    {
+      "distancePct": 52,
+      "depthM": 24
+    },
+    {
+      "distancePct": 68,
+      "depthM": 35
+    },
+    {
+      "distancePct": 84,
+      "depthM": 26.8
+    },
+    {
+      "distancePct": 100,
+      "depthM": 11
+    }
+  ]
+}

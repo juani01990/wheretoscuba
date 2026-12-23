@@ -1,0 +1,116 @@
+{
+  "id": "silfra-fissure",
+  "name": "Silfra Fissure",
+  "country": {
+    "es": "Islandia",
+    "en": "Iceland"
+  },
+  "region": {
+    "es": "Parque Nacional Þingvellir",
+    "en": "Þingvellir National Park"
+  },
+  "coordinates": [
+    -21.1169,
+    64.2558
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 3,
+    "avg": 10,
+    "max": 18
+  },
+  "types": [
+    "wall",
+    "cavern_cenote"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "off"
+    },
+    {
+      "month": 2,
+      "rating": "off"
+    },
+    {
+      "month": 3,
+      "rating": "good"
+    },
+    {
+      "month": 4,
+      "rating": "shoulder"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "shoulder"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "off"
+    },
+    {
+      "month": 12,
+      "rating": "off"
+    }
+  ],
+  "summary": {
+    "es": "Grieta tectónica entre las placas euroasiática y norteamericana llena de agua glaciar filtrada durante décadas. Ofrece visibilidad excepcional de hasta 100 metros en agua fría.",
+    "en": "Tectonic fissure between the Eurasian and North American plates filled with glacial meltwater filtered through lava rock. Famous for up to 100-meter visibility in frigid water."
+  },
+  "headingDeg": 12,
+  "cameraPreset": {
+    "zoom": 8.4,
+    "pitch": 44,
+    "headingDeg": 12
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 18,
+      "depthM": 2.3
+    },
+    {
+      "distancePct": 36,
+      "depthM": 9
+    },
+    {
+      "distancePct": 56,
+      "depthM": 18
+    },
+    {
+      "distancePct": 76,
+      "depthM": 10
+    },
+    {
+      "distancePct": 90,
+      "depthM": 3
+    },
+    {
+      "distancePct": 100,
+      "depthM": 1.5
+    }
+  ]
+}

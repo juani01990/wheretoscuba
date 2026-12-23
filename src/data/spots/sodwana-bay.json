@@ -1,0 +1,117 @@
+{
+  "id": "sodwana-bay",
+  "name": "Sodwana Bay",
+  "country": {
+    "es": "Sudáfrica",
+    "en": "South Africa"
+  },
+  "region": {
+    "es": "Parque iSimangaliso, KwaZulu-Natal",
+    "en": "iSimangaliso Park, KwaZulu-Natal"
+  },
+  "coordinates": [
+    32.6833,
+    -27.5333
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 10,
+    "avg": 20,
+    "max": 30
+  },
+  "types": [
+    "reef",
+    "pelagic",
+    "drift"
+  ],
+  "headingDeg": 42,
+  "cameraPreset": {
+    "zoom": 7.9,
+    "pitch": 44,
+    "headingDeg": 42
+  },
+  "summary": {
+    "es": "Arrecifes coralinos subtropicales dentro del área marina protegida de iSimangaliso, famosos por sus mantas, tiburones de arrecife, tortugas y rica diversidad de peces.",
+    "en": "Subtropical coral reefs inside iSimangaliso Marine Protected Area, celebrated for manta rays, reef sharks, sea turtles, and remarkable fish diversity."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "good"
+    },
+    {
+      "month": 2,
+      "rating": "good"
+    },
+    {
+      "month": 3,
+      "rating": "good"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "good"
+    },
+    {
+      "month": 12,
+      "rating": "good"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 18,
+      "depthM": 7.5
+    },
+    {
+      "distancePct": 38,
+      "depthM": 18.4
+    },
+    {
+      "distancePct": 58,
+      "depthM": 30
+    },
+    {
+      "distancePct": 78,
+      "depthM": 20
+    },
+    {
+      "distancePct": 92,
+      "depthM": 10
+    },
+    {
+      "distancePct": 100,
+      "depthM": 5
+    }
+  ]
+}

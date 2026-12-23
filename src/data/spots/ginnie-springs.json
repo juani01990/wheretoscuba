@@ -1,0 +1,116 @@
+{
+  "id": "ginnie-springs",
+  "name": "Ginnie Springs",
+  "country": {
+    "es": "Estados Unidos",
+    "en": "United States"
+  },
+  "region": {
+    "es": "High Springs, Florida",
+    "en": "High Springs, Florida"
+  },
+  "coordinates": [
+    -82.7001,
+    29.8364
+  ],
+  "minCert": "cave_full",
+  "depthM": {
+    "min": 9,
+    "avg": 18,
+    "max": 30
+  },
+  "types": [
+    "cave",
+    "cavern_cenote"
+  ],
+  "headingDeg": -30,
+  "cameraPreset": {
+    "zoom": 8.4,
+    "pitch": 42,
+    "headingDeg": -30
+  },
+  "summary": {
+    "es": "Famoso sistema de manantiales y cuevas de agua dulce a temperatura constante todo el año, con alto caudal y galerías de piedra caliza esculpida.",
+    "en": "Renowned freshwater spring and cave system offering year-round constant temperatures, lively outflow currents, and sculpted limestone corridors."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "good"
+    },
+    {
+      "month": 2,
+      "rating": "good"
+    },
+    {
+      "month": 3,
+      "rating": "good"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "peak"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "good"
+    },
+    {
+      "month": 12,
+      "rating": "good"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 16,
+      "depthM": 9
+    },
+    {
+      "distancePct": 35,
+      "depthM": 18
+    },
+    {
+      "distancePct": 55,
+      "depthM": 30
+    },
+    {
+      "distancePct": 75,
+      "depthM": 18
+    },
+    {
+      "distancePct": 90,
+      "depthM": 7.2
+    },
+    {
+      "distancePct": 100,
+      "depthM": 0
+    }
+  ]
+}

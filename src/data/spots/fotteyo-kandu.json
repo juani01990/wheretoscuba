@@ -1,0 +1,117 @@
+{
+  "id": "fotteyo-kandu",
+  "name": "Fotteyo Kandu",
+  "country": {
+    "es": "Maldivas",
+    "en": "Maldives"
+  },
+  "region": {
+    "es": "Atolón Vaavu",
+    "en": "Vaavu Atoll"
+  },
+  "coordinates": [
+    73.7667,
+    3.45
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 12,
+    "avg": 24,
+    "max": 38
+  },
+  "types": [
+    "drift",
+    "wall",
+    "pelagic"
+  ],
+  "headingDeg": 70,
+  "cameraPreset": {
+    "zoom": 8,
+    "pitch": 48,
+    "headingDeg": 70
+  },
+  "summary": {
+    "es": "Canal de entrada dinámico lleno de arcos y corales blandos amarillos. Con corriente entrante atrae tiburones, rayas águila y grandes bancos de peces arrecifales.",
+    "en": "Dynamic channel dive packed with swim-through arches and golden soft corals. Incoming tides draw reef sharks, eagle rays, and massive fish schools."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "good"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "shoulder"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 16,
+      "depthM": 7.8
+    },
+    {
+      "distancePct": 30,
+      "depthM": 12
+    },
+    {
+      "distancePct": 46,
+      "depthM": 31.9
+    },
+    {
+      "distancePct": 64,
+      "depthM": 38
+    },
+    {
+      "distancePct": 84,
+      "depthM": 30.3
+    },
+    {
+      "distancePct": 100,
+      "depthM": 33.4
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "roatan-marys-place",
+  "name": "Mary's Place",
+  "country": {
+    "es": "Honduras",
+    "en": "Honduras"
+  },
+  "region": {
+    "es": "Roatán, Islas de la Bahía",
+    "en": "Roatan, Bay Islands"
+  },
+  "coordinates": [
+    -86.5653,
+    16.3106
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 10,
+    "avg": 22,
+    "max": 35
+  },
+  "types": [
+    "wall",
+    "reef"
+  ],
+  "headingDeg": 15,
+  "cameraPreset": {
+    "zoom": 8.2,
+    "pitch": 46,
+    "headingDeg": 15
+  },
+  "summary": {
+    "es": "Espectacular red de grietas volcánicas verticales cubiertas de coral negro y esponjas tubo que descienden por la pared sur de Roatán.",
+    "en": "Dramatic network of narrow volcanic fissures lined with black coral and tube sponges cutting straight down Roatan’s south wall."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "good"
+    },
+    {
+      "month": 2,
+      "rating": "good"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "good"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "shoulder"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 16,
+      "depthM": 6.5
+    },
+    {
+      "distancePct": 30,
+      "depthM": 10
+    },
+    {
+      "distancePct": 46,
+      "depthM": 29.4
+    },
+    {
+      "distancePct": 64,
+      "depthM": 35
+    },
+    {
+      "distancePct": 84,
+      "depthM": 27.9
+    },
+    {
+      "distancePct": 100,
+      "depthM": 30.8
+    }
+  ]
+}

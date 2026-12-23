@@ -1,0 +1,14 @@
+{
+  "regions": [
+    { "id": "caribbean-mesoamerica", "es": "Caribe y Mesoamérica", "en": "Caribbean & Mesoamerica" },
+    { "id": "north-america", "es": "Norteamérica", "en": "North America" },
+    { "id": "south-america-eastern-pacific", "es": "Sudamérica y Pacífico Oriental", "en": "South America & Eastern Pacific" },
+    { "id": "atlantic-europe", "es": "Atlántico Norte y Europa", "en": "North Atlantic & Europe" },
+    { "id": "mediterranean", "es": "Mar Mediterráneo", "en": "Mediterranean Sea" },
+    { "id": "red-sea", "es": "Mar Rojo", "en": "Red Sea" },
+    { "id": "indian-ocean", "es": "Océano Índico", "en": "Indian Ocean" },
+    { "id": "coral-triangle", "es": "Triángulo de Coral", "en": "Coral Triangle" },
+    { "id": "asia-pacific", "es": "Asia-Pacífico", "en": "Asia-Pacific" },
+    { "id": "micronesia-oceania", "es": "Micronesia y Oceanía", "en": "Micronesia & Oceania" }
+  ]
+}

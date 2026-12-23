@@ -1,0 +1,117 @@
+{
+  "id": "daedalus-reef",
+  "name": "Daedalus Reef",
+  "country": {
+    "es": "Egipto",
+    "en": "Egypt"
+  },
+  "region": {
+    "es": "Mar Rojo Sur",
+    "en": "Southern Red Sea"
+  },
+  "coordinates": [
+    35.8569,
+    24.9233
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 12,
+    "avg": 25,
+    "max": 40
+  },
+  "types": [
+    "wall",
+    "pelagic",
+    "pinnacle"
+  ],
+  "headingDeg": 90,
+  "cameraPreset": {
+    "zoom": 7.8,
+    "pitch": 48,
+    "headingDeg": 90
+  },
+  "summary": {
+    "es": "Arrecife remoto coronado por un faro en pleno Mar Rojo. Famoso por sus mesetas coralinas donde se congregan tiburones martillo en verano y otoño.",
+    "en": "Remote lighthouse-crowned Red Sea reef prized for expansive coral walls and summer-to-autumn schooling scalloped hammerhead sharks."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "shoulder"
+    },
+    {
+      "month": 2,
+      "rating": "shoulder"
+    },
+    {
+      "month": 3,
+      "rating": "good"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "shoulder"
+    },
+    {
+      "month": 12,
+      "rating": "shoulder"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 16,
+      "depthM": 7.8
+    },
+    {
+      "distancePct": 30,
+      "depthM": 12
+    },
+    {
+      "distancePct": 46,
+      "depthM": 33.6
+    },
+    {
+      "distancePct": 64,
+      "depthM": 40
+    },
+    {
+      "distancePct": 84,
+      "depthM": 31.8
+    },
+    {
+      "distancePct": 100,
+      "depthM": 35.2
+    }
+  ]
+}

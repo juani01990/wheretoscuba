@@ -1,0 +1,231 @@
+{
+  "id": "great-blue-hole",
+  "name": "Great Blue Hole",
+  "country": {
+    "es": "Belice",
+    "en": "Belize"
+  },
+  "region": {
+    "es": "Atolón Lighthouse Reef",
+    "en": "Lighthouse Reef Atoll"
+  },
+  "coordinates": [
+    -87.5346,
+    17.3161
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 12,
+    "avg": 30,
+    "max": 40
+  },
+  "types": [
+    "wall",
+    "cavern_cenote"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "good"
+    },
+    {
+      "month": 2,
+      "rating": "good"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "good"
+    },
+    {
+      "month": 7,
+      "rating": "good"
+    },
+    {
+      "month": 8,
+      "rating": "shoulder"
+    },
+    {
+      "month": 9,
+      "rating": "off"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "good"
+    },
+    {
+      "month": 12,
+      "rating": "good"
+    }
+  ],
+  "summary": {
+    "es": "Icónica sima marina circular de agua azul profundo rodeada por un anillo de coral. El descenso clásico bordea paredes verticales y estalactitas sumergidas a partir de los 30 metros.",
+    "en": "Iconic circular marine sinkhole surrounded by a shallow coral rim. The classic dive descends along vertical limestone walls past massive submerged stalactites below 30 meters."
+  },
+  "headingDeg": 28,
+  "cameraPreset": {
+    "zoom": 7.5,
+    "pitch": 48,
+    "headingDeg": 28
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 14,
+      "depthM": 7.8
+    },
+    {
+      "distancePct": 26,
+      "depthM": 12
+    },
+    {
+      "distancePct": 40,
+      "depthM": 34
+    },
+    {
+      "distancePct": 55,
+      "depthM": 40
+    },
+    {
+      "distancePct": 72,
+      "depthM": 34.5
+    },
+    {
+      "distancePct": 86,
+      "depthM": 12
+    },
+    {
+      "distancePct": 100,
+      "depthM": 5.4
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "boat"
+  ],
+  "nearestChamberKm": 95,
+  "bestFor": [
+    "photographers",
+    "shark_seekers",
+    "liveaboard_fans"
+  ],
+  "pros": {
+    "es": [
+      "Geología marina única en el mundo con estalactitas sumergidas a 30–40 m.",
+      "Excelente combinación en la misma salida con dos inmersiones en arrecifes del atolón Lighthouse Reef.",
+      "Visibilidad habitualmente muy alta y poca corriente dentro de la sima."
+    ],
+    "en": [
+      "One-of-a-kind marine geology featuring massive submerged stalactites at 30–40 m.",
+      "Trips typically pair the sinkhole with two vibrant reef dives on Lighthouse Reef Atoll.",
+      "Usually very high visibility with minimal current inside the sinkhole."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Tiempo de fondo corto (alrededor de 8–10 minutos a máxima profundidad por límites recreativos).",
+      "Navegación larga desde Ciudad de Belice o Caye Caulker (2 a 3 horas por trayecto).",
+      "Costo elevado por tasas del parque marino y combustible."
+    ],
+    "en": [
+      "Short bottom time (roughly 8–10 minutes at max depth within recreational limits).",
+      "Long boat ride from Belize City or Caye Caulker (2 to 3 hours each way).",
+      "Higher trip cost due to marine park fees and fuel distance."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "caribbean-reef-shark",
+      "name": {
+        "es": "Tiburón de arrecife del Caribe",
+        "en": "Caribbean reef shark"
+      },
+      "category": "shark",
+      "probability": "high",
+      "bestMonths": [
+        3,
+        4,
+        5,
+        6,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "midnight-parrotfish",
+      "name": {
+        "es": "Pez loro de medianoche",
+        "en": "Midnight parrotfish"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "hawksbill-turtle",
+      "name": {
+        "es": "Tortuga carey",
+        "en": "Hawksbill turtle"
+      },
+      "category": "turtle",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Belize City (BZE)",
+    "transferTime": {
+      "es": "2–3 h en lancha desde Ambergris Caye o Caye Caulker",
+      "en": "2–3 hr boat ride from Ambergris Caye or Caye Caulker"
+    },
+    "typicalDiveDurationMin": 35,
+    "surfaceIntervalNote": {
+      "es": "Almuerzo y descanso en Half Moon Caye entre inmersiones.",
+      "en": "Lunch and surface interval on Half Moon Caye between dives."
+    },
+    "nonDiverActivities": {
+      "es": "Snorkel en los arrecifes del atolón y avistamiento de aves en Half Moon Caye.",
+      "en": "Snorkeling the atoll reefs and birdwatching at Half Moon Caye."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 280,
+      "max": 390,
+      "unit": "per_day",
+      "note": {
+        "es": "Orientativo para excursión de 3 inmersiones (tasas del parque aparte según operador).",
+        "en": "Indicative for a 3-dive day trip (park fees vary by operator)."
+      }
+    },
+    "bookingTip": {
+      "es": "Conviene confirmar el clima con 48 h de antelación; las salidas se suspenden si hay mar picado.",
+      "en": "Confirm sea conditions 48 h ahead; operators cancel crossings during strong swells."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Belize",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/belize/",
+        "verifiedAt": "2026-12-22",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

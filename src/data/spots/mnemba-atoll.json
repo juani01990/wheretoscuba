@@ -1,0 +1,117 @@
+{
+  "id": "mnemba-atoll",
+  "name": "Mnemba Atoll",
+  "country": {
+    "es": "Tanzania",
+    "en": "Tanzania"
+  },
+  "region": {
+    "es": "Zanzíbar",
+    "en": "Zanzibar"
+  },
+  "coordinates": [
+    39.3833,
+    -5.8167
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 6,
+    "avg": 15,
+    "max": 28
+  },
+  "types": [
+    "reef",
+    "macro",
+    "drift"
+  ],
+  "headingDeg": 65,
+  "cameraPreset": {
+    "zoom": 8.1,
+    "pitch": 42,
+    "headingDeg": 65
+  },
+  "summary": {
+    "es": "Atolón coralino frente al noreste de Zanzíbar con aguas cálidas y tranquilas, jardines de coral poblados de peces hoja, tortugas verdes y delfines frecuentes.",
+    "en": "Scenic coral atoll off northeast Zanzibar featuring warm calm slopes, leaf scorpionfish, green turtles, and regular passing dolphin pods."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "good"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "shoulder"
+    },
+    {
+      "month": 6,
+      "rating": "shoulder"
+    },
+    {
+      "month": 7,
+      "rating": "good"
+    },
+    {
+      "month": 8,
+      "rating": "good"
+    },
+    {
+      "month": 9,
+      "rating": "peak"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 18,
+      "depthM": 4.5
+    },
+    {
+      "distancePct": 38,
+      "depthM": 13.8
+    },
+    {
+      "distancePct": 58,
+      "depthM": 28
+    },
+    {
+      "distancePct": 78,
+      "depthM": 15
+    },
+    {
+      "distancePct": 92,
+      "depthM": 6
+    },
+    {
+      "distancePct": 100,
+      "depthM": 3
+    }
+  ]
+}

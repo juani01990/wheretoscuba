@@ -1,0 +1,200 @@
+{
+  "id": "cenote-dos-ojos",
+  "name": "Cenote Dos Ojos",
+  "country": {
+    "es": "México",
+    "en": "Mexico"
+  },
+  "region": {
+    "es": "Riviera Maya, Quintana Roo",
+    "en": "Riviera Maya, Quintana Roo"
+  },
+  "coordinates": [
+    -87.3911,
+    20.3247
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 4,
+    "avg": 7,
+    "max": 10
+  },
+  "types": [
+    "cavern_cenote"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "shoulder"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "good"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "summary": {
+    "es": "Sistema de cavernas inundadas de agua dulce cristalina con visibilidad superior a 50 metros. Haces de luz natural atraviesan la selva e iluminan espeleotemas milenarios.",
+    "en": "Crystal-clear freshwater flooded cavern system offering visibility over 50 meters. Beams of sunlight pierce through jungle openings to illuminate ancient speleothems."
+  },
+  "headingDeg": -15,
+  "cameraPreset": {
+    "zoom": 8.5,
+    "pitch": 42,
+    "headingDeg": -15
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 18,
+      "depthM": 4
+    },
+    {
+      "distancePct": 36,
+      "depthM": 7
+    },
+    {
+      "distancePct": 56,
+      "depthM": 10
+    },
+    {
+      "distancePct": 74,
+      "depthM": 7.9
+    },
+    {
+      "distancePct": 88,
+      "depthM": 3.6
+    },
+    {
+      "distancePct": 100,
+      "depthM": 0
+    }
+  ],
+  "current": "none",
+  "entryTypes": [
+    "walk"
+  ],
+  "nearestChamberKm": 65,
+  "bestFor": [
+    "beginners",
+    "photographers",
+    "families"
+  ],
+  "pros": {
+    "es": [
+      "Agua dulce cristalina con visibilidad extraordinaria (>50 m) durante todo el año.",
+      "Temperatura constante (~24–25 °C) sin oleaje ni corrientes.",
+      "Haces de luz natural ideales para fotografía gran angular."
+    ],
+    "en": [
+      "Crystal-clear freshwater with remarkable visibility (>50 m) year-round.",
+      "Constant temperature (~24–25 °C) with zero waves or currents.",
+      "Dramatic natural sunlight beams ideal for wide-angle photography."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Muy concurrido entre las 10:00 y las 14:00 en temporada alta.",
+      "No hay fauna marina colorida (es entorno de caverna de agua dulce).",
+      "Requiere control básico de flotabilidad para no levantar sedimento."
+    ],
+    "en": [
+      "Can get busy between 10:00 AM and 2:00 PM in peak season.",
+      "Little marine wildlife compared to coastal coral reefs.",
+      "Requires careful buoyancy to avoid stirring up fine limestone silt."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "cave-molly",
+      "name": {
+        "es": "Peces molly y tetras de caverna",
+        "en": "Cave mollies & tetras"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Tulum (TQO) / Cancún (CUN)",
+    "transferTime": {
+      "es": "25 min por ruta desde Tulum o 1 h desde Playa del Carmen",
+      "en": "25 min drive from Tulum or 1 hr from Playa del Carmen"
+    },
+    "typicalDiveDurationMin": 45,
+    "surfaceIntervalNote": {
+      "es": "Descanso a la sombra junto a las plataformas de madera en plena selva.",
+      "en": "Shaded surface interval by the wooden jungle platforms."
+    },
+    "nonDiverActivities": {
+      "es": "Snorkel guiado en la zona abierta, nado y recorrido por senderos de selva.",
+      "en": "Guided snorkeling in the open pool, swimming, and jungle trails."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 130,
+      "max": 195,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo con guía certificado de caverna, linternas y entrada.",
+        "en": "Indicative including certified cavern guide, lights, and entrance fee."
+      }
+    },
+    "bookingTip": {
+      "es": "Salir temprano (primer turno) evita grupos grandes y ofrece la mejor entrada de luz.",
+      "en": "Book the earliest morning slot to avoid crowds and catch crisp angled sunbeams."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Tulum",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/tulum/",
+        "verifiedAt": "2026-12-22",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

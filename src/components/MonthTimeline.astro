@@ -1,0 +1,54 @@
+---
+interface Props {
+  inline?: boolean;
+}
+
+const { inline = false } = Astro.props;
+
+const MONTHS = [
+  { value: 1, short: 'Ene', full: 'Enero' },
+  { value: 2, short: 'Feb', full: 'Febrero' },
+  { value: 3, short: 'Mar', full: 'Marzo' },
+  { value: 4, short: 'Abr', full: 'Abril' },
+  { value: 5, short: 'May', full: 'Mayo' },
+  { value: 6, short: 'Jun', full: 'Junio' },
+  { value: 7, short: 'Jul', full: 'Julio' },
+  { value: 8, short: 'Ago', full: 'Agosto' },
+  { value: 9, short: 'Sep', full: 'Septiembre' },
+  { value: 10, short: 'Oct', full: 'Octubre' },
+  { value: 11, short: 'Nov', full: 'Noviembre' },
+  { value: 12, short: 'Dic', full: 'Diciembre' },
+];
+---
+
+<nav
+  class:list={['month-timeline', inline && 'month-timeline--inline']}
+  data-month-nav
+  data-month-inline={inline ? 'true' : undefined}
+  aria-label="Filtro por mes"
+>
+  <div class="month-timeline__track" data-month-group role="group" aria-label="Mes del año">
+    <button
+      type="button"
+      class="month-btn month-btn--all is-active"
+      data-filter-month=""
+      aria-pressed="true"
+    >
+      <span data-month-all>Todo el año</span>
+    </button>
+
+    {MONTHS.map((m) => (
+      <button
+        type="button"
+        class="month-btn"
+        data-filter-month={m.value}
+        aria-pressed="false"
+        aria-label={m.full}
+        title={m.full}
+      >
+        <span data-month-short={m.value}>{m.short}</span>
+      </button>
+    ))}
+  </div>
+
+</nav>

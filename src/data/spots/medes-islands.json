@@ -1,0 +1,116 @@
+{
+  "id": "medes-islands",
+  "name": "Islas Medas",
+  "country": {
+    "es": "España",
+    "en": "Spain"
+  },
+  "region": {
+    "es": "Costa Brava, Girona",
+    "en": "Costa Brava, Girona"
+  },
+  "coordinates": [
+    3.225,
+    42.0467
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 8,
+    "avg": 18,
+    "max": 30
+  },
+  "types": [
+    "reef",
+    "pinnacle"
+  ],
+  "headingDeg": 120,
+  "cameraPreset": {
+    "zoom": 8.2,
+    "pitch": 44,
+    "headingDeg": 120
+  },
+  "summary": {
+    "es": "Reserva marina protegida en el Mediterráneo famosa por sus enormes meros residentes, túneles de roca, bancos de barracudas y gorgonias rojas.",
+    "en": "Protected Mediterranean marine reserve known for fearless resident dusky groupers, scenic rock tunnels, schooling barracuda, and red gorgonians."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "off"
+    },
+    {
+      "month": 2,
+      "rating": "off"
+    },
+    {
+      "month": 3,
+      "rating": "shoulder"
+    },
+    {
+      "month": 4,
+      "rating": "shoulder"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "peak"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "shoulder"
+    },
+    {
+      "month": 12,
+      "rating": "off"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 25.5
+    },
+    {
+      "distancePct": 18,
+      "depthM": 30
+    },
+    {
+      "distancePct": 36,
+      "depthM": 18
+    },
+    {
+      "distancePct": 50,
+      "depthM": 8
+    },
+    {
+      "distancePct": 66,
+      "depthM": 17.1
+    },
+    {
+      "distancePct": 82,
+      "depthM": 27
+    },
+    {
+      "distancePct": 100,
+      "depthM": 21.6
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "cenote-angelita",
+  "name": "Cenote Angelita",
+  "country": {
+    "es": "México",
+    "en": "Mexico"
+  },
+  "region": {
+    "es": "Tulum, Quintana Roo",
+    "en": "Tulum, Quintana Roo"
+  },
+  "coordinates": [
+    -87.5772,
+    20.1375
+  ],
+  "minCert": "deep",
+  "depthM": {
+    "min": 15,
+    "avg": 30,
+    "max": 40
+  },
+  "types": [
+    "cavern_cenote",
+    "wall"
+  ],
+  "headingDeg": -22,
+  "cameraPreset": {
+    "zoom": 8.5,
+    "pitch": 44,
+    "headingDeg": -22
+  },
+  "summary": {
+    "es": "Sima circular en la selva con una surrealista nube de sulfuro de hidrógeno cerca de los 30 metros que separa agua dulce y salada alrededor de una isla sumergida.",
+    "en": "Circular jungle sinkhole featuring a surreal hydrogen sulfide cloud near 30 meters separating fresh and salt water around a ghostly sunken island."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "shoulder"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "good"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 16,
+      "depthM": 15
+    },
+    {
+      "distancePct": 35,
+      "depthM": 30
+    },
+    {
+      "distancePct": 55,
+      "depthM": 40
+    },
+    {
+      "distancePct": 75,
+      "depthM": 30
+    },
+    {
+      "distancePct": 90,
+      "depthM": 12
+    },
+    {
+      "distancePct": 100,
+      "depthM": 0
+    }
+  ]
+}

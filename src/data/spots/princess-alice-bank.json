@@ -1,0 +1,247 @@
+{
+  "id": "princess-alice-bank",
+  "name": "Princess Alice Bank",
+  "country": {
+    "es": "Portugal",
+    "en": "Portugal"
+  },
+  "region": {
+    "es": "Azores, Faial / Pico",
+    "en": "Azores, Faial / Pico"
+  },
+  "coordinates": [
+    -29.3,
+    37.9833
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 10,
+    "avg": 22,
+    "max": 35
+  },
+  "types": [
+    "pelagic",
+    "pinnacle",
+    "drift"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "off"
+    },
+    {
+      "month": 2,
+      "rating": "off"
+    },
+    {
+      "month": 3,
+      "rating": "off"
+    },
+    {
+      "month": 4,
+      "rating": "off"
+    },
+    {
+      "month": 5,
+      "rating": "shoulder"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "peak"
+    },
+    {
+      "month": 10,
+      "rating": "off"
+    },
+    {
+      "month": 11,
+      "rating": "off"
+    },
+    {
+      "month": 12,
+      "rating": "off"
+    }
+  ],
+  "summary": {
+    "es": "Monte submarino oceánico en medio del Atlántico Norte famoso por sus encuentros veraniegos con decenas de rayas mobula, además de atunes, barracudas y otros pelágicos.",
+    "en": "Mid-Atlantic offshore seamount celebrated for summer gatherings of dozens of mobula rays alongside tuna, barracuda, and passing pelagic wildlife."
+  },
+  "headingDeg": -50,
+  "cameraPreset": {
+    "zoom": 7.2,
+    "pitch": 50,
+    "headingDeg": -50
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 30.8
+    },
+    {
+      "distancePct": 18,
+      "depthM": 35
+    },
+    {
+      "distancePct": 36,
+      "depthM": 22
+    },
+    {
+      "distancePct": 50,
+      "depthM": 10
+    },
+    {
+      "distancePct": 64,
+      "depthM": 20.9
+    },
+    {
+      "distancePct": 82,
+      "depthM": 32.2
+    },
+    {
+      "distancePct": 100,
+      "depthM": 25.2
+    }
+  ],
+  "current": "strong",
+  "entryTypes": [
+    "boat"
+  ],
+  "nearestChamberKm": 90,
+  "bestFor": [
+    "shark_seekers",
+    "drift_lovers",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Probabilidad excepcional en verano de rodearse de decenas de rayas mobula en azul abierto.",
+      "Visibilidad atlántica frecuentemente superior a 30 metros.",
+      "Aventura oceánica auténtica lejos del turismo masivo."
+    ],
+    "en": [
+      "Exceptional summer chance of being surrounded by dozens of mobula rays in open blue water.",
+      "Clear mid-Atlantic visibility often exceeding 30 meters.",
+      "Authentic offshore adventure far from crowded reef sites."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Navegación oceánica larga (~3 h por trayecto) y dependiente del estado del mar.",
+      "Corrientes fuertes sin referencia visual en el fondo: exige confort con cabo de descenso.",
+      "Temporada muy acotada (junio a septiembre/octubre)."
+    ],
+    "en": [
+      "Long offshore crossing (~3 hr each way) heavily dependent on weather.",
+      "Strong currents in open blue water; requires comfort using a mooring/descent line.",
+      "Short peak window strictly from summer to early autumn."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "mobula-ray",
+      "name": {
+        "es": "Raya mobula (diablo de mar)",
+        "en": "Sicklefin devil ray (mobula)"
+      },
+      "category": "ray",
+      "probability": "very_high",
+      "bestMonths": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "yellowfin-tuna",
+      "name": {
+        "es": "Atún y barracudas oceánicas",
+        "en": "Oceanic tuna & barracuda"
+      },
+      "category": "reef_fish",
+      "probability": "high",
+      "bestMonths": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "atlantic-dolphin",
+      "name": {
+        "es": "Delfines atlánticos (desde embarcación)",
+        "en": "Atlantic dolphins (surface crossing)"
+      },
+      "category": "mammal",
+      "probability": "seasonal",
+      "bestMonths": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Horta (HOR) o Pico (PIX)",
+    "transferTime": {
+      "es": "~3 h en lancha semirrígida desde Faial o Pico",
+      "en": "~3 hr offshore boat crossing from Faial or Pico"
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en superficie a bordo; llevar abrigo cortaviento incluso en verano.",
+      "en": "Boat-based surface interval; pack a windbreaker even in summer."
+    },
+    "nonDiverActivities": {
+      "es": "Avistamiento de cetáceos, senderismo volcánico y viñedos en Pico y Faial.",
+      "en": "Whale watching, volcanic crater hikes, and UNESCO vineyards on Pico and Faial."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 220,
+      "max": 320,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para expedición oceánica de día completo.",
+        "en": "Indicative for a full-day offshore expedition."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva al menos 2–3 días de margen en tu viaje por si el viento pospone la salida.",
+      "en": "Keep 2–3 buffer days in your itinerary in case Atlantic swell postpones the trip."
+    },
+    "operators": [
+      {
+        "name": "CW Azores — Centro de buceo (Pico)",
+        "type": "dive_center",
+        "url": "https://www.cwazores.com/princessalice",
+        "verifiedAt": "2026-12-23",
+        "isAffiliate": false
+      },
+      {
+        "name": "PADI Dive Shop Locator — Portugal",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/portugal/",
+        "verifiedAt": "2026-12-22",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,1659 @@
+---
+import FilterBar from './FilterBar.astro';
+import LevelLegend from './LevelLegend.astro';
+import MonthTimeline from './MonthTimeline.astro';
+import OnboardingModal from './OnboardingModal.astro';
+import SiteSettings from './SiteSettings.astro';
+import SpotDetailPanel from './SpotDetailPanel.astro';
+import SpotListView from './SpotListView.astro';
+
+interface Props {
+  resetLabel?: string;
+  ariaLabel?: string;
+}
+
+const {
+  resetLabel = 'Centrar globo',
+  ariaLabel = 'Globo 3D interactivo',
+} = Astro.props;
+---
+
+<main class="globe-shell" data-globe-shell aria-label={ariaLabel}>
+  <div id="globe-canvas" class="globe-canvas" data-globe-canvas></div>
+
+  <div class="top-chrome" data-top-chrome>
+    <div class="top-chrome__bar">
+      <FilterBar />
+      <SiteSettings />
+    </div>
+  </div>
+
+  <SpotListView />
+
+  <div class="spot-tooltip" data-spot-tooltip role="tooltip" hidden></div>
+
+  <div class="filter-empty" data-filter-empty role="status" aria-live="polite" hidden>
+    <p class="filter-empty__title" data-empty-title>No hay sitios que coincidan</p>
+    <p class="filter-empty__desc" data-empty-desc>
+      Prueba ampliando el mes, la certificación o quitando algún filtro.
+    </p>
+    <div class="empty-actions">
+      <button type="button" class="filter-empty__btn" data-filter-empty-reset>
+        Mostrar todos los sitios
+      </button>
+      <button
+        type="button"
+        class="filter-empty__btn filter-empty__btn--secondary"
+        data-filter-empty-clear-month
+        hidden
+      >
+        Quitar filtro de mes
+      </button>
+    </div>
+  </div>
+
+  <SpotDetailPanel />
+
+  <LevelLegend />
+
+  <MonthTimeline />
+
+  <button
+    type="button"
+    class="globe-reset-btn"
+    data-globe-reset
+    aria-label={resetLabel}
+    title={resetLabel}
+  >
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      aria-hidden="true"
+    >
+      <circle cx="12" cy="12" r="9"></circle>
+      <path d="M12 3v3"></path>
+      <path d="M12 18v3"></path>
+      <path d="M3 12h3"></path>
+      <path d="M18 12h3"></path>
+      <circle cx="12" cy="12" r="2.5"></circle>
+    </svg>
+    <span class="globe-reset-btn__label">{resetLabel}</span>
+  </button>
+
+  <OnboardingModal />
+</main>
+
+<script>
+  import spotsRaw from '../data/spots-index.geojson?raw';
+  import { createMapLibreGlobeEngine } from '../lib/globe/maplibre-engine';
+  import { UI_STRINGS } from '../lib/i18n';
+  import { renderBathymetrySvg } from '../lib/spots/bathymetry';
+  import {
+    ALL_DIVE_TYPES,
+    filterSpots,
+    hasActiveFilters,
+    parseFiltersFromSearch,
+    parseSpotIdFromSearch,
+    serializeFiltersToSearch,
+  } from '../lib/spots/filters';
+  import {
+    formatCertLabel,
+    formatCoordinates,
+    formatDiveTypeLabel,
+  } from '../lib/spots/labels';
+  import { loadSpotDetail } from '../lib/spots/loader';
+  import type {
+    BestForTag,
+    CertificationLevel,
+    DiveSiteDetail,
+    DiveType,
+    Locale,
+    SightingProbability,
+    SpotFeature,
+    SpotsIndexGeoJSON,
+  } from '../types/dive-site';
+  import {
+    DEFAULT_FILTERS,
+    type EditorialPreset,
+    type FilterState,
+    type ViewMode,
+  } from '../types/filters';
+  import type { GlobeEngine } from '../types/globe';
+  import {
+    describeBestSeason,
+    describeCertPlain,
+    describeChamberDistance,
+    describeCurrent,
+    describeEntryTypes,
+    describeSeasonRating,
+    describeWaterTemp,
+    getCertTier,
+    inferTempHintFromDetail,
+  } from '../utils/diveLanguage';
+
+  const ONBOARDING_STORAGE_KEY = 'dive_globe_onboarding_seen';
+
+  const BEST_FOR_LABELS: Record<BestForTag, Record<Locale, string>> = {
+    beginners: { es: 'Principiantes', en: 'Beginners' },
+    photographers: { es: 'Fotógrafos', en: 'Photographers' },
+    wreck_lovers: { es: 'Amantes de pecios', en: 'Wreck lovers' },
+    shark_seekers: { es: 'Tiburones y pelágicos', en: 'Shark seekers' },
+    families: { es: 'Familias', en: 'Families' },
+    budget_travelers: { es: 'Viajeros ahorro', en: 'Budget travelers' },
+    drift_lovers: { es: 'Deriva / Corriente', en: 'Drift lovers' },
+    macro_lovers: { es: 'Macro', en: 'Macro lovers' },
+    liveaboard_fans: { es: 'Vida a bordo', en: 'Liveaboard fans' },
+  };
+
+  const PROB_LABELS: Record<SightingProbability, Record<Locale, string>> = {
+    very_high: { es: 'Muy alta', en: 'Very high' },
+    high: { es: 'Alta', en: 'High' },
+    seasonal: { es: 'Estacional', en: 'Seasonal' },
+    rare: { es: 'Poco común', en: 'Rare' },
+  };
+
+  const PRICE_UNIT_LABELS: Record<string, Record<Locale, string>> = {
+    per_dive: { es: 'por inmersión', en: 'per dive' },
+    two_tank_trip: { es: 'salida 2 tanques', en: '2-tank trip' },
+    per_day: { es: 'por día', en: 'per day' },
+    liveaboard_week: { es: 'semana liveaboard', en: 'liveaboard week' },
+  };
+
+  const PANEL_COPY: Record<
+    Locale,
+    {
+      certLabel: string;
+      minLabel: string;
+      avgLabel: string;
+      maxLabel: string;
+      bathyLabel: string;
+      focusLabel: string;
+      typesLabel: string;
+      summaryLabel: string;
+      closeLabel: string;
+      loadingSummary: string;
+    }
+  > = {
+    es: {
+      certLabel: 'Certificación mínima',
+      minLabel: 'Mín',
+      avgLabel: 'Media',
+      maxLabel: 'Máx',
+      bathyLabel: 'Perfil batimétrico',
+      focusLabel: 'Enfocar vista',
+      typesLabel: 'Tipos de inmersión',
+      summaryLabel: 'Resumen',
+      closeLabel: 'Cerrar ficha',
+      loadingSummary: 'Cargando ficha del sitio…',
+    },
+    en: {
+      certLabel: 'Minimum certification',
+      minLabel: 'Min',
+      avgLabel: 'Avg',
+      maxLabel: 'Max',
+      bathyLabel: 'Bathymetry profile',
+      focusLabel: 'Focus view',
+      typesLabel: 'Dive types',
+      summaryLabel: 'Summary',
+      closeLabel: 'Close details',
+      loadingSummary: 'Loading dive site details…',
+    },
+  };
+
+  const spotsData = JSON.parse(spotsRaw) as SpotsIndexGeoJSON;
+  const COUNTRY_FLAGS: Record<string, string> = {
+    Australia: '🇦🇺', Bahamas: '🇧🇸', Belice: '🇧🇿', Bonaire: '🇧🇶', Brasil: '🇧🇷',
+    Canadá: '🇨🇦', Chipre: '🇨🇾', Colombia: '🇨🇴', 'Costa Rica': '🇨🇷', Cuba: '🇨🇺',
+    Ecuador: '🇪🇨', Egipto: '🇪🇬', España: '🇪🇸', 'Estados Unidos': '🇺🇸',
+    Filipinas: '🇵🇭', Fiyi: '🇫🇯', Honduras: '🇭🇳', Indonesia: '🇮🇩', Islandia: '🇮🇸',
+    'Islas Caimán': '🇰🇾', Japón: '🇯🇵', Malasia: '🇲🇾', Maldivas: '🇲🇻', Malta: '🇲🇹',
+    México: '🇲🇽', Micronesia: '🇫🇲', 'Nueva Zelanda': '🇳🇿', Palaos: '🇵🇼',
+    'Polinesia Francesa': '🇵🇫', Portugal: '🇵🇹', 'Reino Unido': '🇬🇧',
+    Seychelles: '🇸🇨', 'Sudáfrica': '🇿🇦', Tailandia: '🇹🇭', Tanzania: '🇹🇿',
+  };
+  const COUNTRY_CODES: Record<string, string> = {
+    Australia: 'au', Bahamas: 'bs', Belice: 'bz', Bonaire: 'bq', Brasil: 'br', Canadá: 'ca',
+    Chipre: 'cy', Colombia: 'co', 'Costa Rica': 'cr', Cuba: 'cu', Ecuador: 'ec', Egipto: 'eg',
+    España: 'es', 'Estados Unidos': 'us', Filipinas: 'ph', Fiyi: 'fj', Honduras: 'hn',
+    Indonesia: 'id', Islandia: 'is', 'Islas Caimán': 'ky', Japón: 'jp', Malasia: 'my',
+    Maldivas: 'mv', Malta: 'mt', México: 'mx', Micronesia: 'fm', 'Nueva Zelanda': 'nz',
+    Palaos: 'pw', 'Polinesia Francesa': 'pf', Portugal: 'pt', 'Reino Unido': 'gb',
+    Seychelles: 'sc', 'Sudáfrica': 'za', Tailandia: 'th', Tanzania: 'tz',
+  };
+  const spotFeatureMap = new Map<string, SpotFeature>(
+    spotsData.features.map((f) => [f.properties.id, f]),
+  );
+  let engine: GlobeEngine | null = null;
+
+  function mountGlobe() {
+    const shell = document.querySelector<HTMLElement>('[data-globe-shell]');
+    const container = document.querySelector<HTMLElement>('[data-globe-canvas]');
+    const resetButton = document.querySelector<HTMLButtonElement>('[data-globe-reset]');
+    const topChrome = document.querySelector<HTMLElement>('[data-top-chrome]');
+    const tooltip = document.querySelector<HTMLElement>('[data-spot-tooltip]');
+
+    // View toggle & shortcuts
+    const viewButtons = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-view-mode]'));
+    const viewToggleGroup = document.querySelector<HTMLElement>('[data-view-toggle-group]');
+    const settingsToggle = document.querySelector<HTMLButtonElement>('[data-settings-toggle]');
+    const settingsPanel = document.querySelector<HTMLElement>('[data-settings-panel]');
+    const settingsRoot = document.querySelector<HTMLElement>('[data-site-settings]');
+    const settingsLabel = document.querySelector<HTMLElement>('[data-settings-label]');
+    const settingsViewLabel = document.querySelector<HTMLElement>('[data-settings-view-label]');
+    const settingsLanguageLabel = document.querySelector<HTMLElement>('[data-settings-language-label]');
+    const presetButtons = Array.from(
+      document.querySelectorAll<HTMLButtonElement>('[data-preset]'),
+    );
+
+    // Filter controls
+    const certSelects = Array.from(document.querySelectorAll<HTMLSelectElement>('[data-filter-cert]'));
+    const typesWrapper = document.querySelector<HTMLElement>('[data-filter-types-wrapper]');
+    const typesToggle = document.querySelector<HTMLButtonElement>('[data-filter-types-toggle]');
+    const typesPopover = document.querySelector<HTMLElement>('[data-filter-types-popover]');
+    const typesCountBadge = document.querySelector<HTMLElement>('[data-filter-types-count]');
+    const typeButtons = Array.from(
+      document.querySelectorAll<HTMLButtonElement>('[data-filter-type]'),
+    );
+    const monthButtons = Array.from(
+      document.querySelectorAll<HTMLButtonElement>('[data-filter-month]'),
+    );
+    const monthNavs = Array.from(document.querySelectorAll<HTMLElement>('[data-month-nav]'));
+    const monthGroups = Array.from(document.querySelectorAll<HTMLElement>('[data-month-group]'));
+    const counterEl = document.querySelector<HTMLElement>('[data-filter-counter]');
+    const clearButton = document.querySelector<HTMLButtonElement>('[data-filter-clear]');
+    const mapFilterToggle = document.querySelector<HTMLButtonElement>('[data-map-filter-toggle]');
+    const mapFilterPanel = document.querySelector<HTMLElement>('[data-map-filter-panel]');
+    const mapFilterCount = document.querySelector<HTMLElement>('[data-map-filter-count]');
+    const mapFilterLabel = document.querySelector<HTMLElement>('[data-map-filter-label]');
+    const activeFiltersEl = document.querySelector<HTMLElement>('[data-active-filters]');
+    const listFilterSummaryEl = document.querySelector<HTMLElement>('[data-list-filter-summary]');
+
+    // Empty states
+    const emptyState = document.querySelector<HTMLElement>('[data-filter-empty]');
+    const emptyTitleEl = document.querySelector<HTMLElement>('[data-empty-title]');
+    const emptyDescEl = document.querySelector<HTMLElement>('[data-empty-desc]');
+    const emptyResetButton = document.querySelector<HTMLButtonElement>('[data-filter-empty-reset]');
+    const emptyClearMonthBtn = document.querySelector<HTMLButtonElement>('[data-filter-empty-clear-month]');
+
+    // List view
+    const listView = document.querySelector<HTMLElement>('[data-spot-list-view]');
+    const listTitleEl = document.querySelector<HTMLElement>('[data-list-title]');
+    const listCountEl = document.querySelector<HTMLElement>('[data-list-count]');
+    const listGroupsEl = document.querySelector<HTMLElement>('[data-spot-list-groups]');
+    const listEmptyEl = document.querySelector<HTMLElement>('[data-list-empty]');
+    const listEmptyTitleEl = document.querySelector<HTMLElement>('[data-list-empty-title]');
+    const listEmptyDescEl = document.querySelector<HTMLElement>('[data-list-empty-desc]');
+    const listEmptyResetBtn = document.querySelector<HTMLButtonElement>('[data-list-empty-reset]');
+    const listEmptyClearMonthBtn = document.querySelector<HTMLButtonElement>('[data-list-empty-clear-month]');
+    const filterSearchInputs = Array.from(document.querySelectorAll<HTMLInputElement>('[data-filter-search], [data-list-search]'));
+    const filterCountrySelects = Array.from(document.querySelectorAll<HTMLSelectElement>('[data-filter-country], [data-list-country]'));
+    const filterCountryAllOptions = Array.from(document.querySelectorAll<HTMLOptionElement>('[data-filter-country-all], [data-list-country-all]'));
+    const filterSearchLabel = document.querySelector<HTMLElement>('[data-filter-search-label]');
+    const filterCountryLabel = document.querySelector<HTMLElement>('[data-filter-country-label]');
+    const listMonthHint = document.querySelector<HTMLElement>('[data-list-month-hint]');
+    const listTypeCount = document.querySelector<HTMLElement>('[data-list-type-count]');
+    const listClearButton = document.querySelector<HTMLButtonElement>('[data-list-clear]');
+    const listSearchLabel = document.querySelector<HTMLElement>('[data-list-search-label]');
+    const listCountryLabel = document.querySelector<HTMLElement>('[data-list-country-label]');
+    const listCertLabel = document.querySelector<HTMLElement>('[data-list-cert-label]');
+    const listCertAll = document.querySelector<HTMLOptionElement>('[data-list-cert-all]');
+    const listTypesLabel = document.querySelector<HTMLElement>('[data-list-types-label]');
+    const listFiltersRoot = document.querySelector<HTMLElement>('[data-list-filters]');
+    const listMonthTitle = document.querySelector<HTMLElement>('[data-list-month-title]');
+
+    // Legend
+    const legend = document.querySelector<HTMLElement>('[data-level-legend]');
+    const legendToggle = document.querySelector<HTMLButtonElement>('[data-legend-toggle]');
+    const legendClose = document.querySelector<HTMLButtonElement>('[data-legend-close]');
+    const legendCertButtons = Array.from(
+      document.querySelectorAll<HTMLButtonElement>('[data-legend-cert]'),
+    );
+
+    // Onboarding
+    const onboarding = document.querySelector<HTMLElement>('[data-onboarding]');
+    const onboardingOpenBtn = document.querySelector<HTMLButtonElement>('[data-onboarding-open]');
+    const onboardingCloseBtn = document.querySelector<HTMLButtonElement>('[data-onboarding-close]');
+    const onboardingConfirmBtn = document.querySelector<HTMLButtonElement>('[data-onboarding-confirm]');
+    const onboardingNeverBtn = document.querySelector<HTMLButtonElement>('[data-onboarding-never]');
+    let onboardingReturnFocus: HTMLElement | null = null;
+
+    // Detail panel
+    const panel = document.querySelector<HTMLElement>('[data-spot-panel]');
+    const panelClose = document.querySelector<HTMLButtonElement>('[data-spot-panel-close]');
+    const langButtons = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-site-lang]'));
+
+    const titleEl = document.querySelector<HTMLElement>('[data-spot-title]');
+    const locationEl = document.querySelector<HTMLElement>('[data-spot-location]');
+    const certLabelEl = document.querySelector<HTMLElement>('[data-spot-cert-label]');
+    const certEl = document.querySelector<HTMLElement>('[data-spot-cert]');
+    const depthMinLabelEl = document.querySelector<HTMLElement>('[data-spot-depth-min-label]');
+    const depthAvgLabelEl = document.querySelector<HTMLElement>('[data-spot-depth-avg-label]');
+    const depthMaxLabelEl = document.querySelector<HTMLElement>('[data-spot-depth-max-label]');
+    const depthMinEl = document.querySelector<HTMLElement>('[data-spot-depth-min]');
+    const depthAvgEl = document.querySelector<HTMLElement>('[data-spot-depth-avg]');
+    const depthMaxEl = document.querySelector<HTMLElement>('[data-spot-depth-max]');
+    const bathySectionEl = document.querySelector<HTMLElement>('[data-spot-bathy-section]');
+    const bathyLabelEl = document.querySelector<HTMLElement>('[data-spot-bathy-label]');
+    const bathyEl = document.querySelector<HTMLElement>('[data-spot-bathy]');
+    const focusCameraBtn = document.querySelector<HTMLButtonElement>('[data-spot-focus-camera]');
+    const focusCameraLabelEl = document.querySelector<HTMLElement>('[data-spot-focus-label]');
+    const typesLabelEl = document.querySelector<HTMLElement>('[data-spot-types-label]');
+    const typesListEl = document.querySelector<HTMLElement>('[data-spot-types]');
+    const summaryLabelEl = document.querySelector<HTMLElement>('[data-spot-summary-label]');
+    const summaryEl = document.querySelector<HTMLElement>('[data-spot-summary]');
+    const beforeGoLabelEl = document.querySelector<HTMLElement>('[data-spot-before-go-label]');
+    const beforeGoListEl = document.querySelector<HTMLElement>('[data-spot-before-go-list]');
+    const bestForSectionEl = document.querySelector<HTMLElement>('[data-spot-best-for-section]');
+    const bestForLabelEl = document.querySelector<HTMLElement>('[data-spot-best-for-label]');
+    const bestForListEl = document.querySelector<HTMLElement>('[data-spot-best-for]');
+    const prosConsSectionEl = document.querySelector<HTMLElement>('[data-spot-pros-cons-section]');
+    const prosBlockEl = document.querySelector<HTMLElement>('[data-spot-pros-block]');
+    const prosLabelEl = document.querySelector<HTMLElement>('[data-spot-pros-label]');
+    const prosListEl = document.querySelector<HTMLElement>('[data-spot-pros]');
+    const consBlockEl = document.querySelector<HTMLElement>('[data-spot-cons-block]');
+    const consLabelEl = document.querySelector<HTMLElement>('[data-spot-cons-label]');
+    const consListEl = document.querySelector<HTMLElement>('[data-spot-cons]');
+    const faunaSectionEl = document.querySelector<HTMLElement>('[data-spot-fauna-section]');
+    const faunaLabelEl = document.querySelector<HTMLElement>('[data-spot-fauna-label]');
+    const faunaListEl = document.querySelector<HTMLElement>('[data-spot-fauna]');
+    const mediaSectionEl = document.querySelector<HTMLElement>('[data-spot-media-section]');
+    const mediaLabelEl = document.querySelector<HTMLElement>('[data-spot-media-label]');
+    const mediaGridEl = document.querySelector<HTMLElement>('[data-spot-media]');
+    const logisticsSectionEl = document.querySelector<HTMLElement>('[data-spot-logistics-section]');
+    const logisticsLabelEl = document.querySelector<HTMLElement>('[data-spot-logistics-label]');
+    const logisticsListEl = document.querySelector<HTMLElement>('[data-spot-logistics]');
+    const bookingSectionEl = document.querySelector<HTMLElement>('[data-spot-booking-section]');
+    const bookingLabelEl = document.querySelector<HTMLElement>('[data-spot-booking-label]');
+    const bookingContentEl = document.querySelector<HTMLElement>('[data-spot-booking]');
+    const coordsEl = document.querySelector<HTMLElement>('[data-spot-coords]');
+
+    if (!container || !panel || engine) return;
+
+    let currentLocale: Locale = (() => {
+      try {
+        return window.localStorage.getItem('wheretoscuba-locale') === 'en' ? 'en' : 'es';
+      } catch {
+        return 'es';
+      }
+    })();
+    let currentDetail: DiveSiteDetail | null = null;
+    let selectedSpotId: string | null = parseSpotIdFromSearch(window.location.search);
+    let activeRequestId = 0;
+    let filterState: FilterState = parseFiltersFromSearch(window.location.search);
+    let lastFiltered: SpotsIndexGeoJSON = spotsData;
+
+    const isFinePointer = () => window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+    const setLegendOpen = (open: boolean) => {
+      if (!legend || !legendToggle) return;
+      legend.classList.toggle('is-open', open);
+      legendToggle.setAttribute('aria-expanded', String(open));
+    };
+
+    const setSettingsOpen = (open: boolean) => {
+      if (!settingsToggle || !settingsPanel) return;
+      settingsPanel.hidden = !open;
+      settingsToggle.setAttribute('aria-expanded', String(open));
+    };
+
+    // Open legend by default on desktop, collapsed on mobile
+    setLegendOpen(window.innerWidth >= 768);
+
+    const setOnboardingOpen = (open: boolean) => {
+      if (!onboarding) return;
+      if (open === !onboarding.hidden) return;
+      if (open) {
+        const active = document.activeElement;
+        onboardingReturnFocus = active instanceof HTMLElement && active !== document.body ? active : null;
+      }
+      onboarding.hidden = !open;
+      if (open) {
+        (onboardingConfirmBtn ?? onboardingCloseBtn)?.focus();
+      } else {
+        if (onboardingReturnFocus?.isConnected) onboardingReturnFocus.focus();
+        onboardingReturnFocus = null;
+      }
+    };
+
+    const dismissOnboarding = () => {
+      try {
+        window.localStorage.setItem(ONBOARDING_STORAGE_KEY, '1');
+      } catch {
+        // Ignore storage errors (private browsing)
+      }
+      setOnboardingOpen(false);
+    };
+
+    try {
+      if (window.localStorage.getItem(ONBOARDING_STORAGE_KEY) !== '1') {
+        setOnboardingOpen(true);
+      }
+    } catch {
+      // Ignore storage errors
+    }
+
+    const setTypesPopoverOpen = (open: boolean) => {
+      if (!typesPopover || !typesToggle) return;
+      typesPopover.hidden = !open;
+      typesToggle.setAttribute('aria-expanded', String(open));
+    };
+
+    const populateListCountries = () => {
+      if (filterCountrySelects.length === 0) return;
+      const countries = new Map<string, string>();
+      for (const feature of spotsData.features) {
+        const country = feature.properties.country;
+        countries.set(country.es, country[currentLocale]);
+      }
+      for (const select of filterCountrySelects) {
+        const allOption = select.querySelector<HTMLOptionElement>('option[value=""]');
+        if (!allOption) continue;
+        select.replaceChildren(allOption);
+        const sortedCountries = [...countries.entries()].sort((a, b) => a[1].localeCompare(b[1]));
+        for (const [canonical, label] of sortedCountries) {
+          const option = document.createElement('option');
+          option.value = canonical;
+          option.textContent = `${COUNTRY_FLAGS[canonical] ?? ''} ${label}`;
+          select.appendChild(option);
+        }
+        select.value = filterState.country ?? '';
+
+        select.classList.add('country-picker-native');
+        select.setAttribute('aria-hidden', 'true');
+        select.tabIndex = -1;
+        select.parentElement?.querySelector('.country-picker')?.remove();
+
+        const picker = document.createElement('div');
+        picker.className = 'country-picker';
+        const trigger = document.createElement('button');
+        trigger.type = 'button';
+        trigger.className = 'country-picker__trigger';
+        trigger.setAttribute('aria-haspopup', 'listbox');
+        trigger.setAttribute('aria-expanded', 'false');
+        trigger.setAttribute('aria-label', currentLocale === 'es' ? 'Filtrar por país' : 'Filter by country');
+        const selectedFlag = document.createElement('img');
+        selectedFlag.className = 'country-picker__flag';
+        selectedFlag.alt = '';
+        selectedFlag.hidden = !select.value;
+        const selectedLabel = document.createElement('span');
+        selectedLabel.className = 'country-picker__label';
+        const caret = document.createElement('span');
+        caret.className = 'country-picker__caret';
+        caret.setAttribute('aria-hidden', 'true');
+        caret.textContent = '⌄';
+        trigger.append(selectedFlag, selectedLabel, caret);
+
+        const menu = document.createElement('div');
+        menu.className = 'country-picker__menu';
+        menu.setAttribute('role', 'listbox');
+        menu.hidden = true;
+        const addOption = (value: string, label: string, code?: string) => {
+          const option = document.createElement('button');
+          option.type = 'button';
+          option.className = 'country-picker__option';
+          option.setAttribute('role', 'option');
+          option.dataset.countryValue = value;
+          const flag = document.createElement('img');
+          flag.className = 'country-picker__flag';
+          flag.alt = '';
+          flag.hidden = !code;
+          if (code) flag.src = `https://flagcdn.com/w40/${code}.png`;
+          const text = document.createElement('span');
+          text.textContent = label;
+          option.append(flag, text);
+          option.addEventListener('click', () => {
+            select.value = value;
+            select.dispatchEvent(new Event('change', { bubbles: true }));
+            menu.hidden = true;
+            trigger.setAttribute('aria-expanded', 'false');
+            trigger.focus();
+          });
+          menu.appendChild(option);
+        };
+        addOption('', currentLocale === 'es' ? 'Todos los países' : 'All countries');
+        for (const [canonical, label] of sortedCountries) addOption(canonical, label, COUNTRY_CODES[canonical]);
+        trigger.addEventListener('click', () => {
+          const open = menu.hidden;
+          document.querySelectorAll<HTMLElement>('.country-picker__menu').forEach((other) => { other.hidden = true; });
+          document.querySelectorAll<HTMLButtonElement>('.country-picker__trigger').forEach((other) => { other.setAttribute('aria-expanded', 'false'); });
+          menu.hidden = !open;
+          trigger.setAttribute('aria-expanded', String(open));
+          if (open) menu.querySelector<HTMLButtonElement>('[aria-selected="true"]')?.focus();
+        });
+        menu.addEventListener('keydown', (event) => {
+          const options = Array.from(menu.querySelectorAll<HTMLButtonElement>('.country-picker__option'));
+          const current = options.indexOf(document.activeElement as HTMLButtonElement);
+          if (event.key === 'Escape') { menu.hidden = true; trigger.setAttribute('aria-expanded', 'false'); trigger.focus(); }
+          else if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+            event.preventDefault();
+            options[(current + (event.key === 'ArrowDown' ? 1 : options.length - 1)) % options.length]?.focus();
+          } else if (event.key === 'Home') { event.preventDefault(); options[0]?.focus(); }
+          else if (event.key === 'End') { event.preventDefault(); options.at(-1)?.focus(); }
+        });
+        picker.append(trigger, menu);
+        select.insertAdjacentElement('afterend', picker);
+        const syncPicker = () => {
+          const selected = select.options[select.selectedIndex];
+          const code = select.value ? COUNTRY_CODES[select.value] : undefined;
+          selectedLabel.textContent = select.value
+            ? (selected?.textContent?.replace(/^\S+\s+/, '') ?? '')
+            : (currentLocale === 'es' ? 'Todos los países' : 'All countries');
+          selectedFlag.hidden = !code;
+          if (code) selectedFlag.src = `https://flagcdn.com/w40/${code}.png`;
+          for (const option of Array.from(menu.querySelectorAll<HTMLButtonElement>('.country-picker__option'))) {
+            option.setAttribute('aria-selected', String(option.dataset.countryValue === select.value));
+          }
+        };
+        syncPicker();
+        select.addEventListener('change', syncPicker);
+      }
+    };
+
+    const applyLocaleStrings = () => {
+      const ui = UI_STRINGS[currentLocale];
+      document.documentElement.lang = currentLocale;
+      document.title = ui.appTitle;
+      if (shell) shell.setAttribute('aria-label', ui.globeAria);
+      if (listView) listView.setAttribute('aria-label', ui.listViewTitle);
+      document.querySelectorAll<HTMLElement>('[data-ui="viewGlobe"]').forEach((el) => {
+        el.textContent = ui.viewGlobe;
+      });
+      document.querySelectorAll<HTMLElement>('[data-ui="viewList"]').forEach((el) => {
+        el.textContent = ui.viewList;
+      });
+      document.querySelectorAll<HTMLElement>('[data-ui="help"]').forEach((el) => {
+        el.textContent = ui.help;
+      });
+
+      const presetMap: Record<EditorialPreset, string> = {
+        best_now: ui.presetBestNow,
+        calm: ui.presetCalm,
+        pelagic: ui.presetPelagic,
+        wrecks: ui.presetWrecks,
+      };
+      for (const btn of presetButtons) {
+        const key = btn.dataset.preset as EditorialPreset | undefined;
+        const label = btn.querySelector<HTMLElement>('[data-preset-label]');
+        if (key && label) label.textContent = presetMap[key];
+      }
+
+      const setTxt = (selector: string, text: string) => {
+        const el = document.querySelector<HTMLElement>(selector);
+        if (el) el.textContent = text;
+      };
+      setTxt('[data-legend-toggle-label]', ui.legend);
+      setTxt('[data-legend-title]', ui.legend);
+      setTxt('[data-legend-beginner]', ui.legendBeginner);
+      setTxt('[data-legend-beginner-sub]', ui.legendBeginnerSub);
+      setTxt('[data-legend-intermediate]', ui.legendIntermediate);
+      setTxt('[data-legend-intermediate-sub]', ui.legendIntermediateSub);
+      setTxt('[data-legend-expert]', ui.legendExpert);
+      setTxt('[data-legend-expert-sub]', ui.legendExpertSub);
+      if (viewToggleGroup) viewToggleGroup.setAttribute('aria-label', ui.settingsView);
+      if (listFiltersRoot) listFiltersRoot.setAttribute('aria-label', ui.filters);
+      if (listMonthTitle) listMonthTitle.textContent = ui.monthSectionTitle;
+      if (listMonthHint) listMonthHint.textContent = ui.monthSectionHint;
+      if (filterSearchLabel) filterSearchLabel.textContent = ui.searchSite;
+      if (filterCountryLabel) filterCountryLabel.textContent = ui.country;
+      for (const option of filterCountryAllOptions) option.textContent = ui.allCountries;
+      if (resetButton) {
+        resetButton.setAttribute('aria-label', ui.resetGlobe);
+        resetButton.setAttribute('title', ui.resetGlobe);
+        const label = resetButton.querySelector<HTMLElement>('.globe-reset-btn__label');
+        if (label) label.textContent = ui.resetGlobe;
+      }
+      setTxt('[data-month-all]', ui.allYear);
+      for (const nav of monthNavs) nav.setAttribute('aria-label', ui.monthFilter);
+      for (const group of monthGroups) group.setAttribute('aria-label', ui.monthGroup);
+      for (const button of monthButtons) {
+        const month = Number.parseInt(button.dataset.filterMonth ?? '', 10);
+        if (!Number.isInteger(month) || month < 1 || month > 12) continue;
+        button.setAttribute('aria-label', ui.monthFull[month - 1]);
+        button.setAttribute('title', ui.monthFull[month - 1]);
+        const label = button.querySelector<HTMLElement>('[data-month-short]');
+        if (label) label.textContent = ui.monthShort[month - 1];
+      }
+      if (settingsLabel) settingsLabel.textContent = ui.settings;
+      if (settingsToggle) {
+        settingsToggle.setAttribute('aria-label', ui.settings);
+        settingsToggle.setAttribute('title', ui.settings);
+      }
+      if (settingsViewLabel) settingsViewLabel.textContent = ui.settingsView;
+      if (settingsLanguageLabel) settingsLanguageLabel.textContent = ui.language;
+      setTxt('[data-filter-cert-label]', ui.filterCertification);
+      setTxt('[data-filter-types-label]', ui.diveType);
+      setTxt('[data-quick-filters-label]', ui.quickFilters);
+      if (listSearchLabel) listSearchLabel.textContent = ui.searchSite;
+      for (const input of filterSearchInputs) input.placeholder = ui.siteNamePlaceholder;
+      if (listCountryLabel) listCountryLabel.textContent = ui.country;
+      if (listCertLabel) listCertLabel.textContent = ui.filterCertification;
+      if (listCertAll) listCertAll.textContent = ui.allCertifications;
+      if (listTypesLabel) listTypesLabel.textContent = ui.diveType;
+      if (listClearButton) listClearButton.textContent = ui.clearFilters;
+      if (clearButton) clearButton.textContent = ui.clearFilters;
+      if (mapFilterLabel) mapFilterLabel.textContent = currentLocale === 'es' ? 'Filtros' : 'Filters';
+      for (const select of certSelects) {
+        select.setAttribute('aria-label', ui.filterCertification);
+        const allOption = select.querySelector<HTMLOptionElement>('option[value=""]');
+        if (allOption) allOption.textContent = ui.allCertifications;
+        for (const option of Array.from(select.options)) {
+          if (option.value) {
+            option.textContent = formatCertLabel(option.value as CertificationLevel, currentLocale);
+          }
+        }
+      }
+      for (const btn of typeButtons) {
+        const type = btn.dataset.filterType as DiveType | undefined;
+        if (type) btn.textContent = formatDiveTypeLabel(type, currentLocale);
+      }
+      if (typesPopover) typesPopover.setAttribute('aria-label', ui.diveType);
+      populateListCountries();
+      if (legendClose) legendClose.setAttribute('aria-label', ui.legendClose);
+
+      setTxt('[data-onboarding-title]', ui.onboardingTitle);
+      setTxt('[data-onboarding-s1-title]', ui.onboardingStep1Title);
+      setTxt('[data-onboarding-s1-body]', ui.onboardingStep1Body);
+      setTxt('[data-onboarding-s2-title]', ui.onboardingStep2Title);
+      setTxt('[data-onboarding-s2-body]', ui.onboardingStep2Body);
+      setTxt('[data-onboarding-s3-title]', ui.onboardingStep3Title);
+      setTxt('[data-onboarding-s3-body]', ui.onboardingStep3Body);
+      setTxt('[data-onboarding-confirm]', ui.onboardingGotIt);
+      setTxt('[data-onboarding-never]', ui.onboardingNeverShow);
+
+      if (emptyTitleEl) emptyTitleEl.textContent = ui.emptyTitle;
+      if (emptyDescEl) emptyDescEl.textContent = ui.emptyDesc;
+      if (emptyResetButton) emptyResetButton.textContent = ui.emptyShowAll;
+      if (emptyClearMonthBtn) emptyClearMonthBtn.textContent = ui.emptyRemoveMonth;
+      if (listTitleEl) listTitleEl.textContent = ui.listViewTitle;
+      if (listEmptyTitleEl) listEmptyTitleEl.textContent = ui.emptyTitle;
+      if (listEmptyDescEl) listEmptyDescEl.textContent = ui.emptyDesc;
+      if (listEmptyResetBtn) listEmptyResetBtn.textContent = ui.emptyShowAll;
+      if (listEmptyClearMonthBtn) listEmptyClearMonthBtn.textContent = ui.emptyRemoveMonth;
+      if (beforeGoLabelEl) beforeGoLabelEl.textContent = ui.beforeYouGo;
+    };
+
+    const syncUrl = () => {
+      const search = serializeFiltersToSearch(filterState, selectedSpotId);
+      const nextUrl = `${window.location.pathname}${search}${window.location.hash}`;
+      window.history.replaceState(null, '', nextUrl);
+    };
+
+    const renderListView = (filtered: SpotsIndexGeoJSON) => {
+      if (!listGroupsEl || !listCountEl || !listEmptyEl) return;
+      const ui = UI_STRINGS[currentLocale];
+      const listFeatures = filtered.features;
+      const count = listFeatures.length;
+
+      listCountEl.textContent = `${count} ${ui.listCountSuffix}`;
+      listGroupsEl.replaceChildren();
+      if (listClearButton) {
+        listClearButton.hidden = !hasActiveFilters(filterState);
+      }
+
+      if (count === 0) {
+        listEmptyEl.hidden = false;
+        if (listEmptyClearMonthBtn) {
+          listEmptyClearMonthBtn.hidden = filterState.month === null;
+        }
+        return;
+      }
+
+      listEmptyEl.hidden = true;
+
+      // Group by country name in active locale
+      const groups = new Map<string, SpotFeature[]>();
+      for (const feature of listFeatures) {
+        const country = feature.properties.country[currentLocale];
+        const bucket = groups.get(country);
+        if (bucket) bucket.push(feature);
+        else groups.set(country, [feature]);
+      }
+
+      const sortedCountries = [...groups.keys()].sort((a, b) => a.localeCompare(b));
+      for (const country of sortedCountries) {
+        const section = document.createElement('section');
+        section.className = 'spot-list-group';
+
+        const heading = document.createElement('h2');
+        heading.className = 'spot-list-group__title';
+        heading.textContent = country;
+        section.appendChild(heading);
+
+        const grid = document.createElement('div');
+        grid.className = 'spot-list-group__grid';
+
+        const items = groups.get(country) ?? [];
+        for (const feature of items) {
+          const props = feature.properties;
+          const tier = getCertTier(props.minCert);
+
+          const card = document.createElement('article');
+          card.className = 'spot-card';
+
+          const top = document.createElement('div');
+          top.className = 'spot-card__top';
+
+          const headingBox = document.createElement('div');
+          const region = props.region?.[currentLocale];
+          if (region) {
+            const regionEl = document.createElement('p');
+            regionEl.className = 'spot-card__region';
+            regionEl.textContent = region;
+            headingBox.appendChild(regionEl);
+          }
+
+          const nameEl = document.createElement('h3');
+          nameEl.className = 'spot-card__name';
+          nameEl.textContent = props.name;
+          headingBox.appendChild(nameEl);
+          top.appendChild(headingBox);
+
+          const badge = document.createElement('span');
+          badge.className = `spot-tier-badge spot-tier-badge--${tier}`;
+          badge.textContent = formatCertLabel(props.minCert, currentLocale);
+          top.appendChild(badge);
+          card.appendChild(top);
+
+          const meta = document.createElement('div');
+          meta.className = 'spot-card__meta';
+          if (typeof props.depthMaxM === 'number') {
+            const depthSpan = document.createElement('span');
+            depthSpan.textContent = `${ui.maxDepthShort} ${props.depthMaxM} m`;
+            meta.appendChild(depthSpan);
+          }
+          if (filterState.month !== null) {
+            const seasonSpan = document.createElement('span');
+            seasonSpan.className = 'spot-card__season';
+            seasonSpan.textContent = describeSeasonRating(
+              props.season[filterState.month - 1],
+              currentLocale,
+            );
+            meta.appendChild(seasonSpan);
+          } else {
+            const bestMonths = props.season
+              .map((rating, index) => ({ rating, index }))
+              .filter(({ rating }) => rating === 'peak' || rating === 'good')
+              .slice(0, 4)
+              .map(({ index }) => UI_STRINGS[currentLocale].monthShort[index]);
+            if (bestMonths.length) {
+              const seasonSpan = document.createElement('span');
+              seasonSpan.className = 'spot-card__season';
+              seasonSpan.textContent = `${currentLocale === 'es' ? 'Mejor época' : 'Best season'}: ${bestMonths.join(', ')}${props.season.filter((rating) => rating === 'peak' || rating === 'good').length > 4 ? '…' : ''}`;
+              meta.appendChild(seasonSpan);
+            }
+          }
+          card.appendChild(meta);
+
+          const summary = props.summary?.[currentLocale];
+          if (summary) {
+            const sumEl = document.createElement('p');
+            sumEl.className = 'spot-card__summary';
+            sumEl.textContent = summary;
+            card.appendChild(sumEl);
+          }
+
+          const actions = document.createElement('div');
+          actions.className = 'spot-card__actions';
+
+          const detailBtn = document.createElement('a');
+          const detailParams = new URLSearchParams({
+            return: `${window.location.pathname}${window.location.search}`,
+            lang: currentLocale,
+          });
+          detailBtn.href = `/sitio/${encodeURIComponent(props.id)}?${detailParams.toString()}`;
+          detailBtn.className = 'spot-card__btn spot-card__btn--primary';
+          detailBtn.textContent = ui.viewSheet;
+          detailBtn.setAttribute('aria-label', `${ui.viewSheet}: ${props.name}`);
+
+          const globeBtn = document.createElement('a');
+          const globeSearch = new URLSearchParams(serializeFiltersToSearch({ ...filterState, view: 'globe' }).slice(1));
+          globeSearch.set('focus', props.id);
+          globeSearch.set('lang', currentLocale);
+          globeBtn.href = `/?${globeSearch.toString()}`;
+          globeBtn.className = 'spot-card__btn';
+          globeBtn.textContent = ui.viewOnGlobe;
+          globeBtn.setAttribute('aria-label', `${ui.viewOnGlobe}: ${props.name}`);
+
+          actions.append(detailBtn, globeBtn);
+          card.appendChild(actions);
+          grid.appendChild(card);
+        }
+
+        section.appendChild(grid);
+        listGroupsEl.appendChild(section);
+      }
+    };
+
+    const syncFilterControls = () => {
+      for (const select of certSelects) select.value = filterState.cert ?? '';
+      for (const input of filterSearchInputs) input.value = filterState.query;
+      for (const select of filterCountrySelects) select.value = filterState.country ?? '';
+      const activeCount = Number(Boolean(filterState.query)) + Number(Boolean(filterState.country)) + Number(Boolean(filterState.cert)) + Number(filterState.month !== null) + filterState.types.length;
+      if (mapFilterCount) {
+        mapFilterCount.textContent = String(activeCount);
+        mapFilterCount.hidden = activeCount === 0;
+      }
+
+      if (activeFiltersEl) {
+        const active: Array<{ key: string; value: string; label: string }> = [];
+        if (filterState.query) active.push({ key: 'query', value: '', label: `${currentLocale === 'es' ? 'Nombre' : 'Name'}: ${filterState.query}` });
+        if (filterState.country) {
+          const countryLabel = filterCountrySelects[0]?.selectedOptions[0]?.textContent?.trim() ?? filterState.country;
+          active.push({ key: 'country', value: '', label: countryLabel });
+        }
+        if (filterState.cert) active.push({ key: 'cert', value: '', label: `${currentLocale === 'es' ? 'Mínimo' : 'Minimum'}: ${formatCertLabel(filterState.cert, currentLocale)}` });
+        if (filterState.month !== null) active.push({ key: 'month', value: '', label: UI_STRINGS[currentLocale].monthFull[filterState.month - 1] });
+        for (const type of filterState.types) {
+          const typeLabel = typeButtons.find((button) => button.dataset.filterType === type)?.textContent?.trim() ?? type;
+          active.push({ key: 'type', value: type, label: typeLabel });
+        }
+        activeFiltersEl.replaceChildren();
+        for (const item of active) {
+          const chip = document.createElement('button');
+          chip.type = 'button';
+          chip.className = 'filter-active__chip';
+          chip.dataset.activeFilterKey = item.key;
+          chip.dataset.activeFilterValue = item.value;
+          chip.setAttribute('aria-label', `${currentLocale === 'es' ? 'Quitar filtro' : 'Remove filter'}: ${item.label}`);
+          chip.textContent = `${item.label} ×`;
+          activeFiltersEl.appendChild(chip);
+        }
+        activeFiltersEl.hidden = active.length === 0;
+        if (listFilterSummaryEl) listFilterSummaryEl.textContent = active.length
+          ? currentLocale === 'es' ? `${active.length} filtros activos` : `${active.length} active filters`
+          : '';
+      }
+
+      if (typesCountBadge) {
+        const count = filterState.types.length + (filterState.cert ? 1 : 0);
+        typesCountBadge.textContent = String(count);
+        typesCountBadge.hidden = count === 0;
+      }
+
+      for (const btn of typeButtons) {
+        const typeVal = btn.dataset.filterType as DiveType | undefined;
+        const active = Boolean(typeVal && filterState.types.includes(typeVal));
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-pressed', String(active));
+      }
+      if (listTypeCount) {
+        listTypeCount.textContent = `${filterState.types.length} ${UI_STRINGS[currentLocale].selectedTypes}`;
+      }
+
+      for (const btn of monthButtons) {
+        const rawMonth = btn.dataset.filterMonth ?? '';
+        const active =
+          rawMonth === ''
+            ? filterState.month === null
+            : Number.parseInt(rawMonth, 10) === filterState.month;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-pressed', String(active));
+      }
+
+
+      for (const btn of presetButtons) {
+        const active = btn.dataset.preset === filterState.preset;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-pressed', String(active));
+      }
+
+      for (const btn of viewButtons) {
+        const active = btn.dataset.viewMode === filterState.view;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-pressed', String(active));
+      }
+      for (const btn of langButtons) {
+        const active = btn.dataset.siteLang === currentLocale;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-pressed', String(active));
+      }
+
+      const isList = filterState.view === 'list';
+      shell?.classList.toggle('is-list-view', isList);
+      if (listView) listView.hidden = !isList;
+
+      if (clearButton) {
+        clearButton.hidden = !hasActiveFilters(filterState);
+      }
+    };
+
+    const applyFilters = (updateUrl = true) => {
+      syncFilterControls();
+      const filtered = filterSpots(spotsData, filterState);
+      lastFiltered = filtered;
+      engine?.setSpots(filtered);
+
+      const visibleCount = filtered.features.length;
+      const totalCount = spotsData.features.length;
+
+      if (counterEl) {
+        counterEl.textContent = `${visibleCount} / ${totalCount}`;
+      }
+
+      if (emptyState) {
+        emptyState.hidden = filterState.view === 'list' || visibleCount > 0;
+      }
+      if (emptyClearMonthBtn) {
+        emptyClearMonthBtn.hidden = filterState.month === null;
+      }
+
+      if (filterState.view === 'list') {
+        renderListView(filtered);
+      }
+
+      if (
+        currentDetail &&
+        !filtered.features.some((f) => f.properties.id === currentDetail?.id)
+      ) {
+        engine?.clearSelection();
+      }
+
+      if (updateUrl) syncUrl();
+    };
+
+    const setViewMode = (mode: ViewMode) => {
+      if (filterState.view === mode) return;
+      filterState = { ...filterState, view: mode };
+      setTypesPopoverOpen(false);
+      setSettingsOpen(false);
+      applyFilters(true);
+    };
+
+    const renderPanelLabels = () => {
+      const copy = PANEL_COPY[currentLocale];
+      if (certLabelEl) certLabelEl.textContent = copy.certLabel;
+      if (depthMinLabelEl) depthMinLabelEl.textContent = copy.minLabel;
+      if (depthAvgLabelEl) depthAvgLabelEl.textContent = copy.avgLabel;
+      if (depthMaxLabelEl) depthMaxLabelEl.textContent = copy.maxLabel;
+      if (bathyLabelEl) bathyLabelEl.textContent = copy.bathyLabel;
+      if (focusCameraLabelEl) focusCameraLabelEl.textContent = copy.focusLabel;
+      if (typesLabelEl) typesLabelEl.textContent = copy.typesLabel;
+      if (summaryLabelEl) summaryLabelEl.textContent = copy.summaryLabel;
+      if (panelClose) {
+        panelClose.setAttribute('aria-label', copy.closeLabel);
+        panelClose.setAttribute('title', copy.closeLabel);
+      }
+    };
+
+    const renderBeforeYouGo = (detail: DiveSiteDetail) => {
+      if (!beforeGoListEl) return;
+      beforeGoListEl.replaceChildren();
+
+      const lines: string[] = [];
+      lines.push(describeCertPlain(detail.minCert, currentLocale));
+      lines.push(describeBestSeason(detail.monthly, currentLocale));
+
+      const tempHint = inferTempHintFromDetail(detail.monthly, filterState.month);
+      const tempText = describeWaterTemp(tempHint, currentLocale);
+      if (tempText) lines.push(tempText);
+
+      const currentText = describeCurrent(detail.current, currentLocale);
+      if (currentText) lines.push(currentText);
+
+      const entryText = describeEntryTypes(detail.entryTypes, currentLocale);
+      if (entryText) lines.push(entryText);
+
+      const chamberText = describeChamberDistance(detail.nearestChamberKm, currentLocale);
+      if (chamberText) lines.push(chamberText);
+
+      for (const text of lines) {
+        const li = document.createElement('li');
+        li.textContent = text;
+        beforeGoListEl.appendChild(li);
+      }
+    };
+
+    const renderSpotDetail = (detail: DiveSiteDetail) => {
+      renderPanelLabels();
+
+      if (titleEl) titleEl.textContent = detail.name;
+      if (locationEl) {
+        locationEl.textContent = `${detail.region[currentLocale]} · ${detail.country[currentLocale]}`;
+      }
+      if (certEl) certEl.textContent = formatCertLabel(detail.minCert, currentLocale);
+      if (depthMinEl) depthMinEl.textContent = `${detail.depthM.min} m`;
+      if (depthAvgEl) depthAvgEl.textContent = `${detail.depthM.avg} m`;
+      if (depthMaxEl) depthMaxEl.textContent = `${detail.depthM.max} m`;
+
+      if (bathySectionEl && bathyEl) {
+        const hasProfile = Boolean(
+          detail.bathymetryProfile && detail.bathymetryProfile.length >= 2,
+        );
+        bathySectionEl.hidden = !hasProfile;
+        if (hasProfile && detail.bathymetryProfile) {
+          bathyEl.innerHTML = renderBathymetrySvg(
+            detail.bathymetryProfile,
+            detail.depthM,
+            currentLocale,
+          );
+        } else {
+          bathyEl.replaceChildren();
+        }
+      }
+
+      if (focusCameraBtn) {
+        focusCameraBtn.hidden = !detail.cameraPreset;
+      }
+
+      if (typesListEl) {
+        typesListEl.replaceChildren();
+        for (const diveType of detail.types) {
+          const li = document.createElement('li');
+          li.className = 'spot-type-chip';
+          li.textContent = formatDiveTypeLabel(diveType, currentLocale);
+          typesListEl.appendChild(li);
+        }
+      }
+
+      if (summaryEl) summaryEl.textContent = detail.summary[currentLocale];
+      renderBeforeYouGo(detail);
+
+      // Phase 6.6 optional editorial sections
+      if (bestForSectionEl && bestForListEl) {
+        const tags = detail.bestFor ?? [];
+        bestForSectionEl.hidden = tags.length === 0;
+        if (bestForLabelEl) bestForLabelEl.textContent = currentLocale === 'es' ? 'Ideal para' : 'Best for';
+        bestForListEl.replaceChildren();
+        for (const tag of tags) {
+          const li = document.createElement('li');
+          li.className = 'spot-type-chip spot-type-chip--bestfor';
+          li.textContent = BEST_FOR_LABELS[tag][currentLocale];
+          bestForListEl.appendChild(li);
+        }
+      }
+
+      if (prosConsSectionEl && prosBlockEl && consBlockEl && prosListEl && consListEl) {
+        const pros = detail.pros?.[currentLocale] ?? [];
+        const cons = detail.cons?.[currentLocale] ?? [];
+        prosConsSectionEl.hidden = pros.length === 0 && cons.length === 0;
+        prosBlockEl.hidden = pros.length === 0;
+        consBlockEl.hidden = cons.length === 0;
+        if (prosLabelEl) prosLabelEl.textContent = currentLocale === 'es' ? 'Lo mejor' : 'Pros';
+        if (consLabelEl) consLabelEl.textContent = currentLocale === 'es' ? 'A tener en cuenta' : 'Cons / Good to know';
+
+        prosListEl.replaceChildren(...pros.map((text) => {
+          const li = document.createElement('li');
+          li.textContent = text;
+          return li;
+        }));
+        consListEl.replaceChildren(...cons.map((text) => {
+          const li = document.createElement('li');
+          li.textContent = text;
+          return li;
+        }));
+      }
+
+      if (faunaSectionEl && faunaListEl) {
+        const fauna = detail.marineLifeDetailed ?? [];
+        faunaSectionEl.hidden = fauna.length === 0;
+        if (faunaLabelEl) faunaLabelEl.textContent = currentLocale === 'es' ? 'Fauna destacada' : 'Marine life';
+        faunaListEl.replaceChildren();
+        for (const sp of fauna) {
+          const li = document.createElement('li');
+          li.className = 'spot-fauna-item';
+          const name = document.createElement('span');
+          name.className = 'spot-fauna-item__name';
+          name.textContent = sp.name[currentLocale];
+          const prob = document.createElement('span');
+          prob.className = `spot-prob-badge spot-prob-badge--${sp.probability}`;
+          prob.textContent = PROB_LABELS[sp.probability][currentLocale];
+          li.append(name, prob);
+          faunaListEl.appendChild(li);
+        }
+      }
+
+      if (mediaSectionEl && mediaGridEl) {
+        const items = detail.media ?? [];
+        mediaSectionEl.hidden = items.length === 0;
+        if (mediaLabelEl) mediaLabelEl.textContent = currentLocale === 'es' ? 'Galería' : 'Gallery';
+        mediaGridEl.replaceChildren();
+        for (const item of items) {
+          const figure = document.createElement('figure');
+          figure.className = 'spot-media-item';
+          const img = document.createElement('img');
+          img.src = item.url;
+          img.alt = item.alt[currentLocale];
+          img.loading = 'lazy';
+          const caption = document.createElement('figcaption');
+          const credit = item.credit ? ` — ${item.credit}${item.license ? ` (${item.license})` : ''}` : '';
+          caption.textContent = `${item.caption[currentLocale]}${credit}`;
+          figure.append(img, caption);
+          mediaGridEl.appendChild(figure);
+        }
+      }
+
+      if (logisticsSectionEl && logisticsListEl) {
+        const log = detail.logistics;
+        const rows: [string, string][] = [];
+        if (log?.nearestAirport) {
+          rows.push([currentLocale === 'es' ? 'Aeropuerto cercano' : 'Nearest airport', log.nearestAirport]);
+        }
+        if (log?.transferTime) {
+          rows.push([currentLocale === 'es' ? 'Traslado' : 'Transfer', log.transferTime[currentLocale]]);
+        }
+        if (typeof log?.typicalDiveDurationMin === 'number') {
+          rows.push([
+            currentLocale === 'es' ? 'Duración típica' : 'Typical dive time',
+            `${log.typicalDiveDurationMin} min`,
+          ]);
+        }
+        if (log?.surfaceIntervalNote) {
+          rows.push([
+            currentLocale === 'es' ? 'Intervalo en superficie' : 'Surface interval',
+            log.surfaceIntervalNote[currentLocale],
+          ]);
+        }
+        if (log?.nonDiverActivities) {
+          rows.push([
+            currentLocale === 'es' ? 'Para acompañantes' : 'Non-divers',
+            log.nonDiverActivities[currentLocale],
+          ]);
+        }
+
+        logisticsSectionEl.hidden = rows.length === 0;
+        if (logisticsLabelEl) {
+          logisticsLabelEl.textContent =
+            currentLocale === 'es' ? 'Logística y acompañantes' : 'Logistics & non-divers';
+        }
+        logisticsListEl.replaceChildren();
+        for (const [label, value] of rows) {
+          const dt = document.createElement('dt');
+          dt.textContent = label;
+          const dd = document.createElement('dd');
+          dd.textContent = value;
+          logisticsListEl.append(dt, dd);
+        }
+      }
+
+      if (bookingSectionEl && bookingContentEl) {
+        const booking = detail.booking;
+        const hasBooking = Boolean(
+          booking?.priceRangeUsd || booking?.bookingTip || (booking?.operators?.length ?? 0) > 0,
+        );
+        bookingSectionEl.hidden = !hasBooking;
+        if (bookingLabelEl) {
+          bookingLabelEl.textContent = currentLocale === 'es' ? 'Dónde reservar' : 'Where to book';
+        }
+        bookingContentEl.replaceChildren();
+
+        if (booking?.priceRangeUsd) {
+          const p = document.createElement('p');
+          p.className = 'spot-booking__price';
+          const unit = PRICE_UNIT_LABELS[booking.priceRangeUsd.unit]?.[currentLocale] ?? '';
+          const prefix = currentLocale === 'es' ? 'Precio orientativo:' : 'Indicative price:';
+          p.textContent = `${prefix} USD ${booking.priceRangeUsd.min}–${booking.priceRangeUsd.max} (${unit})`;
+          bookingContentEl.appendChild(p);
+
+          if (booking.priceRangeUsd.note) {
+            const note = document.createElement('p');
+            note.className = 'spot-booking__note';
+            note.textContent = booking.priceRangeUsd.note[currentLocale];
+            bookingContentEl.appendChild(note);
+          }
+        }
+
+        if (booking?.bookingTip) {
+          const tip = document.createElement('p');
+          tip.className = 'spot-booking__tip';
+          tip.textContent = booking.bookingTip[currentLocale];
+          bookingContentEl.appendChild(tip);
+        }
+
+        if (booking?.operators && booking.operators.length > 0) {
+          const list = document.createElement('div');
+          list.className = 'spot-booking__links';
+          for (const op of booking.operators) {
+            const a = document.createElement('a');
+            a.className = 'spot-booking__link';
+            a.href = op.url;
+            a.target = '_blank';
+            a.rel = 'noopener noreferrer';
+            a.textContent = op.name;
+            list.appendChild(a);
+          }
+          bookingContentEl.appendChild(list);
+        }
+      }
+
+      if (coordsEl) coordsEl.textContent = formatCoordinates(detail.coordinates);
+    };
+
+    const openPanel = () => {
+      setTypesPopoverOpen(false);
+      setLegendOpen(false);
+      panel.classList.add('is-open');
+      panel.setAttribute('aria-hidden', 'false');
+      shell?.classList.add('is-sheet-open');
+    };
+
+    const closePanel = () => {
+      activeRequestId += 1;
+      currentDetail = null;
+      selectedSpotId = null;
+      panel.classList.remove('is-open');
+      panel.setAttribute('aria-hidden', 'true');
+      shell?.classList.remove('is-sheet-open');
+      setLegendOpen(true);
+      syncUrl();
+    };
+
+    const openSpotById = async (id: string, flyCamera: boolean) => {
+      const feature = spotFeatureMap.get(id);
+      if (!feature) return;
+
+      const requestId = ++activeRequestId;
+      selectedSpotId = id;
+      renderPanelLabels();
+      if (titleEl) titleEl.textContent = feature.properties.name;
+      if (locationEl) locationEl.textContent = feature.properties.country[currentLocale];
+      if (summaryEl && currentDetail?.id !== id) {
+        summaryEl.textContent = PANEL_COPY[currentLocale].loadingSummary;
+      }
+      openPanel();
+      syncUrl();
+
+      const detail = await loadSpotDetail(id);
+      if (requestId !== activeRequestId || !detail) return;
+
+      currentDetail = detail;
+      renderSpotDetail(detail);
+
+      if (flyCamera) {
+        engine?.flyToSpot(detail.coordinates, detail.cameraPreset);
+      }
+    };
+
+    engine = createMapLibreGlobeEngine({
+      container,
+      locale: currentLocale,
+      callbacks: {
+        onSpotHover: (event) => {
+          if (!tooltip) return;
+          if (!event || !isFinePointer() || filterState.view === 'list') {
+            tooltip.hidden = true;
+            return;
+          }
+
+          tooltip.textContent = event.spot.name;
+          tooltip.style.transform = `translate3d(${Math.round(event.x)}px, ${Math.round(event.y - 14)}px, 0) translate(-50%, -100%)`;
+          tooltip.hidden = false;
+        },
+        onSpotSelect: (spot) => {
+          if (!spot) {
+            closePanel();
+            return;
+          }
+          const detailParams = new URLSearchParams({
+            return: `${window.location.pathname}${window.location.search}`,
+            lang: currentLocale,
+          });
+          window.location.assign(`/sitio/${encodeURIComponent(spot.id)}?${detailParams.toString()}`);
+        },
+      },
+    });
+
+    topChrome?.addEventListener('wheel', (event) => {
+      if (filterState.view === 'list') return;
+      const target = event.target instanceof Element ? event.target : null;
+      if (target?.closest('.country-picker__menu, .filter-types__popover')) return;
+      event.preventDefault();
+      const zoomDelta = Math.max(-0.5, Math.min(0.5, -event.deltaY * 0.002));
+      engine?.zoomBy(zoomDelta);
+    }, { passive: false });
+
+    applyLocaleStrings();
+    applyFilters(false);
+
+    // Support the previous ?spot=<id> URL by opening the dedicated site page.
+    if (selectedSpotId && spotFeatureMap.has(selectedSpotId)) {
+      const params = new URLSearchParams(window.location.search);
+      params.delete('spot');
+      const returnTo = `${window.location.pathname}${params.size ? `?${params.toString()}` : ''}`;
+      const detailParams = new URLSearchParams({ return: returnTo, lang: currentLocale });
+      window.location.replace(`/sitio/${encodeURIComponent(selectedSpotId)}?${detailParams.toString()}`);
+    } else {
+      const focusId = new URLSearchParams(window.location.search).get('focus');
+      const feature = focusId ? spotFeatureMap.get(focusId) : undefined;
+      if (feature) {
+        void loadSpotDetail(focusId).then((detail) => {
+          if (detail) engine?.flyToSpot(feature.geometry.coordinates, detail.cameraPreset);
+        });
+      }
+    }
+
+    const onReset = () => engine?.resetCamera();
+    const onCloseClick = () => engine?.clearSelection();
+    const onFocusCamera = () => {
+      if (!currentDetail) return;
+      if (filterState.view === 'list') setViewMode('globe');
+      engine?.flyToSpot(currentDetail.coordinates, currentDetail.cameraPreset);
+    };
+
+    const onClearFilters = () => {
+      filterState = { ...DEFAULT_FILTERS, types: [], view: filterState.view };
+      setTypesPopoverOpen(false);
+      applyFilters(true);
+    };
+
+    const onClearMonth = () => {
+      filterState = {
+        ...filterState,
+        month: null,
+        monthWindow: false,
+        preset: filterState.preset === 'best_now' ? null : filterState.preset,
+      };
+      applyFilters(true);
+    };
+
+    const onCertChange = (event: Event) => {
+      const value = (event.currentTarget as HTMLSelectElement).value;
+      filterState = {
+        ...filterState,
+        cert: value === '' ? null : (value as CertificationLevel),
+        preset: null,
+      };
+      applyFilters(true);
+    };
+
+    const onTypesToggle = () => setTypesPopoverOpen(Boolean(typesPopover?.hidden));
+
+    const onTypeClick = (event: Event) => {
+      const btn = (event.target as Element | null)?.closest<HTMLButtonElement>('[data-filter-type]');
+      if (!btn) return;
+      const typeVal = btn.dataset.filterType as DiveType | undefined;
+      if (!typeVal) return;
+
+      const exists = filterState.types.includes(typeVal);
+      const nextTypes = exists
+        ? filterState.types.filter((t) => t !== typeVal)
+        : [...filterState.types, typeVal];
+      const clearSeasonForFirstType = !exists && filterState.types.length === 0;
+
+      filterState = {
+        ...filterState,
+        types: nextTypes,
+        month: clearSeasonForFirstType ? null : filterState.month,
+        monthWindow: clearSeasonForFirstType ? false : filterState.monthWindow,
+        preset: null,
+      };
+      applyFilters(true);
+    };
+
+    const onMonthClick = (event: Event) => {
+      const btn = event.currentTarget as HTMLButtonElement;
+      const raw = btn.dataset.filterMonth ?? '';
+      const nextMonth = raw === '' ? null : Number.parseInt(raw, 10);
+
+      filterState = {
+        ...filterState,
+        month: nextMonth,
+        monthWindow: false,
+        preset: null,
+      };
+      applyFilters(true);
+    };
+
+    const onPresetClick = (event: Event) => {
+      const btn = event.currentTarget as HTMLButtonElement;
+      const preset = btn.dataset.preset as EditorialPreset | undefined;
+      if (!preset) return;
+
+      // Second click clears active preset
+      if (filterState.preset === preset) {
+        onClearFilters();
+        return;
+      }
+
+      if (preset === 'best_now') {
+        const currentMonth = new Date().getMonth() + 1;
+        filterState = {
+          ...DEFAULT_FILTERS,
+          view: filterState.view,
+          month: currentMonth,
+          preset,
+        };
+      } else if (preset === 'calm') {
+        filterState = {
+          ...DEFAULT_FILTERS,
+          view: filterState.view,
+          cert: 'open_water',
+          preset,
+        };
+      } else if (preset === 'pelagic') {
+        filterState = {
+          ...DEFAULT_FILTERS,
+          view: filterState.view,
+          types: ['pelagic'],
+          preset,
+        };
+      } else if (preset === 'wrecks') {
+        filterState = {
+          ...DEFAULT_FILTERS,
+          view: filterState.view,
+          types: ['wreck'],
+          preset,
+        };
+      }
+
+      applyFilters(true);
+    };
+
+    const onLegendCertClick = (event: Event) => {
+      const btn = event.currentTarget as HTMLButtonElement;
+      const cert = btn.dataset.legendCert as CertificationLevel | undefined;
+      if (!cert) return;
+
+      filterState = {
+        ...filterState,
+        cert: filterState.cert === cert ? null : cert,
+        preset: null,
+      };
+      applyFilters(true);
+    };
+
+    const onViewClick = (event: Event) => {
+      const btn = event.currentTarget as HTMLButtonElement;
+      const mode = btn.dataset.viewMode as ViewMode | undefined;
+      if (!mode) return;
+      setViewMode(mode);
+    };
+
+    const onSettingsToggle = () => {
+      const open = Boolean(settingsPanel?.hidden);
+      setSettingsOpen(open);
+      setTypesPopoverOpen(false);
+    };
+
+    const onMapFilterToggle = () => {
+      if (!mapFilterToggle || !mapFilterPanel) return;
+      const open = mapFilterPanel.hidden;
+      mapFilterPanel.hidden = !open;
+      mapFilterToggle.setAttribute('aria-expanded', String(open));
+    };
+
+    const onListSearch = (event: Event) => {
+      filterState = { ...filterState, query: (event.currentTarget as HTMLInputElement).value };
+      applyFilters(true);
+    };
+
+    const onListCountryChange = (event: Event) => {
+      const value = (event.currentTarget as HTMLSelectElement).value;
+      filterState = { ...filterState, country: value || null };
+      applyFilters(true);
+    };
+
+    const onListClear = () => onClearFilters();
+
+    const onDocumentClick = (event: MouseEvent) => {
+      const target = event.target as Node;
+      if (settingsPanel && !settingsRoot?.contains(target)) setSettingsOpen(false);
+      if (
+        typesPopover &&
+        !typesPopover.hidden &&
+        typesWrapper &&
+        !typesWrapper.contains(target)
+      ) {
+        setTypesPopoverOpen(false);
+      }
+    };
+
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (onboarding && !onboarding.hidden && event.key === 'Tab') {
+        const focusable = Array.from(
+          onboarding.querySelectorAll<HTMLElement>(
+            'button:not([disabled]), a[href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])',
+          ),
+        ).filter((element) => element.getClientRects().length > 0);
+        if (focusable.length === 0) {
+          event.preventDefault();
+          onboarding.focus();
+          return;
+        }
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (event.shiftKey && (document.activeElement === first || !onboarding.contains(document.activeElement))) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && (document.activeElement === last || !onboarding.contains(document.activeElement))) {
+          event.preventDefault();
+          first.focus();
+        }
+        return;
+      }
+      if (event.key !== 'Escape') return;
+      if (onboarding && !onboarding.hidden) {
+        setOnboardingOpen(false);
+        return;
+      }
+      if (settingsPanel && !settingsPanel.hidden) {
+        setSettingsOpen(false);
+        return;
+      }
+      if (typesPopover && !typesPopover.hidden) {
+        setTypesPopoverOpen(false);
+        return;
+      }
+      if (panel.classList.contains('is-open')) {
+        engine?.clearSelection();
+      }
+    };
+
+    const onLangClick = (event: Event) => {
+      const btn = event.currentTarget as HTMLButtonElement;
+      const nextLocale = btn.dataset.siteLang;
+      if (nextLocale !== 'es' && nextLocale !== 'en') return;
+      if (nextLocale === currentLocale) return;
+
+      currentLocale = nextLocale;
+      try {
+        window.localStorage.setItem('wheretoscuba-locale', nextLocale);
+      } catch {
+        // Ignore storage errors (private browsing)
+      }
+      engine?.setLocale(currentLocale);
+      applyLocaleStrings();
+      syncFilterControls();
+      if (currentDetail) renderSpotDetail(currentDetail);
+      else renderPanelLabels();
+      if (filterState.view === 'list') renderListView(lastFiltered);
+      setSettingsOpen(false);
+    };
+
+    const onLegendToggle = () => setLegendOpen(!legend?.classList.contains('is-open'));
+    const onLegendClose = () => setLegendOpen(false);
+    const onOnboardingOpen = () => setOnboardingOpen(true);
+    const onOnboardingBackdropClick = (event: MouseEvent) => {
+      if (event.target === onboarding) dismissOnboarding();
+    };
+
+    resetButton?.addEventListener('click', onReset);
+    panelClose?.addEventListener('click', onCloseClick);
+    focusCameraBtn?.addEventListener('click', onFocusCamera);
+    for (const select of certSelects) select.addEventListener('change', onCertChange);
+    typesToggle?.addEventListener('click', onTypesToggle);
+    settingsToggle?.addEventListener('click', onSettingsToggle);
+    mapFilterToggle?.addEventListener('click', onMapFilterToggle);
+    for (const input of filterSearchInputs) input.addEventListener('input', onListSearch);
+    for (const select of filterCountrySelects) select.addEventListener('change', onListCountryChange);
+    listClearButton?.addEventListener('click', onListClear);
+    clearButton?.addEventListener('click', onClearFilters);
+    activeFiltersEl?.addEventListener('click', (event) => {
+      const chip = (event.target as HTMLElement).closest<HTMLButtonElement>('[data-active-filter-key]');
+      if (!chip) return;
+      const key = chip.dataset.activeFilterKey;
+      if (key === 'query') filterState = { ...filterState, query: '' };
+      if (key === 'country') filterState = { ...filterState, country: null };
+      if (key === 'cert') filterState = { ...filterState, cert: null };
+      if (key === 'month') filterState = { ...filterState, month: null };
+      if (key === 'type') filterState = { ...filterState, types: filterState.types.filter((type) => type !== chip.dataset.activeFilterValue) };
+      filterState = { ...filterState, preset: null };
+      applyFilters();
+    });
+    emptyResetButton?.addEventListener('click', onClearFilters);
+    emptyClearMonthBtn?.addEventListener('click', onClearMonth);
+    listEmptyResetBtn?.addEventListener('click', onClearFilters);
+    listEmptyClearMonthBtn?.addEventListener('click', onClearMonth);
+    legendToggle?.addEventListener('click', onLegendToggle);
+    legendClose?.addEventListener('click', onLegendClose);
+    onboardingOpenBtn?.addEventListener('click', onOnboardingOpen);
+    onboardingCloseBtn?.addEventListener('click', dismissOnboarding);
+    onboardingConfirmBtn?.addEventListener('click', dismissOnboarding);
+    onboardingNeverBtn?.addEventListener('click', dismissOnboarding);
+    onboarding?.addEventListener('click', onOnboardingBackdropClick);
+    document.addEventListener('click', onDocumentClick);
+    document.addEventListener('keydown', onKeyDown);
+
+    document.addEventListener('click', onTypeClick);
+    for (const btn of monthButtons) btn.addEventListener('click', onMonthClick);
+    for (const btn of langButtons) btn.addEventListener('click', onLangClick);
+    for (const btn of presetButtons) btn.addEventListener('click', onPresetClick);
+    for (const btn of legendCertButtons) btn.addEventListener('click', onLegendCertClick);
+    for (const btn of viewButtons) btn.addEventListener('click', onViewClick);
+
+    const cleanup = () => {
+      resetButton?.removeEventListener('click', onReset);
+      panelClose?.removeEventListener('click', onCloseClick);
+      focusCameraBtn?.removeEventListener('click', onFocusCamera);
+      for (const select of certSelects) select.removeEventListener('change', onCertChange);
+      typesToggle?.removeEventListener('click', onTypesToggle);
+      settingsToggle?.removeEventListener('click', onSettingsToggle);
+      mapFilterToggle?.removeEventListener('click', onMapFilterToggle);
+      for (const input of filterSearchInputs) input.removeEventListener('input', onListSearch);
+      for (const select of filterCountrySelects) select.removeEventListener('change', onListCountryChange);
+      listClearButton?.removeEventListener('click', onListClear);
+      clearButton?.removeEventListener('click', onClearFilters);
+      emptyResetButton?.removeEventListener('click', onClearFilters);
+      emptyClearMonthBtn?.removeEventListener('click', onClearMonth);
+      listEmptyResetBtn?.removeEventListener('click', onClearFilters);
+      listEmptyClearMonthBtn?.removeEventListener('click', onClearMonth);
+      legendToggle?.removeEventListener('click', onLegendToggle);
+      legendClose?.removeEventListener('click', onLegendClose);
+      onboardingOpenBtn?.removeEventListener('click', onOnboardingOpen);
+      onboardingCloseBtn?.removeEventListener('click', dismissOnboarding);
+      onboardingConfirmBtn?.removeEventListener('click', dismissOnboarding);
+      onboardingNeverBtn?.removeEventListener('click', dismissOnboarding);
+      onboarding?.removeEventListener('click', onOnboardingBackdropClick);
+      document.removeEventListener('click', onDocumentClick);
+      document.removeEventListener('keydown', onKeyDown);
+
+      document.removeEventListener('click', onTypeClick);
+      for (const btn of monthButtons) btn.removeEventListener('click', onMonthClick);
+      for (const btn of langButtons) btn.removeEventListener('click', onLangClick);
+      for (const btn of presetButtons) btn.removeEventListener('click', onPresetClick);
+      for (const btn of legendCertButtons) btn.removeEventListener('click', onLegendCertClick);
+      for (const btn of viewButtons) btn.removeEventListener('click', onViewClick);
+
+      engine?.dispose();
+      engine = null;
+    };
+
+    window.addEventListener('pagehide', cleanup, { once: true });
+    document.addEventListener('astro:before-swap', cleanup, { once: true });
+  }
+
+  mountGlobe();
+</script>

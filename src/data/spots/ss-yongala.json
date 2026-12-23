@@ -1,0 +1,117 @@
+{
+  "id": "ss-yongala",
+  "name": "SS Yongala",
+  "country": {
+    "es": "Australia",
+    "en": "Australia"
+  },
+  "region": {
+    "es": "Gran Barrera de Coral, Queensland",
+    "en": "Great Barrier Reef, Queensland"
+  },
+  "coordinates": [
+    147.6222,
+    -19.3044
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 14,
+    "avg": 22,
+    "max": 30
+  },
+  "types": [
+    "wreck",
+    "pelagic",
+    "drift"
+  ],
+  "headingDeg": 112,
+  "cameraPreset": {
+    "zoom": 7.9,
+    "pitch": 46,
+    "headingDeg": 112
+  },
+  "summary": {
+    "es": "Vapor hundido por un ciclón en 1911 en medio de un fondo arenoso plano. Actúa como imán de vida marina con tortugas, mantas, tiburones toro y meros gigantes.",
+    "en": "Historic 1911 steamer resting on an open sandy plain that acts as a booming oasis for sea turtles, bull sharks, manta rays, and giant Queensland groupers."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "shoulder"
+    },
+    {
+      "month": 2,
+      "rating": "shoulder"
+    },
+    {
+      "month": 3,
+      "rating": "good"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "shoulder"
+    },
+    {
+      "month": 12,
+      "rating": "shoulder"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 18,
+      "depthM": 14
+    },
+    {
+      "distancePct": 36,
+      "depthM": 17
+    },
+    {
+      "distancePct": 52,
+      "depthM": 22
+    },
+    {
+      "distancePct": 68,
+      "depthM": 30
+    },
+    {
+      "distancePct": 84,
+      "depthM": 24
+    },
+    {
+      "distancePct": 100,
+      "depthM": 15.4
+    }
+  ]
+}

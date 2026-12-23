@@ -1,0 +1,117 @@
+{
+  "id": "jardines-de-la-reina",
+  "name": "Jardines de la Reina",
+  "country": {
+    "es": "Cuba",
+    "en": "Cuba"
+  },
+  "region": {
+    "es": "Archipiélago Sur, Ciego de Ávila",
+    "en": "Southern Archipelago, Ciego de Avila"
+  },
+  "coordinates": [
+    -78.96,
+    20.82
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 10,
+    "avg": 18,
+    "max": 30
+  },
+  "types": [
+    "reef",
+    "wall",
+    "pelagic"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "good"
+    },
+    {
+      "month": 7,
+      "rating": "off"
+    },
+    {
+      "month": 8,
+      "rating": "shoulder"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "summary": {
+    "es": "Uno de los ecosistemas de arrecife mejor preservados del Caribe. Su estricto nivel de protección permite bucear junto a tiburones sedosos, de arrecife, meros goliat y corales intactos.",
+    "en": "One of the Caribbean's most pristine marine parks. Strict conservation supports abundant silky and Caribbean reef sharks, goliath groupers, and healthy coral gardens."
+  },
+  "headingDeg": -18,
+  "cameraPreset": {
+    "zoom": 7.5,
+    "pitch": 44,
+    "headingDeg": -18
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 16,
+      "depthM": 6
+    },
+    {
+      "distancePct": 30,
+      "depthM": 10
+    },
+    {
+      "distancePct": 44,
+      "depthM": 24.6
+    },
+    {
+      "distancePct": 62,
+      "depthM": 30
+    },
+    {
+      "distancePct": 82,
+      "depthM": 24.6
+    },
+    {
+      "distancePct": 100,
+      "depthM": 27
+    }
+  ]
+}

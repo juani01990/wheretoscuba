@@ -1,0 +1,115 @@
+{
+  "id": "sistema-ox-bel-ha",
+  "name": "Sistema Ox Bel Ha",
+  "country": {
+    "es": "México",
+    "en": "Mexico"
+  },
+  "region": {
+    "es": "Quintana Roo",
+    "en": "Quintana Roo"
+  },
+  "coordinates": [
+    -87.4883,
+    20.1628
+  ],
+  "minCert": "cave_full",
+  "depthM": {
+    "min": 8,
+    "avg": 16,
+    "max": 28
+  },
+  "types": [
+    "cave"
+  ],
+  "headingDeg": 10,
+  "cameraPreset": {
+    "zoom": 8.6,
+    "pitch": 40,
+    "headingDeg": 10
+  },
+  "summary": {
+    "es": "Uno de los sistemas de cuevas inundadas más extensos del mundo, reservado para buceadores de cueva certificada por sus largos recorridos sin salida directa a superficie.",
+    "en": "One of the world’s longest flooded cave systems, reserved for certified full-cave divers exploring delicate limestone passages beneath the Yucatan jungle."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "shoulder"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "good"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 16,
+      "depthM": 8
+    },
+    {
+      "distancePct": 35,
+      "depthM": 16
+    },
+    {
+      "distancePct": 55,
+      "depthM": 28
+    },
+    {
+      "distancePct": 75,
+      "depthM": 16
+    },
+    {
+      "distancePct": 90,
+      "depthM": 6.4
+    },
+    {
+      "distancePct": 100,
+      "depthM": 0
+    }
+  ]
+}

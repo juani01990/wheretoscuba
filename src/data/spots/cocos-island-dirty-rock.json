@@ -1,0 +1,117 @@
+{
+  "id": "cocos-island-dirty-rock",
+  "name": "Dirty Rock",
+  "country": {
+    "es": "Costa Rica",
+    "en": "Costa Rica"
+  },
+  "region": {
+    "es": "Isla del Coco",
+    "en": "Cocos Island"
+  },
+  "coordinates": [
+    -87.0717,
+    5.5489
+  ],
+  "minCert": "deep",
+  "depthM": {
+    "min": 18,
+    "avg": 28,
+    "max": 40
+  },
+  "types": [
+    "pelagic",
+    "pinnacle",
+    "drift"
+  ],
+  "headingDeg": -65,
+  "cameraPreset": {
+    "zoom": 7.7,
+    "pitch": 50,
+    "headingDeg": -65
+  },
+  "summary": {
+    "es": "Estación de limpieza oceánica en pleno Pacífico donde desfilan grandes escuelas de tiburones martillo, galápagos, rayas águila y tiburón ballena.",
+    "en": "Remote Pacific cleaning station celebrated for massive schooling hammerheads, Galapagos sharks, marble rays, and passing whale sharks."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "good"
+    },
+    {
+      "month": 2,
+      "rating": "good"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "good"
+    },
+    {
+      "month": 8,
+      "rating": "good"
+    },
+    {
+      "month": 9,
+      "rating": "shoulder"
+    },
+    {
+      "month": 10,
+      "rating": "shoulder"
+    },
+    {
+      "month": 11,
+      "rating": "good"
+    },
+    {
+      "month": 12,
+      "rating": "good"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 34
+    },
+    {
+      "distancePct": 18,
+      "depthM": 40
+    },
+    {
+      "distancePct": 36,
+      "depthM": 28
+    },
+    {
+      "distancePct": 50,
+      "depthM": 18
+    },
+    {
+      "distancePct": 66,
+      "depthM": 26.6
+    },
+    {
+      "distancePct": 82,
+      "depthM": 36
+    },
+    {
+      "distancePct": 100,
+      "depthM": 28.8
+    }
+  ]
+}

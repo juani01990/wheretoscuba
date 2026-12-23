@@ -1,0 +1,115 @@
+{
+  "id": "coron-irako-wreck",
+  "name": "Irako Maru",
+  "country": {
+    "es": "Filipinas",
+    "en": "Philippines"
+  },
+  "region": {
+    "es": "Bahía de Coron, Palawan",
+    "en": "Coron Bay, Palawan"
+  },
+  "coordinates": [
+    120.0361,
+    11.9694
+  ],
+  "minCert": "technical",
+  "depthM": {
+    "min": 28,
+    "avg": 36,
+    "max": 43
+  },
+  "types": [
+    "wreck"
+  ],
+  "headingDeg": 145,
+  "cameraPreset": {
+    "zoom": 8.1,
+    "pitch": 48,
+    "headingDeg": 145
+  },
+  "summary": {
+    "es": "Buque frigorífico japonés hundido en 1944 y considerado el pecio mejor conservado de Coron. Su profundidad y galerías interiores favorecen inmersiones técnicas.",
+    "en": "Japanese refrigeration ship sunk in 1944 and widely regarded as Coron’s finest wreck, offering intact compartments ideal for deep and technical divers."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "good"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "shoulder"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 18,
+      "depthM": 28
+    },
+    {
+      "distancePct": 36,
+      "depthM": 31
+    },
+    {
+      "distancePct": 52,
+      "depthM": 36
+    },
+    {
+      "distancePct": 68,
+      "depthM": 43
+    },
+    {
+      "distancePct": 84,
+      "depthM": 37.8
+    },
+    {
+      "distancePct": 100,
+      "depthM": 30.8
+    }
+  ]
+}

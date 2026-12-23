@@ -1,0 +1,66 @@
+---
+---
+
+<aside class="level-legend" data-level-legend aria-label="Leyenda de niveles de buceo">
+  <button
+    type="button"
+    class="level-legend__toggle"
+    data-legend-toggle
+    aria-expanded="true"
+    aria-controls="level-legend-panel"
+  >
+    <span class="level-legend__dots" aria-hidden="true">
+      <span class="legend-dot legend-dot--beginner"></span>
+      <span class="legend-dot legend-dot--intermediate"></span>
+      <span class="legend-dot legend-dot--expert"></span>
+    </span>
+      <span data-legend-toggle-label>Certificación mínima</span>
+  </button>
+
+  <div id="level-legend-panel" class="level-legend__panel" data-legend-panel>
+    <div class="level-legend__head">
+      <span class="level-legend__title" data-legend-title>Certificación mínima</span>
+      <button
+        type="button"
+        class="level-legend__close"
+        data-legend-close
+        aria-label="Ocultar leyenda"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+    </div>
+
+    <ul class="level-legend__list">
+      <li>
+        <button type="button" class="level-legend__item" data-legend-cert="open_water">
+          <span class="legend-dot legend-dot--beginner" aria-hidden="true"></span>
+          <span class="level-legend__text">
+            <strong data-legend-beginner>Principiante (Open Water)</strong>
+            <small data-legend-beginner-sub>Hasta 18 m</small>
+          </span>
+        </button>
+      </li>
+      <li>
+        <button type="button" class="level-legend__item" data-legend-cert="rescue">
+          <span class="legend-dot legend-dot--intermediate" aria-hidden="true"></span>
+          <span class="level-legend__text">
+            <strong data-legend-intermediate>Intermedio (Advanced / Deep)</strong>
+            <small data-legend-intermediate-sub>18–40 m</small>
+          </span>
+        </button>
+      </li>
+      <li>
+        <button type="button" class="level-legend__item" data-legend-cert="cave_full">
+          <span class="legend-dot legend-dot--expert" aria-hidden="true"></span>
+          <span class="level-legend__text">
+            <strong data-legend-expert>Experto / Técnico / Cueva</strong>
+            <small data-legend-expert-sub>&gt;40 m o entorno bajo techo</small>
+          </span>
+        </button>
+      </li>
+    </ul>
+  </div>
+</aside>

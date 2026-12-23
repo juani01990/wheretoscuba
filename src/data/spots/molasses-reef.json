@@ -1,0 +1,116 @@
+{
+  "id": "molasses-reef",
+  "name": "Molasses Reef",
+  "country": {
+    "es": "Estados Unidos",
+    "en": "United States"
+  },
+  "region": {
+    "es": "Key Largo, Florida",
+    "en": "Key Largo, Florida"
+  },
+  "coordinates": [
+    -80.3767,
+    25.0117
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 6,
+    "avg": 12,
+    "max": 18
+  },
+  "types": [
+    "reef",
+    "night"
+  ],
+  "headingDeg": 40,
+  "cameraPreset": {
+    "zoom": 8.1,
+    "pitch": 42,
+    "headingDeg": 40
+  },
+  "summary": {
+    "es": "Uno de los arrecifes más visitados de los Cayos de Florida, ideal para inmersiones poco profundas y nocturnas entre tortugas, morenas y bancos de pargos.",
+    "en": "One of the Florida Keys’ classic shallow reefs, ideal for relaxed day and night dives alongside sea turtles, moray eels, and schooling grunts."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "shoulder"
+    },
+    {
+      "month": 2,
+      "rating": "shoulder"
+    },
+    {
+      "month": 3,
+      "rating": "good"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "shoulder"
+    },
+    {
+      "month": 12,
+      "rating": "shoulder"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 18,
+      "depthM": 4.5
+    },
+    {
+      "distancePct": 38,
+      "depthM": 11
+    },
+    {
+      "distancePct": 58,
+      "depthM": 18
+    },
+    {
+      "distancePct": 78,
+      "depthM": 12
+    },
+    {
+      "distancePct": 92,
+      "depthM": 6
+    },
+    {
+      "distancePct": 100,
+      "depthM": 3
+    }
+  ]
+}

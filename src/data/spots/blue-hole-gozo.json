@@ -1,0 +1,116 @@
+{
+  "id": "blue-hole-gozo",
+  "name": "Blue Hole Gozo",
+  "country": {
+    "es": "Malta",
+    "en": "Malta"
+  },
+  "region": {
+    "es": "Dwejra, Isla de Gozo",
+    "en": "Dwejra, Gozo Island"
+  },
+  "coordinates": [
+    14.1886,
+    36.0531
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 6,
+    "avg": 15,
+    "max": 26
+  },
+  "types": [
+    "cavern_cenote",
+    "wall"
+  ],
+  "headingDeg": -40,
+  "cameraPreset": {
+    "zoom": 8.3,
+    "pitch": 44,
+    "headingDeg": -40
+  },
+  "summary": {
+    "es": "Piscina natural de roca caliza conectada con mar abierto por un amplio arco sumergido a 7 metros, rodeada de paredes y visibilidad mediterránea cristalina.",
+    "en": "Natural limestone sinkhole opening to the Mediterranean through a wide underwater arch at 7 meters, celebrated for clear water and sculpted rock walls."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "off"
+    },
+    {
+      "month": 2,
+      "rating": "off"
+    },
+    {
+      "month": 3,
+      "rating": "shoulder"
+    },
+    {
+      "month": 4,
+      "rating": "shoulder"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "peak"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "shoulder"
+    },
+    {
+      "month": 12,
+      "rating": "off"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 16,
+      "depthM": 6
+    },
+    {
+      "distancePct": 35,
+      "depthM": 15
+    },
+    {
+      "distancePct": 55,
+      "depthM": 26
+    },
+    {
+      "distancePct": 75,
+      "depthM": 15
+    },
+    {
+      "distancePct": 90,
+      "depthM": 4.8
+    },
+    {
+      "distancePct": 100,
+      "depthM": 0
+    }
+  ]
+}

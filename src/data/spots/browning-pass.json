@@ -1,0 +1,117 @@
+{
+  "id": "browning-pass",
+  "name": "Browning Pass",
+  "country": {
+    "es": "Canadá",
+    "en": "Canada"
+  },
+  "region": {
+    "es": "Isla de Vancouver, Columbia Británica",
+    "en": "Vancouver Island, British Columbia"
+  },
+  "coordinates": [
+    -127.6744,
+    50.8314
+  ],
+  "minCert": "rescue",
+  "depthM": {
+    "min": 10,
+    "avg": 20,
+    "max": 30
+  },
+  "types": [
+    "wall",
+    "drift",
+    "macro"
+  ],
+  "headingDeg": 25,
+  "cameraPreset": {
+    "zoom": 7.9,
+    "pitch": 46,
+    "headingDeg": 25
+  },
+  "summary": {
+    "es": "Canal de aguas frías e intensas mareas tapizado de anémonas plumosas, pulpos gigantes del Pacífico y peces lobo. Exige buen control de flotabilidad y corrientes.",
+    "en": "Cold-water tidal pass carpeted in plumose anemones, giant Pacific octopuses, and wolf eels. Strong tidal exchanges reward experienced divers."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "off"
+    },
+    {
+      "month": 2,
+      "rating": "off"
+    },
+    {
+      "month": 3,
+      "rating": "shoulder"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "peak"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "shoulder"
+    },
+    {
+      "month": 12,
+      "rating": "shoulder"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 16,
+      "depthM": 6.5
+    },
+    {
+      "distancePct": 30,
+      "depthM": 10
+    },
+    {
+      "distancePct": 46,
+      "depthM": 25.2
+    },
+    {
+      "distancePct": 64,
+      "depthM": 30
+    },
+    {
+      "distancePct": 84,
+      "depthM": 24.5
+    },
+    {
+      "distancePct": 100,
+      "depthM": 26.4
+    }
+  ]
+}

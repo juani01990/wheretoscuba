@@ -1,0 +1,117 @@
+{
+  "id": "el-hierro-el-bajon",
+  "name": "El Bajón",
+  "country": {
+    "es": "España",
+    "en": "Spain"
+  },
+  "region": {
+    "es": "La Restinga, Islas Canarias",
+    "en": "La Restinga, Canary Islands"
+  },
+  "coordinates": [
+    -17.9889,
+    27.6308
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 9,
+    "avg": 22,
+    "max": 38
+  },
+  "types": [
+    "pinnacle",
+    "pelagic",
+    "wall"
+  ],
+  "headingDeg": -55,
+  "cameraPreset": {
+    "zoom": 8.1,
+    "pitch": 48,
+    "headingDeg": -55
+  },
+  "summary": {
+    "es": "Montaña volcánica submarina dentro de la reserva marina del Mar de las Calmas. Destaca por sus contraluces, grandes medregales, mantas y visibilidad atlántica.",
+    "en": "Volcanic seamount inside El Hierro’s marine reserve praised for dramatic light, schooling amberjacks, visiting rays, and pristine Atlantic visibility."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "good"
+    },
+    {
+      "month": 2,
+      "rating": "good"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "good"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "peak"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "good"
+    },
+    {
+      "month": 12,
+      "rating": "good"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 32.3
+    },
+    {
+      "distancePct": 18,
+      "depthM": 38
+    },
+    {
+      "distancePct": 36,
+      "depthM": 22
+    },
+    {
+      "distancePct": 50,
+      "depthM": 9
+    },
+    {
+      "distancePct": 66,
+      "depthM": 20.9
+    },
+    {
+      "distancePct": 82,
+      "depthM": 34.2
+    },
+    {
+      "distancePct": 100,
+      "depthM": 27.4
+    }
+  ]
+}

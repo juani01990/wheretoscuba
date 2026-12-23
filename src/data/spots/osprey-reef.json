@@ -1,0 +1,117 @@
+{
+  "id": "osprey-reef",
+  "name": "Osprey Reef",
+  "country": {
+    "es": "Australia",
+    "en": "Australia"
+  },
+  "region": {
+    "es": "Mar del Coral, Queensland",
+    "en": "Coral Sea, Queensland"
+  },
+  "coordinates": [
+    146.55,
+    -13.8833
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 12,
+    "avg": 24,
+    "max": 40
+  },
+  "types": [
+    "wall",
+    "pelagic",
+    "reef"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "shoulder"
+    },
+    {
+      "month": 2,
+      "rating": "shoulder"
+    },
+    {
+      "month": 3,
+      "rating": "good"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "shoulder"
+    },
+    {
+      "month": 12,
+      "rating": "shoulder"
+    }
+  ],
+  "summary": {
+    "es": "Atolón oceánico remoto que se eleva abruptamente desde profundidades abisales. Destaca por su excelente visibilidad, paredes cubiertas de gorgonias y presencia constante de tiburones.",
+    "en": "Remote oceanic atoll rising dramatically from deep Coral Sea waters. Renowned for exceptional clarity, gorgonian-draped walls, and reliable reef shark action."
+  },
+  "headingDeg": 130,
+  "cameraPreset": {
+    "zoom": 7.4,
+    "pitch": 52,
+    "headingDeg": 130
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 16,
+      "depthM": 7.2
+    },
+    {
+      "distancePct": 30,
+      "depthM": 12
+    },
+    {
+      "distancePct": 44,
+      "depthM": 32.8
+    },
+    {
+      "distancePct": 62,
+      "depthM": 40
+    },
+    {
+      "distancePct": 82,
+      "depthM": 32.8
+    },
+    {
+      "distancePct": 100,
+      "depthM": 36
+    }
+  ]
+}

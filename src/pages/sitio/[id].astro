@@ -1,0 +1,237 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { formatCertLabel, formatDiveTypeLabel } from '../../lib/spots/labels';
+import { readdir, readFile } from 'node:fs/promises';
+import path from 'node:path';
+import type { DiveSiteDetail, MediaItem } from '../../types/dive-site';
+
+export async function getStaticPaths() {
+  const dataDir = path.join(process.cwd(), 'src', 'data', 'spots');
+  const files = (await readdir(dataDir)).filter((file) => file.endsWith('.json'));
+  return Promise.all(files.map(async (file) => {
+    const spot = JSON.parse(await readFile(path.join(dataDir, file), 'utf8')) as DiveSiteDetail;
+    return { params: { id: spot.id }, props: { spot } };
+  }));
+}
+
+const { spot } = Astro.props as { spot: DiveSiteDetail };
+const locale = Astro.url.searchParams.get('lang') === 'en' ? 'en' : 'es';
+const language = locale;
+const copy = locale === 'es'
+  ? {
+      back: 'Volver a resultados', globe: 'Ver en el globo', minCert: 'Certificación mínima',
+      depth: 'Profundidad', min: 'Mínima', avg: 'Media', max: 'Máxima', types: 'Tipos de inmersión',
+      season: 'Temporada', good: 'Buena', peak: 'Excelente', shoulder: 'Variable', off: 'Fuera de temporada',
+      summary: 'Sobre este sitio', wildlife: 'Vida marina', logistics: 'Cómo llegar y logística',
+      operators: 'Operadores y centros locales', noOperators: 'Todavía no hay operadores locales verificados en el catálogo para este destino.',
+      gallery: 'Imágenes', illustrative: 'Imagen de referencia; no corresponde necesariamente al sitio exacto.',
+      current: 'Corriente', entry: 'Tipo de acceso', coordinates: 'Coordenadas', book: 'Consultar disponibilidad',
+      price: 'Precio orientativo', airport: 'Aeropuerto cercano', transfer: 'Traslado', tip: 'Consejo de reserva',
+      source: 'Crédito de imagen', copied: 'Enlace copiado',
+    }
+  : {
+      back: 'Back to results', globe: 'View on globe', minCert: 'Minimum certification',
+      depth: 'Depth', min: 'Minimum', avg: 'Average', max: 'Maximum', types: 'Dive types',
+      season: 'Season', good: 'Good', peak: 'Peak', shoulder: 'Shoulder', off: 'Off season',
+      summary: 'About this site', wildlife: 'Marine life', logistics: 'Getting there and logistics',
+      operators: 'Local operators and dive centers', noOperators: 'There are no verified local operators recorded for this destination yet.',
+      gallery: 'Images', illustrative: 'Reference image; it may not depict this exact site.',
+      current: 'Current', entry: 'Entry type', coordinates: 'Coordinates', book: 'Check availability',
+      price: 'Indicative price', airport: 'Nearest airport', transfer: 'Transfer', tip: 'Booking tip',
+      source: 'Image credit', copied: 'Link copied',
+    };
+
+const fallbackImages = {
+  wreck: {
+    url: 'https://images.unsplash.com/photo-1700171982658-27b049fa74e7?auto=format&fit=crop&w=1800&q=85',
+    alt: 'Buceador junto a un naufragio submarino',
+    credit: 'Leo Talabardon · Unsplash',
+    creditUrl: 'https://unsplash.com/photos/a-boat-in-the-water-with-a-lot-of-debris-TbocdciUTWA',
+  },
+  cave: {
+    url: 'https://images.unsplash.com/photo-1682687982167-d7fb3ed8541d?auto=format&fit=crop&w=1800&q=85',
+    alt: 'Buceador explorando una caverna submarina',
+    credit: 'NEOM · Unsplash',
+    creditUrl: 'https://unsplash.com/photos/a-scuba-diver-swims-through-an-underwater-cave-yx7TJle8LhM',
+  },
+  pelagic: {
+    url: 'https://images.unsplash.com/photo-1682957205610-6101d3452fba?auto=format&fit=crop&w=1800&q=85',
+    alt: 'Manta raya nadando bajo el agua',
+    credit: 'Levi Arnold · Unsplash',
+    creditUrl: 'https://unsplash.com/photos/a-manta-ray-swimming-in-the-ocean-H2yVSDPYoV4',
+  },
+  reef: {
+    url: 'https://images.unsplash.com/photo-1707343848655-a196bfe88861?auto=format&fit=crop&w=1800&q=85',
+    alt: 'Buceador sobre un arrecife de coral',
+    credit: 'NEOM · Unsplash',
+    creditUrl: 'https://unsplash.com/photos/a-person-swimming-over-a-colorful-coral-reef-eNIGxtOdB10',
+  },
+};
+
+const fallback = spot.types.includes('wreck')
+  ? fallbackImages.wreck
+  : spot.types.includes('cave') || spot.types.includes('cavern_cenote')
+    ? fallbackImages.cave
+    : spot.types.includes('pelagic')
+      ? fallbackImages.pelagic
+      : fallbackImages.reef;
+const fallbackItem: MediaItem = {
+  url: fallback.url,
+  type: 'underwater',
+  alt: { es: fallback.alt, en: fallback.alt },
+  caption: { es: copy.illustrative, en: copy.illustrative },
+  credit: fallback.credit,
+};
+const images = spot.media?.length ? spot.media : [fallbackItem];
+
+const returnCandidate = Astro.url.searchParams.get('return') ?? '/?view=list';
+const returnTo = returnCandidate.startsWith('/') && !returnCandidate.startsWith('//')
+  ? returnCandidate
+  : '/?view=list';
+const returnUrl = new URL(returnTo, 'https://local.invalid');
+const globeParams = new URLSearchParams(returnUrl.search);
+globeParams.delete('spot');
+globeParams.delete('focus');
+globeParams.set('focus', spot.id);
+globeParams.delete('view');
+const globeHref = `/?${globeParams.toString()}`;
+const monthNames = locale === 'es'
+  ? ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic']
+  : ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const ratingLabel = (rating: string) => ({
+  peak: copy.peak,
+  good: copy.good,
+  shoulder: copy.shoulder,
+  off: copy.off,
+}[rating] ?? rating);
+const coordinates = `${Math.abs(spot.coordinates[1]).toFixed(4)}°${spot.coordinates[1] >= 0 ? 'N' : 'S'}, ${Math.abs(spot.coordinates[0]).toFixed(4)}°${spot.coordinates[0] >= 0 ? 'E' : 'W'}`;
+---
+
+<BaseLayout title={`${spot.name} — WhereToScuba`} lang={language} bodyClass="site-detail-body">
+  <main class="site-detail-page" data-site-id={spot.id}>
+    <header class="site-detail-nav">
+      <a class="site-detail-brand" href="/">WhereToScuba</a>
+      <nav aria-label={locale === 'es' ? 'Navegación del sitio' : 'Site navigation'}>
+        <a href={returnTo}>{copy.back}</a>
+        <a class="site-detail-nav__globe" href={globeHref}>{copy.globe}</a>
+      </nav>
+    </header>
+
+    <section class="site-detail-hero">
+      <div class="site-detail-hero__copy">
+        <p class="site-detail-eyebrow">{spot.region[locale]} · {spot.country[locale]}</p>
+        <h1>{spot.name}</h1>
+        <p class="site-detail-hero__summary">{spot.summary[locale]}</p>
+        <div class="site-detail-hero__badges">
+          <span>{copy.minCert}: <strong>{formatCertLabel(spot.minCert, locale)}</strong></span>
+          <span>{copy.depth}: <strong>{spot.depthM.max} m</strong></span>
+        </div>
+      </div>
+      <figure class="site-detail-cover">
+        <img src={images[0].url} alt={images[0].alt[locale]} fetchpriority="high" />
+        <figcaption>
+          {images[0].caption[locale]}
+          {images[0].credit && <a href={images[0].url === fallback.url ? fallback.creditUrl : images[0].url} target="_blank" rel="noopener noreferrer">{images[0].credit}</a>}
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="site-detail-depths" aria-label={copy.depth}>
+      <div><span>{copy.min}</span><strong>{spot.depthM.min} m</strong></div>
+      <div><span>{copy.avg}</span><strong>{spot.depthM.avg} m</strong></div>
+      <div><span>{copy.max}</span><strong>{spot.depthM.max} m</strong></div>
+      <div><span>{copy.coordinates}</span><strong>{coordinates}</strong></div>
+    </section>
+
+    <div class="site-detail-content">
+      <div class="site-detail-main-column">
+        <section class="site-detail-section">
+          <h2>{copy.summary}</h2>
+          <p>{spot.summary[locale]}</p>
+          {spot.pros?.[locale]?.length > 0 && (
+            <ul class="site-detail-highlights">
+              {spot.pros[locale].map((item) => <li>{item}</li>)}
+            </ul>
+          )}
+          {spot.cons?.[locale]?.length > 0 && (
+            <ul class="site-detail-cons">
+              {spot.cons[locale].map((item) => <li>{item}</li>)}
+            </ul>
+          )}
+        </section>
+
+        <section class="site-detail-section">
+          <h2>{copy.season}</h2>
+          <div class="site-detail-months">
+            {spot.monthly.map((month) => (
+              <div class={`site-detail-month site-detail-month--${month.rating}`}>
+                <span>{monthNames[month.month - 1]}</span>
+                <strong>{ratingLabel(month.rating)}</strong>
+                {month.waterTempC != null && <small>{month.waterTempC} °C</small>}
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {spot.marineLifeDetailed?.length > 0 && (
+          <section class="site-detail-section">
+            <h2>{copy.wildlife}</h2>
+            <ul class="site-detail-wildlife">
+              {spot.marineLifeDetailed.map((animal) => (
+                <li><strong>{animal.name[locale]}</strong><span>{animal.probability.replaceAll('_', ' ')}</span></li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {images.length > 1 && (
+          <section class="site-detail-section">
+            <h2>{copy.gallery}</h2>
+            <div class="site-detail-gallery">
+              {images.slice(1).map((image) => <figure><img src={image.url} alt={image.alt[locale]} loading="lazy" /><figcaption>{image.caption[locale]}</figcaption></figure>)}
+            </div>
+          </section>
+        )}
+      </div>
+
+      <aside class="site-detail-aside">
+        <section class="site-detail-aside-section">
+          <h2>{copy.types}</h2>
+          <ul>{spot.types.map((type) => <li>{formatDiveTypeLabel(type, locale)}</li>)}</ul>
+          {spot.current && <p><strong>{copy.current}:</strong> {spot.current.replaceAll('_', ' ')}</p>}
+          {spot.entryTypes?.length > 0 && <p><strong>{copy.entry}:</strong> {spot.entryTypes.join(', ')}</p>}
+        </section>
+
+        {spot.logistics && (
+          <section class="site-detail-aside-section">
+            <h2>{copy.logistics}</h2>
+            {spot.logistics.nearestAirport && <p><strong>{copy.airport}:</strong> {spot.logistics.nearestAirport}</p>}
+            {spot.logistics.transferTime && <p><strong>{copy.transfer}:</strong> {spot.logistics.transferTime[locale]}</p>}
+            {spot.logistics.nonDiverActivities && <p>{spot.logistics.nonDiverActivities[locale]}</p>}
+          </section>
+        )}
+
+        <section class="site-detail-aside-section site-detail-operators">
+          <h2>{copy.operators}</h2>
+          {spot.booking?.operators?.length ? (
+            <ul>
+              {spot.booking.operators.map((operator) => (
+                <li>
+                  <a href={operator.url} target="_blank" rel="noopener noreferrer">{operator.name}</a>
+                  {operator.verifiedAt && <small>{locale === 'es' ? 'Revisado' : 'Reviewed'} {operator.verifiedAt}</small>}
+                </li>
+              ))}
+            </ul>
+          ) : <p>{copy.noOperators}</p>}
+          {spot.booking?.priceRangeUsd && <p><strong>{copy.price}:</strong> USD {spot.booking.priceRangeUsd.min}–{spot.booking.priceRangeUsd.max}</p>}
+          {spot.booking?.bookingTip && <p>{spot.booking.bookingTip[locale]}</p>}
+        </section>
+      </aside>
+    </div>
+
+    <footer class="site-detail-footer">
+      <a href={returnTo}>{copy.back}</a>
+      <a class="site-detail-nav__globe" href={globeHref}>{copy.globe}</a>
+    </footer>
+  </main>
+</BaseLayout>

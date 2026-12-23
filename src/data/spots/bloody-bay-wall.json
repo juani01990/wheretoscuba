@@ -1,0 +1,116 @@
+{
+  "id": "bloody-bay-wall",
+  "name": "Bloody Bay Wall",
+  "country": {
+    "es": "Islas Caimán",
+    "en": "Cayman Islands"
+  },
+  "region": {
+    "es": "Little Cayman",
+    "en": "Little Cayman"
+  },
+  "coordinates": [
+    -80.0758,
+    19.6875
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 6,
+    "avg": 18,
+    "max": 35
+  },
+  "types": [
+    "wall",
+    "reef"
+  ],
+  "headingDeg": -45,
+  "cameraPreset": {
+    "zoom": 8.1,
+    "pitch": 48,
+    "headingDeg": -45
+  },
+  "summary": {
+    "es": "Mítica pared vertical que cae casi desde la superficie hacia el abismo caribeño, con visibilidad excepcional y esponjas gigantes de colores.",
+    "en": "Legendary vertical drop-off plunging straight from shallow coral gardens into the Caribbean abyss, praised for effortless clarity and vivid sponges."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "shoulder"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "good"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 16,
+      "depthM": 3.9
+    },
+    {
+      "distancePct": 30,
+      "depthM": 6
+    },
+    {
+      "distancePct": 46,
+      "depthM": 29.4
+    },
+    {
+      "distancePct": 64,
+      "depthM": 35
+    },
+    {
+      "distancePct": 84,
+      "depthM": 25.6
+    },
+    {
+      "distancePct": 100,
+      "depthM": 30.8
+    }
+  ]
+}

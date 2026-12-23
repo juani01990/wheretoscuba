@@ -1,0 +1,220 @@
+{
+  "id": "ss-thistlegorm",
+  "name": "SS Thistlegorm",
+  "country": {
+    "es": "Egipto",
+    "en": "Egypt"
+  },
+  "region": {
+    "es": "Mar Rojo Norte, Sinaí",
+    "en": "Northern Red Sea, Sinai"
+  },
+  "coordinates": [
+    33.9203,
+    27.8125
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 16,
+    "avg": 24,
+    "max": 32
+  },
+  "types": [
+    "wreck",
+    "drift"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "shoulder"
+    },
+    {
+      "month": 2,
+      "rating": "shoulder"
+    },
+    {
+      "month": 3,
+      "rating": "good"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "shoulder"
+    },
+    {
+      "month": 12,
+      "rating": "shoulder"
+    }
+  ],
+  "summary": {
+    "es": "Carguero británico hundido en 1941 durante la Segunda Guerra Mundial. Sus bodegas conservan motocicletas, camiones Bedford y equipamiento militar convertido en arrecife artificial.",
+    "en": "World War II British cargo ship sunk in 1941. Its holds still preserve motorcycles, Bedford trucks, and military supplies transformed into a thriving artificial reef."
+  },
+  "headingDeg": 145,
+  "cameraPreset": {
+    "zoom": 8.2,
+    "pitch": 52,
+    "headingDeg": 145
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 16,
+      "depthM": 16
+    },
+    {
+      "distancePct": 34,
+      "depthM": 18
+    },
+    {
+      "distancePct": 50,
+      "depthM": 24
+    },
+    {
+      "distancePct": 68,
+      "depthM": 32
+    },
+    {
+      "distancePct": 84,
+      "depthM": 26
+    },
+    {
+      "distancePct": 100,
+      "depthM": 17.6
+    }
+  ],
+  "current": "moderate",
+  "entryTypes": [
+    "boat",
+    "liveaboard"
+  ],
+  "nearestChamberKm": 55,
+  "bestFor": [
+    "wreck_lovers",
+    "photographers",
+    "liveaboard_fans"
+  ],
+  "pros": {
+    "es": [
+      "Uno de los pecios históricos mejor preservados del mundo con vehículos y carga de la Segunda Guerra Mundial.",
+      "Excelente estructura para 2 inmersiones complementarias (exterior + bodegas).",
+      "Abundante vida marina instalada sobre la superestructura y cubierta."
+    ],
+    "en": [
+      "One of the world’s best-preserved WWII wrecks with intact trucks, motorcycles, and cargo.",
+      "Ideal layout for two complementary dives (exterior + cargo holds).",
+      "Thriving marine life colonizing the deck and superstructure."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Puede presentar corrientes moderadas a fuertes durante el descenso por cabo.",
+      "Suele haber varios barcos fondeados al mismo tiempo desde Sharm el-Sheikh.",
+      "La penetración en bodegas requiere buen control de flotabilidad y linterna."
+    ],
+    "en": [
+      "Can experience moderate-to-strong currents on the descent line.",
+      "Multiple day boats often moor simultaneously from Sharm el-Sheikh.",
+      "Hold penetration requires steady buoyancy and a reliable dive light."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "crocodile-fish",
+      "name": {
+        "es": "Pez cocodrilo",
+        "en": "Crocodilefish"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "batfish-school",
+      "name": {
+        "es": "Bancos de peces murciélago",
+        "en": "Schooling batfish"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "giant-moray",
+      "name": {
+        "es": "Morena gigante",
+        "en": "Giant moray eel"
+      },
+      "category": "macro",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Sharm el-Sheikh (SSH)",
+    "transferTime": {
+      "es": "3.5–4 h en barco de día o incluido en vida a bordo",
+      "en": "3.5–4 hr day boat crossing or included on Red Sea liveaboards"
+    },
+    "typicalDiveDurationMin": 45,
+    "surfaceIntervalNote": {
+      "es": "Descanso a bordo del barco fondeado en la zona abrigada de Sha’ab Ali.",
+      "en": "Surface interval aboard your boat moored in the sheltered Sha’ab Ali area."
+    },
+    "nonDiverActivities": {
+      "es": "No es ideal para acompañantes sin buceo por la navegación larga; mejor optar por arrecifes costeros en Sharm.",
+      "en": "Less suited to non-divers due to the long crossing; coastal reefs near Sharm work better."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 140,
+      "max": 220,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida diaria de 2 inmersiones desde Sharm el-Sheikh.",
+        "en": "Indicative for a 2-dive day boat trip from Sharm el-Sheikh."
+      }
+    },
+    "bookingTip": {
+      "es": "En vida a bordo suele hacerse al amanecer, cuando el pecio está prácticamente vacío.",
+      "en": "Liveaboards typically dive the wreck at dawn before day boats arrive."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Egypt",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/egypt/",
+        "verifiedAt": "2026-12-22",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

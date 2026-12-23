@@ -1,0 +1,117 @@
+{
+  "id": "tubbataha-shark-airport",
+  "name": "Shark Airport",
+  "country": {
+    "es": "Filipinas",
+    "en": "Philippines"
+  },
+  "region": {
+    "es": "Mar de Sulú, Tubbataha",
+    "en": "Sulu Sea, Tubbataha"
+  },
+  "coordinates": [
+    119.9083,
+    8.85
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 10,
+    "avg": 22,
+    "max": 35
+  },
+  "types": [
+    "wall",
+    "pelagic",
+    "drift"
+  ],
+  "headingDeg": 80,
+  "cameraPreset": {
+    "zoom": 7.9,
+    "pitch": 48,
+    "headingDeg": 80
+  },
+  "summary": {
+    "es": "Atolón coralino remoto solo accesible en temporada corta de primavera. Su plataforma plana concentra tiburones punta blanca, grises, rayas águila y mantas.",
+    "en": "Remote Sulu Sea atoll accessible only during a brief spring window, featuring shark-lined sandy ledges, sheer coral walls, and passing mantas."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "off"
+    },
+    {
+      "month": 2,
+      "rating": "off"
+    },
+    {
+      "month": 3,
+      "rating": "off"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "off"
+    },
+    {
+      "month": 9,
+      "rating": "off"
+    },
+    {
+      "month": 10,
+      "rating": "off"
+    },
+    {
+      "month": 11,
+      "rating": "off"
+    },
+    {
+      "month": 12,
+      "rating": "off"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 16,
+      "depthM": 6.5
+    },
+    {
+      "distancePct": 30,
+      "depthM": 10
+    },
+    {
+      "distancePct": 46,
+      "depthM": 29.4
+    },
+    {
+      "distancePct": 64,
+      "depthM": 35
+    },
+    {
+      "distancePct": 84,
+      "depthM": 27.9
+    },
+    {
+      "distancePct": 100,
+      "depthM": 30.8
+    }
+  ]
+}

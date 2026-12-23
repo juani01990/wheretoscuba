@@ -1,0 +1,115 @@
+{
+  "id": "truk-san-francisco-maru",
+  "name": "San Francisco Maru",
+  "country": {
+    "es": "Micronesia",
+    "en": "Micronesia"
+  },
+  "region": {
+    "es": "Laguna de Chuuk (Truk)",
+    "en": "Chuuk (Truk) Lagoon"
+  },
+  "coordinates": [
+    151.9114,
+    7.3672
+  ],
+  "minCert": "technical",
+  "depthM": {
+    "min": 42,
+    "avg": 50,
+    "max": 60
+  },
+  "types": [
+    "wreck"
+  ],
+  "headingDeg": 112,
+  "cameraPreset": {
+    "zoom": 8,
+    "pitch": 52,
+    "headingDeg": 112
+  },
+  "summary": {
+    "es": "Conocido como el \"pecio del millón de dólares\" por los tanques y munición aún visibles en cubierta. Profundidad apta exclusivamente para buceo técnico.",
+    "en": "Known as the “Million Dollar Wreck” for the light tanks, trucks, and mines still resting on deck—deep depths suited strictly to technical divers."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "good"
+    },
+    {
+      "month": 7,
+      "rating": "good"
+    },
+    {
+      "month": 8,
+      "rating": "good"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 18,
+      "depthM": 42
+    },
+    {
+      "distancePct": 36,
+      "depthM": 45
+    },
+    {
+      "distancePct": 52,
+      "depthM": 50
+    },
+    {
+      "distancePct": 68,
+      "depthM": 60
+    },
+    {
+      "distancePct": 84,
+      "depthM": 52.5
+    },
+    {
+      "distancePct": 100,
+      "depthM": 46.2
+    }
+  ]
+}

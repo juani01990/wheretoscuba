@@ -1,0 +1,115 @@
+{
+  "id": "zenobia-wreck",
+  "name": "MS Zenobia",
+  "country": {
+    "es": "Chipre",
+    "en": "Cyprus"
+  },
+  "region": {
+    "es": "Lárnaca, Mar Mediterráneo",
+    "en": "Larnaca, Mediterranean Sea"
+  },
+  "coordinates": [
+    33.6539,
+    34.8925
+  ],
+  "minCert": "deep",
+  "depthM": {
+    "min": 16,
+    "avg": 28,
+    "max": 42
+  },
+  "types": [
+    "wreck"
+  ],
+  "headingDeg": 140,
+  "cameraPreset": {
+    "zoom": 8.1,
+    "pitch": 48,
+    "headingDeg": 140
+  },
+  "summary": {
+    "es": "Transbordador sueco de 172 metros hundido en 1980 con decenas de camiones aún encadenados en sus cubiertas. Referente absoluto del buceo en pecios en el Mediterráneo.",
+    "en": "Massive 172-meter roll-on/roll-off ferry sunk in 1980 with dozens of cargo trucks still chained to its decks—the Mediterranean’s premier wreck dive."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "off"
+    },
+    {
+      "month": 2,
+      "rating": "off"
+    },
+    {
+      "month": 3,
+      "rating": "shoulder"
+    },
+    {
+      "month": 4,
+      "rating": "shoulder"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "peak"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "shoulder"
+    },
+    {
+      "month": 12,
+      "rating": "off"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 18,
+      "depthM": 16
+    },
+    {
+      "distancePct": 36,
+      "depthM": 19
+    },
+    {
+      "distancePct": 52,
+      "depthM": 28
+    },
+    {
+      "distancePct": 68,
+      "depthM": 42
+    },
+    {
+      "distancePct": 84,
+      "depthM": 31.5
+    },
+    {
+      "distancePct": 100,
+      "depthM": 17.6
+    }
+  ]
+}

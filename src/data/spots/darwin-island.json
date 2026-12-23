@@ -1,0 +1,117 @@
+{
+  "id": "darwin-island",
+  "name": "Darwin Island",
+  "country": {
+    "es": "Ecuador",
+    "en": "Ecuador"
+  },
+  "region": {
+    "es": "Islas Galápagos Norte",
+    "en": "Northern Galapagos Islands"
+  },
+  "coordinates": [
+    -92.0056,
+    1.6783
+  ],
+  "minCert": "rescue",
+  "depthM": {
+    "min": 15,
+    "avg": 26,
+    "max": 40
+  },
+  "types": [
+    "pelagic",
+    "drift",
+    "wall"
+  ],
+  "headingDeg": -50,
+  "cameraPreset": {
+    "zoom": 7.7,
+    "pitch": 50,
+    "headingDeg": -50
+  },
+  "summary": {
+    "es": "Considerado uno de los sitios más extraordinarios del planeta por el tránsito estacional de tiburones ballena, enormes bancos de martillos y fuertes corrientes oceánicas.",
+    "en": "Widely regarded as one of Earth’s greatest dive sites, famous for seasonal pregnant whale sharks, massive schooling hammerheads, and brisk oceanic currents."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "good"
+    },
+    {
+      "month": 2,
+      "rating": "good"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "good"
+    },
+    {
+      "month": 8,
+      "rating": "good"
+    },
+    {
+      "month": 9,
+      "rating": "peak"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "good"
+    },
+    {
+      "month": 12,
+      "rating": "good"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 16,
+      "depthM": 9.8
+    },
+    {
+      "distancePct": 30,
+      "depthM": 15
+    },
+    {
+      "distancePct": 46,
+      "depthM": 33.6
+    },
+    {
+      "distancePct": 64,
+      "depthM": 40
+    },
+    {
+      "distancePct": 84,
+      "depthM": 32.3
+    },
+    {
+      "distancePct": 100,
+      "depthM": 35.2
+    }
+  ]
+}

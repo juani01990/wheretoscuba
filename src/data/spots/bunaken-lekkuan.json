@@ -1,0 +1,117 @@
+{
+  "id": "bunaken-lekkuan",
+  "name": "Lekuan Walls",
+  "country": {
+    "es": "Indonesia",
+    "en": "Indonesia"
+  },
+  "region": {
+    "es": "Parque Marino de Bunaken",
+    "en": "Bunaken Marine Park"
+  },
+  "coordinates": [
+    124.7564,
+    1.6089
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 5,
+    "avg": 18,
+    "max": 35
+  },
+  "types": [
+    "wall",
+    "reef",
+    "macro"
+  ],
+  "headingDeg": -45,
+  "cameraPreset": {
+    "zoom": 8.2,
+    "pitch": 46,
+    "headingDeg": -45
+  },
+  "summary": {
+    "es": "Impresionantes paredes verticales llenas de corales, grietas y esponjas. Conocido por concentrar decenas de tortugas verdes y carey en un solo recorrido.",
+    "en": "Towering vertical coral walls packed with fissures and sponges, celebrated for spotting dozens of green and hawksbill turtles in a single drift."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "shoulder"
+    },
+    {
+      "month": 2,
+      "rating": "shoulder"
+    },
+    {
+      "month": 3,
+      "rating": "good"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "shoulder"
+    },
+    {
+      "month": 12,
+      "rating": "shoulder"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 16,
+      "depthM": 3.3
+    },
+    {
+      "distancePct": 30,
+      "depthM": 5
+    },
+    {
+      "distancePct": 46,
+      "depthM": 29.4
+    },
+    {
+      "distancePct": 64,
+      "depthM": 35
+    },
+    {
+      "distancePct": 84,
+      "depthM": 25.6
+    },
+    {
+      "distancePct": 100,
+      "depthM": 30.8
+    }
+  ]
+}

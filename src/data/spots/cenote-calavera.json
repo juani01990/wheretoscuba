@@ -1,0 +1,116 @@
+{
+  "id": "cenote-calavera",
+  "name": "Cenote Calavera",
+  "country": {
+    "es": "México",
+    "en": "Mexico"
+  },
+  "region": {
+    "es": "Tulum, Quintana Roo",
+    "en": "Tulum, Quintana Roo"
+  },
+  "coordinates": [
+    -87.4847,
+    20.2239
+  ],
+  "minCert": "cave_full",
+  "depthM": {
+    "min": 6,
+    "avg": 14,
+    "max": 22
+  },
+  "types": [
+    "cave",
+    "cavern_cenote"
+  ],
+  "headingDeg": -5,
+  "cameraPreset": {
+    "zoom": 8.5,
+    "pitch": 42,
+    "headingDeg": -5
+  },
+  "summary": {
+    "es": "Conocido por sus tres aberturas que recuerdan una calavera, da acceso a una espectacular haloclina y a galerías oscuras aptas para buceo de cueva.",
+    "en": "Named for its three skull-like surface openings, offering dramatic light beams, a crisp halocline, and dark limestone passages for certified cave divers."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "shoulder"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "good"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 16,
+      "depthM": 6
+    },
+    {
+      "distancePct": 35,
+      "depthM": 14
+    },
+    {
+      "distancePct": 55,
+      "depthM": 22
+    },
+    {
+      "distancePct": 75,
+      "depthM": 14
+    },
+    {
+      "distancePct": 90,
+      "depthM": 4.8
+    },
+    {
+      "distancePct": 100,
+      "depthM": 0
+    }
+  ]
+}

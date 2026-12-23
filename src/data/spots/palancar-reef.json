@@ -1,0 +1,117 @@
+{
+  "id": "palancar-reef",
+  "name": "Palancar Reef",
+  "country": {
+    "es": "México",
+    "en": "Mexico"
+  },
+  "region": {
+    "es": "Cozumel, Quintana Roo",
+    "en": "Cozumel, Quintana Roo"
+  },
+  "coordinates": [
+    -87.0242,
+    20.3408
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 10,
+    "avg": 18,
+    "max": 30
+  },
+  "types": [
+    "reef",
+    "wall",
+    "drift"
+  ],
+  "headingDeg": 18,
+  "cameraPreset": {
+    "zoom": 8.2,
+    "pitch": 45,
+    "headingDeg": 18
+  },
+  "summary": {
+    "es": "Sistema emblemático de arrecife en Cozumel famoso por sus pináculos de coral, pasadizos iluminados y suaves corrientes con excelente visibilidad.",
+    "en": "Signature Cozumel coral reef system renowned for towering coral pinnacles, sunlit swim-throughs, and effortless drift diving in crystal-clear water."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "shoulder"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "good"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 16,
+      "depthM": 6.5
+    },
+    {
+      "distancePct": 30,
+      "depthM": 10
+    },
+    {
+      "distancePct": 46,
+      "depthM": 25.2
+    },
+    {
+      "distancePct": 64,
+      "depthM": 30
+    },
+    {
+      "distancePct": 84,
+      "depthM": 23.4
+    },
+    {
+      "distancePct": 100,
+      "depthM": 26.4
+    }
+  ]
+}

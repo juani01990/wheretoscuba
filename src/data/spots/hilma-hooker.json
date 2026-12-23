@@ -1,0 +1,117 @@
+{
+  "id": "hilma-hooker",
+  "name": "Hilma Hooker",
+  "country": {
+    "es": "Bonaire",
+    "en": "Bonaire"
+  },
+  "region": {
+    "es": "Costa Sur, Kralendijk",
+    "en": "South Coast, Kralendijk"
+  },
+  "coordinates": [
+    -68.2886,
+    12.1039
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 18,
+    "avg": 24,
+    "max": 30
+  },
+  "types": [
+    "wreck",
+    "reef",
+    "night"
+  ],
+  "headingDeg": 132,
+  "cameraPreset": {
+    "zoom": 8.2,
+    "pitch": 44,
+    "headingDeg": 132
+  },
+  "summary": {
+    "es": "Carguero de 72 metros reposando de costado sobre arena blanca y rodeado de doble arrecife, accesible desde costa y espectacular en inmersión nocturna.",
+    "en": "A 72-meter cargo vessel resting cleanly on its starboard side between double reefs, easy to reach from shore and thrilling for night dives."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "good"
+    },
+    {
+      "month": 7,
+      "rating": "good"
+    },
+    {
+      "month": 8,
+      "rating": "good"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 18,
+      "depthM": 18
+    },
+    {
+      "distancePct": 36,
+      "depthM": 21
+    },
+    {
+      "distancePct": 52,
+      "depthM": 24
+    },
+    {
+      "distancePct": 68,
+      "depthM": 30
+    },
+    {
+      "distancePct": 84,
+      "depthM": 25.5
+    },
+    {
+      "distancePct": 100,
+      "depthM": 19.8
+    }
+  ]
+}

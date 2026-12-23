@@ -1,0 +1,84 @@
+---
+import { ALL_DIVE_TYPES, CERT_ORDER } from '../lib/spots/filters';
+import { formatCertLabel, formatDiveTypeLabel } from '../lib/spots/labels';
+import MonthTimeline from './MonthTimeline.astro';
+import DiveTypeIcon from './DiveTypeIcon.astro';
+---
+
+<section
+  class="spot-list-view"
+  data-spot-list-view
+  aria-label="Lista de destinos de buceo"
+  hidden
+>
+  <div class="spot-list-view__inner">
+    <div class="spot-list-view__header">
+      <h1 class="spot-list-view__title" data-list-title>Destinos de buceo</h1>
+      <p class="spot-list-view__subtitle" data-list-count aria-live="polite"></p>
+    </div>
+    <p class="spot-list-view__filter-summary" data-list-filter-summary aria-live="polite"></p>
+
+    <div class="list-filters" data-list-filters aria-label="Filtros de destinos">
+      <label class="list-filter list-filter--search">
+        <span class="list-filter__label" data-list-search-label>Buscar sitio</span>
+        <input type="search" data-list-search placeholder="Nombre del sitio" autocomplete="off" />
+      </label>
+
+      <label class="list-filter">
+        <span class="list-filter__label" data-list-country-label>País</span>
+        <select data-list-country>
+          <option value="" data-list-country-all>Todos los países</option>
+        </select>
+      </label>
+
+      <label class="list-filter">
+        <span class="list-filter__label" data-list-cert-label>Certificación mínima</span>
+        <select data-filter-cert aria-label="Certificación mínima">
+          <option value="" data-list-cert-all>Todas</option>
+          {CERT_ORDER.map((cert) => <option value={cert}>{formatCertLabel(cert, 'es')}</option>)}
+        </select>
+      </label>
+
+      <details class="list-filter list-filter--types list-filter__types-dropdown">
+        <summary>
+          <span class="list-filter__label" data-list-types-label>Tipo de inmersión</span>
+          <span class="list-filter__type-count" data-list-type-count>0 seleccionados</span>
+          <span class="list-filter__types-caret" aria-hidden="true">⌄</span>
+        </summary>
+        <div class="list-filter__type-options" role="group" aria-label="Tipos de inmersión">
+          {ALL_DIVE_TYPES.map((diveType) => (
+            <button type="button" class="filter-type-chip" data-filter-type={diveType} aria-pressed="false">
+              <DiveTypeIcon type={diveType} />
+              {formatDiveTypeLabel(diveType, 'es')}
+            </button>
+          ))}
+        </div>
+      </details>
+
+      <section class="list-month-section" aria-label="Filtro por mes">
+        <h2 class="list-month-section__title" data-list-month-title>Mes de buceo</h2>
+        <p class="list-month-section__hint" data-list-month-hint>Destinos en su mejor época del año</p>
+        <MonthTimeline inline />
+      </section>
+
+      <button type="button" class="list-filters__clear" data-list-clear hidden>Limpiar filtros</button>
+    </div>
+
+    <div class="spot-list-view__groups" data-spot-list-groups></div>
+
+    <div class="spot-list-view__empty" data-list-empty hidden>
+      <p class="filter-empty__title" data-list-empty-title>No hay sitios que coincidan</p>
+      <p class="filter-empty__desc" data-list-empty-desc>
+        Prueba ampliando el mes, la certificación o quitando algún filtro.
+      </p>
+      <div class="empty-actions">
+        <button type="button" class="filter-empty__btn" data-list-empty-reset>
+          Mostrar todos los sitios
+        </button>
+        <button type="button" class="filter-empty__btn filter-empty__btn--secondary" data-list-empty-clear-month hidden>
+          Quitar filtro de mes
+        </button>
+      </div>
+    </div>
+  </div>
+</section>

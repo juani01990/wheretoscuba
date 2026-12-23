@@ -1,0 +1,117 @@
+{
+  "id": "cabeco-das-cordas",
+  "name": "Cabeço das Cordas",
+  "country": {
+    "es": "Brasil",
+    "en": "Brazil"
+  },
+  "region": {
+    "es": "Fernando de Noronha",
+    "en": "Fernando de Noronha"
+  },
+  "coordinates": [
+    -32.4567,
+    -3.8644
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 18,
+    "avg": 28,
+    "max": 40
+  },
+  "types": [
+    "pinnacle",
+    "pelagic",
+    "drift"
+  ],
+  "headingDeg": -38,
+  "cameraPreset": {
+    "zoom": 8.1,
+    "pitch": 48,
+    "headingDeg": -38
+  },
+  "summary": {
+    "es": "Formación rocosa oceánica profunda frente a Noronha conocida por sus aguas azul intenso, barracudas, jureles, rayas y presencia ocasional de tiburones de arrecife.",
+    "en": "Deep offshore rock pinnacle off Fernando de Noronha prized for electric blue water, barracuda, jacks, rays, and passing reef sharks."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "good"
+    },
+    {
+      "month": 2,
+      "rating": "good"
+    },
+    {
+      "month": 3,
+      "rating": "shoulder"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "shoulder"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "good"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 34
+    },
+    {
+      "distancePct": 18,
+      "depthM": 40
+    },
+    {
+      "distancePct": 36,
+      "depthM": 28
+    },
+    {
+      "distancePct": 50,
+      "depthM": 18
+    },
+    {
+      "distancePct": 66,
+      "depthM": 26.6
+    },
+    {
+      "distancePct": 82,
+      "depthM": 36
+    },
+    {
+      "distancePct": 100,
+      "depthM": 28.8
+    }
+  ]
+}

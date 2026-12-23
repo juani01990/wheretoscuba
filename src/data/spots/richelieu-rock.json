@@ -1,0 +1,117 @@
+{
+  "id": "richelieu-rock",
+  "name": "Richelieu Rock",
+  "country": {
+    "es": "Tailandia",
+    "en": "Thailand"
+  },
+  "region": {
+    "es": "Mar de Andamán, Surin",
+    "en": "Andaman Sea, Surin"
+  },
+  "coordinates": [
+    98.0211,
+    9.3622
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 10,
+    "avg": 22,
+    "max": 35
+  },
+  "types": [
+    "pinnacle",
+    "pelagic",
+    "macro"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "shoulder"
+    },
+    {
+      "month": 6,
+      "rating": "off"
+    },
+    {
+      "month": 7,
+      "rating": "off"
+    },
+    {
+      "month": 8,
+      "rating": "off"
+    },
+    {
+      "month": 9,
+      "rating": "off"
+    },
+    {
+      "month": 10,
+      "rating": "shoulder"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "summary": {
+    "es": "Pináculo en forma de herradura cubierto de corales blandos púrpura. Combina excelente vida macro con visitas estacionales de tiburón ballena y grandes bancos de jureles.",
+    "en": "Horseshoe-shaped limestone pinnacle blanketed in purple soft corals. Pairs rewarding macro life with dense schooling trevally and seasonal whale shark visits."
+  },
+  "headingDeg": 60,
+  "cameraPreset": {
+    "zoom": 8,
+    "pitch": 48,
+    "headingDeg": 60
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 30.8
+    },
+    {
+      "distancePct": 18,
+      "depthM": 35
+    },
+    {
+      "distancePct": 36,
+      "depthM": 22
+    },
+    {
+      "distancePct": 50,
+      "depthM": 10
+    },
+    {
+      "distancePct": 64,
+      "depthM": 20.9
+    },
+    {
+      "distancePct": 82,
+      "depthM": 32.2
+    },
+    {
+      "distancePct": 100,
+      "depthM": 25.2
+    }
+  ]
+}

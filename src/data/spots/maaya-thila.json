@@ -1,0 +1,117 @@
+{
+  "id": "maaya-thila",
+  "name": "Maaya Thila",
+  "country": {
+    "es": "Maldivas",
+    "en": "Maldives"
+  },
+  "region": {
+    "es": "Atolón Ari Norte",
+    "en": "North Ari Atoll"
+  },
+  "coordinates": [
+    72.8858,
+    4.0736
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 6,
+    "avg": 16,
+    "max": 30
+  },
+  "types": [
+    "pinnacle",
+    "night",
+    "pelagic"
+  ],
+  "headingDeg": 88,
+  "cameraPreset": {
+    "zoom": 8.2,
+    "pitch": 46,
+    "headingDeg": 88
+  },
+  "summary": {
+    "es": "Famoso pináculo circular maldivo considerado una de las mejores inmersiones nocturnas del mundo, con tiburones punta blanca, jureles y rayas cazando bajo los focos.",
+    "en": "Iconic Maldivian coral pinnacle hailed as one of the world’s top night dives, where whitetip reef sharks, trevally, and rays actively hunt in the beams."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "good"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "shoulder"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 25.5
+    },
+    {
+      "distancePct": 18,
+      "depthM": 30
+    },
+    {
+      "distancePct": 36,
+      "depthM": 16
+    },
+    {
+      "distancePct": 50,
+      "depthM": 6
+    },
+    {
+      "distancePct": 66,
+      "depthM": 15.2
+    },
+    {
+      "distancePct": 82,
+      "depthM": 27
+    },
+    {
+      "distancePct": 100,
+      "depthM": 21.6
+    }
+  ]
+}

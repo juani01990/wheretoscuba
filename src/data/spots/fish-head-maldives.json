@@ -1,0 +1,117 @@
+{
+  "id": "fish-head-maldives",
+  "name": "Fish Head",
+  "country": {
+    "es": "Maldivas",
+    "en": "Maldives"
+  },
+  "region": {
+    "es": "Atolón Ari Norte",
+    "en": "North Ari Atoll"
+  },
+  "coordinates": [
+    72.9278,
+    3.9222
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 10,
+    "avg": 22,
+    "max": 35
+  },
+  "types": [
+    "pinnacle",
+    "drift",
+    "pelagic"
+  ],
+  "headingDeg": 102,
+  "cameraPreset": {
+    "zoom": 8.2,
+    "pitch": 48,
+    "headingDeg": 102
+  },
+  "summary": {
+    "es": "Área marina protegida también conocida como Mushimasmingili Thila. Sus cuevas y salientes concentran tiburones grises de arrecife, fusileros y grandes napoleones.",
+    "en": "Protected submerged pinnacle also known as Mushimasmingili Thila, packed with gray reef sharks, schooling fusiliers, overhangs, and Napoleon wrasse."
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "good"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "shoulder"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 29.8
+    },
+    {
+      "distancePct": 18,
+      "depthM": 35
+    },
+    {
+      "distancePct": 36,
+      "depthM": 22
+    },
+    {
+      "distancePct": 50,
+      "depthM": 10
+    },
+    {
+      "distancePct": 66,
+      "depthM": 20.9
+    },
+    {
+      "distancePct": 82,
+      "depthM": 31.5
+    },
+    {
+      "distancePct": 100,
+      "depthM": 25.2
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "blue-corner-palau",
+  "name": "Blue Corner",
+  "country": {
+    "es": "Palaos",
+    "en": "Palau"
+  },
+  "region": {
+    "es": "Islas Rock",
+    "en": "Rock Islands"
+  },
+  "coordinates": [
+    134.2219,
+    7.1384
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 12,
+    "avg": 20,
+    "max": 35
+  },
+  "types": [
+    "wall",
+    "drift",
+    "pelagic"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "shoulder"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "good"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "summary": {
+    "es": "Una de las inmersiones de corriente más famosas del Pacífico. Su meseta coralina atrae tiburones grises de arrecife, napoleones, barracudas y grandes bancos de peces.",
+    "en": "One of the Pacific's premier drift dives. Nutrient-rich currents sweep across the coral plateau, attracting gray reef sharks, Napoleon wrasse, barracuda, and dense fish schools."
+  },
+  "headingDeg": 112,
+  "cameraPreset": {
+    "zoom": 7.8,
+    "pitch": 50,
+    "headingDeg": 112
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 16,
+      "depthM": 7.2
+    },
+    {
+      "distancePct": 30,
+      "depthM": 12
+    },
+    {
+      "distancePct": 44,
+      "depthM": 28.7
+    },
+    {
+      "distancePct": 62,
+      "depthM": 35
+    },
+    {
+      "distancePct": 82,
+      "depthM": 28.3
+    },
+    {
+      "distancePct": 100,
+      "depthM": 31.5
+    }
+  ]
+}

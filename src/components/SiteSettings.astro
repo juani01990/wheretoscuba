@@ -1,0 +1,47 @@
+---
+---
+
+<div class="site-settings" data-site-settings>
+  <button
+    type="button"
+    class="site-settings__toggle"
+    data-settings-toggle
+    aria-expanded="false"
+    aria-controls="site-settings-panel"
+    aria-label="Ajustes"
+    title="Ajustes"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="3"></circle>
+      <path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.6a8 8 0 0 1-1.5.9l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.5-.9l-1.7.6-1.4-2.4 1.4-1.1a7 7 0 0 1 0-1.8l-1.4-1.1 1.4-2.4 1.7.6a8 8 0 0 1 1.5-.9l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.5.9l1.7-.6 1.4 2.4-1.4 1.1a7 7 0 0 1 0 1.8Z" transform="translate(-2 -2) scale(.95)"></path>
+    </svg>
+    <span data-settings-label>Ajustes</span>
+  </button>
+
+  <div class="site-settings__panel" id="site-settings-panel" data-settings-panel hidden>
+    <section class="site-settings__section">
+      <p class="site-settings__label" data-settings-view-label>Vista</p>
+      <div class="view-toggle" data-view-toggle-group role="group" aria-label="Vista">
+        <button type="button" class="view-toggle__btn is-active" data-view-mode="globe" aria-pressed="true">
+          <span data-ui="viewGlobe">Globo 3D</span>
+        </button>
+        <button type="button" class="view-toggle__btn" data-view-mode="list" aria-pressed="false">
+          <span data-ui="viewList">Lista</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="site-settings__section">
+      <p class="site-settings__label" data-settings-language-label>Idioma</p>
+      <div class="site-language-toggle" role="group" aria-label="Idioma del sitio">
+        <button type="button" class="site-language-toggle__btn is-active" data-site-lang="es" aria-pressed="true">ES</button>
+        <button type="button" class="site-language-toggle__btn" data-site-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </section>
+
+    <button type="button" class="site-settings__help" data-onboarding-open>
+      <span aria-hidden="true">?</span>
+      <span data-ui="help">Ayuda</span>
+    </button>
+  </div>
+</div>

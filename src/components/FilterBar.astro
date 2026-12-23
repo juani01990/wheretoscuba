@@ -1,0 +1,81 @@
+---
+import { ALL_DIVE_TYPES, CERT_ORDER } from '../lib/spots/filters';
+import { formatCertLabel, formatDiveTypeLabel } from '../lib/spots/labels';
+import EditorialShortcuts from './EditorialShortcuts.astro';
+import DiveTypeIcon from './DiveTypeIcon.astro';
+---
+
+<div class="map-filter">
+  <div class="map-filter__head">
+    <button type="button" class="map-filter__trigger" data-map-filter-toggle aria-expanded="false" aria-controls="map-filter-panel">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M7 12h10m-7 6h4" /></svg>
+      <span data-map-filter-label>Filtros</span>
+      <span class="map-filter__badge" data-map-filter-count hidden>0</span>
+    </button>
+  </div>
+  <div class="map-filter__panel" id="map-filter-panel" data-map-filter-panel hidden>
+    <label class="filter-select-wrap" for="filter-cert">
+      <span class="filter-select-wrap__label" data-filter-cert-label>Certificación mínima</span>
+      <select id="filter-cert" class="filter-select" data-filter-cert>
+        <option value="">Todas</option>
+        {CERT_ORDER.map((cert) => <option value={cert}>{formatCertLabel(cert, 'es')}</option>)}
+      </select>
+    </label>
+
+    <label class="filter-select-wrap map-filter__search-wrap" for="filter-search">
+      <span class="filter-select-wrap__label" data-filter-search-label>Buscar sitio</span>
+      <input id="filter-search" class="filter-select" type="search" data-filter-search placeholder="Nombre del sitio" autocomplete="off" />
+    </label>
+
+    <label class="filter-select-wrap map-filter__country-wrap" for="filter-country">
+      <span class="filter-select-wrap__label" data-filter-country-label>País</span>
+      <select id="filter-country" class="filter-select" data-filter-country aria-label="Filtrar por país">
+        <option value="" data-filter-country-all>Todos los países</option>
+      </select>
+    </label>
+
+    <div class="filter-types" data-filter-types-wrapper>
+      <button
+        type="button"
+        class="filter-types__trigger"
+        data-filter-types-toggle
+        aria-expanded="false"
+        aria-controls="filter-types-popover"
+      >
+        <span data-filter-types-label>Tipo</span>
+        <span class="map-filter__badge" data-filter-types-count hidden>0</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <path d="m6 9 6 6 6-6"></path>
+        </svg>
+      </button>
+      <div
+        id="filter-types-popover"
+        class="filter-types__popover"
+        data-filter-types-popover
+        role="group"
+        aria-label="Tipos de inmersión"
+        hidden
+      >
+        <div class="filter-types__grid">
+          {ALL_DIVE_TYPES.map((diveType) => (
+            <button type="button" class="filter-type-chip" data-filter-type={diveType} aria-pressed="false">
+              <DiveTypeIcon type={diveType} />
+              {formatDiveTypeLabel(diveType, 'es')}
+            </button>
+          ))}
+        </div>
+      </div>
+    </div>
+
+    <div class="map-filter__footer">
+      <span class="filter-counter" data-filter-counter aria-live="polite">60 / 60</span>
+      <button type="button" class="filter-clear-btn" data-filter-clear hidden>Limpiar filtros</button>
+    </div>
+    <div class="filter-active" data-active-filters aria-label="Filtros activos" aria-live="polite" hidden></div>
+
+    <div class="map-filter__quick-filters">
+      <span class="map-filter__quick-label" data-quick-filters-label>Filtros rápidos</span>
+      <EditorialShortcuts />
+    </div>
+  </div>
+</div>

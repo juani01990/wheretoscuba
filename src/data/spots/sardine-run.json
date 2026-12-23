@@ -1,0 +1,116 @@
+{
+  "id": "sardine-run",
+  "name": "Sardine Run",
+  "country": {
+    "es": "Sudáfrica",
+    "en": "South Africa"
+  },
+  "region": {
+    "es": "Wild Coast, Port St. Johns",
+    "en": "Wild Coast, Port St. Johns"
+  },
+  "coordinates": [
+    29.55,
+    -31.6333
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 5,
+    "avg": 14,
+    "max": 25
+  },
+  "types": [
+    "pelagic",
+    "drift"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "off"
+    },
+    {
+      "month": 2,
+      "rating": "off"
+    },
+    {
+      "month": 3,
+      "rating": "off"
+    },
+    {
+      "month": 4,
+      "rating": "off"
+    },
+    {
+      "month": 5,
+      "rating": "shoulder"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "shoulder"
+    },
+    {
+      "month": 9,
+      "rating": "off"
+    },
+    {
+      "month": 10,
+      "rating": "off"
+    },
+    {
+      "month": 11,
+      "rating": "off"
+    },
+    {
+      "month": 12,
+      "rating": "off"
+    }
+  ],
+  "summary": {
+    "es": "Migración invernal de millones de sardinas a lo largo de la costa sudafricana. Reúne delfines, tiburones cobrizos, alcatraces y ballenas en pleno océano abierto.",
+    "en": "Winter migration of millions of sardines along South Africa's Wild Coast, drawing dolphins, bronze whaler sharks, Cape gannets, and Bryde's whales in open water."
+  },
+  "headingDeg": 35,
+  "cameraPreset": {
+    "zoom": 6.8,
+    "pitch": 40,
+    "headingDeg": 35
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 18,
+      "depthM": 3.8
+    },
+    {
+      "distancePct": 36,
+      "depthM": 12.6
+    },
+    {
+      "distancePct": 56,
+      "depthM": 25
+    },
+    {
+      "distancePct": 76,
+      "depthM": 14
+    },
+    {
+      "distancePct": 90,
+      "depthM": 5
+    },
+    {
+      "distancePct": 100,
+      "depthM": 2.5
+    }
+  ]
+}
