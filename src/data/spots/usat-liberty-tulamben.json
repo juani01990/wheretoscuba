@@ -37,51 +37,75 @@
   "monthly": [
     {
       "month": 1,
-      "rating": "shoulder"
+      "rating": "shoulder",
+      "waterTempC": 29,
+      "visibilityM": 24
     },
     {
       "month": 2,
-      "rating": "shoulder"
+      "rating": "shoulder",
+      "waterTempC": 29,
+      "visibilityM": 24
     },
     {
       "month": 3,
-      "rating": "good"
+      "rating": "good",
+      "waterTempC": 29,
+      "visibilityM": 28
     },
     {
       "month": 4,
-      "rating": "good"
+      "rating": "good",
+      "waterTempC": 29,
+      "visibilityM": 28
     },
     {
       "month": 5,
-      "rating": "peak"
+      "rating": "peak",
+      "waterTempC": 28,
+      "visibilityM": 32
     },
     {
       "month": 6,
-      "rating": "peak"
+      "rating": "peak",
+      "waterTempC": 27,
+      "visibilityM": 32
     },
     {
       "month": 7,
-      "rating": "peak"
+      "rating": "peak",
+      "waterTempC": 27,
+      "visibilityM": 32
     },
     {
       "month": 8,
-      "rating": "peak"
+      "rating": "peak",
+      "waterTempC": 27,
+      "visibilityM": 32
     },
     {
       "month": 9,
-      "rating": "good"
+      "rating": "good",
+      "waterTempC": 27,
+      "visibilityM": 28
     },
     {
       "month": 10,
-      "rating": "good"
+      "rating": "good",
+      "waterTempC": 27,
+      "visibilityM": 28
     },
     {
       "month": 11,
-      "rating": "shoulder"
+      "rating": "shoulder",
+      "waterTempC": 28,
+      "visibilityM": 24
     },
     {
       "month": 12,
-      "rating": "shoulder"
+      "rating": "shoulder",
+      "waterTempC": 29,
+      "visibilityM": 24
     }
   ],
   "bathymetryProfile": [

@@ -2488,6 +2488,49 @@ body.site-detail-body {
   color: var(--detail-muted);
 }
 
+.site-detail-eyebrow-link {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.site-detail-pill--link {
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.site-detail-pill--link:hover {
+  background: #e9e1d2;
+  border-color: var(--detail-ink);
+}
+
+.site-detail-gear-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.75rem;
+}
+
+.gear-card {
+  padding: 0.85rem 0.95rem;
+  border: 1px solid rgb(13 32 47 / 16%);
+  border-left: 3px solid var(--buoy);
+  background: #f4efe4;
+}
+
+.gear-card strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  font: 700 0.92rem var(--font-display);
+  color: var(--detail-ink);
+}
+
+.gear-card p {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: #314b5b;
+}
+
 .site-detail-highlights,
 .site-detail-cons {
   display: grid;

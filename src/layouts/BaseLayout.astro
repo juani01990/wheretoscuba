@@ -2,6 +2,11 @@
 import '../styles/global.css';
 import 'maplibre-gl/dist/maplibre-gl.css';
 
+interface AlternateLink {
+  hreflang: string;
+  href: string;
+}
+
 interface Props {
   title?: string;
   description?: string;
@@ -12,6 +17,7 @@ interface Props {
   lang?: 'es' | 'en';
   bodyClass?: string;
   jsonLd?: Record<string, unknown> | Array<Record<string, unknown>>;
+  alternates?: AlternateLink[];
 }
 
 const SITE_NAME = 'WhereToScuba';
@@ -31,6 +37,7 @@ const {
   lang = 'es',
   bodyClass = '',
   jsonLd,
+  alternates,
 } = Astro.props;
 
 const siteBase = (Astro.site?.toString() ?? 'https://wheretoscuba.com/').replace(/\/$/, '');
@@ -38,6 +45,12 @@ const canonicalUrl = canonical ?? new URL(Astro.url.pathname, `${siteBase}/`).to
 const ogImageUrl = ogImage.startsWith('http') ? ogImage : `${siteBase}${ogImage.startsWith('/') ? '' : '/'}${ogImage}`;
 const ogLocale = lang === 'en' ? 'en_US' : 'es_ES';
 const jsonLdBlocks = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
+const hreflangs: AlternateLink[] = alternates?.length
+  ? alternates
+  : [
+      { hreflang: lang, href: canonicalUrl },
+      { hreflang: 'x-default', href: canonicalUrl },
+    ];
 ---
 
 <!doctype html>
@@ -49,8 +62,9 @@ const jsonLdBlocks = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     <meta name="robots" content={robots} />
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
-    <link rel="alternate" hreflang={lang} href={canonicalUrl} />
-    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+    {hreflangs.map((alt) => (
+      <link rel="alternate" hreflang={alt.hreflang} href={alt.href} />
+    ))}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="manifest" href="/site.webmanifest" />
 

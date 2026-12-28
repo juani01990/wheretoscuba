@@ -1,0 +1,98 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { formatCertLabel, formatDiveTypeLabel } from '../../lib/spots/labels';
+import { truncateAtWord } from '../../lib/spots/slugs';
+import { readFile } from 'node:fs/promises';
+import path from 'node:path';
+import type { SpotFeature, SpotsIndexGeoJSON } from '../../types/dive-site';
+
+export async function getStaticPaths() {
+  const slugify = (value: string) =>
+    value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  const indexRaw = await readFile(path.join(process.cwd(), 'src', 'data', 'spots-index.geojson'), 'utf8');
+  const spotsIndex = JSON.parse(indexRaw) as SpotsIndexGeoJSON;
+  const groups = new Map<string, { countryEs: string; countryEn: string; spots: SpotFeature[] }>();
+  for (const f of spotsIndex.features) {
+    const slug = slugify(f.properties.country.es);
+    const existing = groups.get(slug);
+    if (existing) existing.spots.push(f);
+    else groups.set(slug, { countryEs: f.properties.country.es, countryEn: f.properties.country.en, spots: [f] });
+  }
+  return [...groups.entries()].map(([slug, data]) => ({
+    params: { slug },
+    props: data,
+  }));
+}
+
+const { countryEs, countryEn, spots } = Astro.props as { countryEs: string; countryEn: string; spots: SpotFeature[] };
+const siteBase = (Astro.site?.toString() ?? 'https://wheretoscuba.com/').replace(/\/$/, '');
+const canonicalUrl = `${siteBase}/pais/${Astro.params.slug}/`;
+const title = `Bucear en ${countryEs}: ${spots.length} ${spots.length === 1 ? 'sitio destacado' : 'sitios destacados'} | WhereToScuba`;
+const description = truncateAtWord(
+  `Guía de buceo en ${countryEs} (${countryEn}): mejores épocas, profundidades, certificaciones, fotos reales y sitios imprescindibles como ${spots.map((s) => s.properties.name).slice(0, 3).join(', ')}.`,
+  156,
+);
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: title,
+  url: canonicalUrl,
+  description,
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: spots.length,
+    itemListElement: spots.map((s, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: s.properties.name,
+      url: `${siteBase}/sitio/${encodeURIComponent(s.properties.id)}/`,
+    })),
+  },
+};
+---
+
+<BaseLayout title={title} description={description} canonical={canonicalUrl} ogImage={spots[0]?.properties.coverImage} bodyClass="site-detail-body" jsonLd={jsonLd}>
+  <div class="site-detail-page">
+    <header class="site-detail-nav">
+      <a class="site-detail-brand" href="/">WhereToScuba</a>
+      <nav aria-label="Navegación">
+        <a href="/?view=list">Todos los sitios</a>
+        <a class="site-detail-nav__globe" href="/">Ver en el globo</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="site-detail-masthead">
+        <p class="site-detail-eyebrow">País · {spots.length} {spots.length === 1 ? 'sitio' : 'sitios'}</p>
+        <h1>Buceo en {countryEs}</h1>
+        <p class="site-detail-masthead__summary">{description}</p>
+      </div>
+
+      <section class="site-detail-section">
+        <div class="spot-list-group__grid">
+          {spots.map((feature) => (
+            <article class="spot-card">
+              {feature.properties.coverImage && (
+                <div class="spot-card__media">
+                  <img src={feature.properties.coverImage} alt={`${feature.properties.name} en ${countryEs}`} loading="lazy" width="800" height="500" />
+                  <span class="spot-tier-badge spot-card__badge">{formatCertLabel(feature.properties.minCert, 'es')}</span>
+                </div>
+              )}
+              <p class="spot-card__region">{feature.properties.region?.es}</p>
+              <h2 class="spot-card__name">{feature.properties.name}</h2>
+              <p class="spot-card__summary">{feature.properties.summary?.es}</p>
+              <div class="spot-card__meta">
+                <span>Máx. {feature.properties.depthMaxM} m</span>
+                <span>{feature.properties.types.slice(0, 2).map((t) => formatDiveTypeLabel(t, 'es')).join(' · ')}</span>
+              </div>
+              <div class="spot-card__actions">
+                <a class="spot-card__btn spot-card__btn--primary" href={`/sitio/${encodeURIComponent(feature.properties.id)}/`}>Ver ficha</a>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+    </main>
+  </div>
+</BaseLayout>

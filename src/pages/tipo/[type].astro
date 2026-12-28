@@ -1,0 +1,92 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { ALL_DIVE_TYPES } from '../../lib/spots/filters';
+import { formatCertLabel, formatDiveTypeLabel } from '../../lib/spots/labels';
+import { truncateAtWord } from '../../lib/spots/slugs';
+import { readFile } from 'node:fs/promises';
+import path from 'node:path';
+import type { DiveType, SpotFeature, SpotsIndexGeoJSON } from '../../types/dive-site';
+
+export async function getStaticPaths() {
+  const indexRaw = await readFile(path.join(process.cwd(), 'src', 'data', 'spots-index.geojson'), 'utf8');
+  const spotsIndex = JSON.parse(indexRaw) as SpotsIndexGeoJSON;
+  return ALL_DIVE_TYPES.map((diveType) => ({
+    params: { type: diveType },
+    props: {
+      diveType,
+      spots: spotsIndex.features.filter((f) => f.properties.types.includes(diveType)),
+    },
+  }));
+}
+
+const { diveType, spots } = Astro.props as { diveType: DiveType; spots: SpotFeature[] };
+const typeLabel = formatDiveTypeLabel(diveType, 'es');
+const siteBase = (Astro.site?.toString() ?? 'https://wheretoscuba.com/').replace(/\/$/, '');
+const canonicalUrl = `${siteBase}/tipo/${diveType}/`;
+const title = `Buceo de ${typeLabel}: ${spots.length} destinos recomendados | WhereToScuba`;
+const description = truncateAtWord(
+  `Descubre los ${spots.length} mejores sitios de buceo tipo ${typeLabel} del mundo: profundidades, temporadas ideales, fauna marina y fotos reales.`,
+  156,
+);
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: title,
+  url: canonicalUrl,
+  description,
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: spots.length,
+    itemListElement: spots.map((s, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: s.properties.name,
+      url: `${siteBase}/sitio/${encodeURIComponent(s.properties.id)}/`,
+    })),
+  },
+};
+---
+
+<BaseLayout title={title} description={description} canonical={canonicalUrl} ogImage={spots[0]?.properties.coverImage} bodyClass="site-detail-body" jsonLd={jsonLd}>
+  <div class="site-detail-page">
+    <header class="site-detail-nav">
+      <a class="site-detail-brand" href="/">WhereToScuba</a>
+      <nav aria-label="Navegación">
+        <a href="/?view=list">Todos los sitios</a>
+        <a class="site-detail-nav__globe" href={`/?tipo=${diveType}`}>Ver en el globo</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="site-detail-masthead">
+        <p class="site-detail-eyebrow">Tipo de inmersión · {spots.length} sitios</p>
+        <h1>Buceo de {typeLabel}</h1>
+        <p class="site-detail-masthead__summary">{description}</p>
+      </div>
+
+      <section class="site-detail-section">
+        <div class="spot-list-group__grid">
+          {spots.map((feature) => (
+            <article class="spot-card">
+              {feature.properties.coverImage && (
+                <div class="spot-card__media">
+                  <img src={feature.properties.coverImage} alt={`${feature.properties.name} (${typeLabel})`} loading="lazy" width="800" height="500" />
+                  <span class="spot-tier-badge spot-card__badge">{formatCertLabel(feature.properties.minCert, 'es')}</span>
+                </div>
+              )}
+              <p class="spot-card__region">{feature.properties.country.es} · {feature.properties.region?.es}</p>
+              <h2 class="spot-card__name">{feature.properties.name}</h2>
+              <p class="spot-card__summary">{feature.properties.summary?.es}</p>
+              <div class="spot-card__meta">
+                <span>Máx. {feature.properties.depthMaxM} m</span>
+              </div>
+              <div class="spot-card__actions">
+                <a class="spot-card__btn spot-card__btn--primary" href={`/sitio/${encodeURIComponent(feature.properties.id)}/`}>Ver ficha</a>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+    </main>
+  </div>
+</BaseLayout>

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import GlobeCanvas from '../components/GlobeCanvas.astro';
+import { truncateAtWord } from '../lib/spots/slugs';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import type { SpotsIndexGeoJSON } from '../types/dive-site';
@@ -9,9 +10,17 @@ const siteBase = (Astro.site?.toString() ?? 'https://wheretoscuba.com/').replace
 const indexRaw = await readFile(path.join(process.cwd(), 'src', 'data', 'spots-index.geojson'), 'utf8');
 const spotsIndex = JSON.parse(indexRaw) as SpotsIndexGeoJSON;
 
-const title = 'WhereToScuba — Atlas 3D de 80 Sitios de Buceo del Mundo';
-const description =
-  'Descubre 80 destinos de buceo en un globo 3D interactivo. Filtra por mes, certificación mínima, país y tipo de inmersión con guías, fotos y operadores locales.';
+const title = `WhereToScuba — Atlas 3D de ${spotsIndex.features.length} Sitios de Buceo del Mundo`;
+const description = truncateAtWord(
+  `Descubre ${spotsIndex.features.length} destinos de buceo en un globo 3D interactivo. Filtra por mes, certificación, país y tipo con guías, fotos y operadores locales.`,
+  156,
+);
+
+const alternates = [
+  { hreflang: 'es', href: `${siteBase}/` },
+  { hreflang: 'en', href: `${siteBase}/en/` },
+  { hreflang: 'x-default', href: `${siteBase}/` },
+];
 
 const jsonLd = [
   {
@@ -42,6 +51,6 @@ const jsonLd = [
 ];
 ---
 
-<BaseLayout title={title} description={description} canonical={`${siteBase}/`} jsonLd={jsonLd}>
+<BaseLayout title={title} description={description} canonical={`${siteBase}/`} jsonLd={jsonLd} alternates={alternates}>
   <GlobeCanvas />
 </BaseLayout>

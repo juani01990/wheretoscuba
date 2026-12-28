@@ -1,0 +1,104 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { formatCertLabel, formatDiveTypeLabel } from '../../lib/spots/labels';
+import { slugify, truncateAtWord } from '../../lib/spots/slugs';
+import { readFile } from 'node:fs/promises';
+import path from 'node:path';
+import type { SpotsIndexGeoJSON } from '../../types/dive-site';
+
+const siteBase = (Astro.site?.toString() ?? 'https://wheretoscuba.com/').replace(/\/$/, '');
+const indexRaw = await readFile(path.join(process.cwd(), 'src', 'data', 'spots-index.geojson'), 'utf8');
+const spotsIndex = JSON.parse(indexRaw) as SpotsIndexGeoJSON;
+
+const byCountry = new Map<string, typeof spotsIndex.features>();
+for (const f of spotsIndex.features) {
+  const key = f.properties.country.en;
+  const bucket = byCountry.get(key);
+  if (bucket) bucket.push(f);
+  else byCountry.set(key, [f]);
+}
+const sortedCountries = [...byCountry.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+
+const title = 'WhereToScuba — 3D Atlas of 80 World Scuba Dive Sites';
+const description = truncateAtWord(
+  'Explore 80 iconic scuba diving destinations worldwide with monthly water temperature, visibility, depth profiles, gear checklists, real photos, and local operators.',
+  156,
+);
+const alternates = [
+  { hreflang: 'es', href: `${siteBase}/` },
+  { hreflang: 'en', href: `${siteBase}/en/` },
+  { hreflang: 'x-default', href: `${siteBase}/` },
+];
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: title,
+    url: `${siteBase}/en/`,
+    description,
+    inLanguage: 'en',
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: spotsIndex.features.length,
+      itemListElement: spotsIndex.features.map((feature, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: feature.properties.name,
+        url: `${siteBase}/en/sitio/${encodeURIComponent(feature.properties.id)}/`,
+      })),
+    },
+  },
+];
+---
+
+<BaseLayout title={title} description={description} canonical={`${siteBase}/en/`} lang="en" bodyClass="site-detail-body" jsonLd={jsonLd} alternates={alternates}>
+  <div class="site-detail-page">
+    <header class="site-detail-nav">
+      <a class="site-detail-brand" href="/en/">WhereToScuba</a>
+      <nav aria-label="Main navigation">
+        <a href="/">ES</a>
+        <a class="site-detail-nav__globe" href="/">3D Globe</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="site-detail-masthead">
+        <p class="site-detail-eyebrow">{spotsIndex.features.length} dive sites · {sortedCountries.length} countries</p>
+        <h1>World Scuba Diving Atlas</h1>
+        <p class="site-detail-masthead__summary">{description}</p>
+      </div>
+
+      {sortedCountries.map(([country, items]) => (
+        <section class="site-detail-section">
+          <h2>
+            <a class="site-detail-eyebrow-link" href={`/pais/${slugify(items[0].properties.country.es)}/`}>
+              {country}
+            </a>
+          </h2>
+          <div class="spot-list-group__grid">
+            {items.map((feature) => (
+              <article class="spot-card">
+                {feature.properties.coverImage && (
+                  <div class="spot-card__media">
+                    <img src={feature.properties.coverImage} alt={feature.properties.name} loading="lazy" width="800" height="500" />
+                    <span class="spot-tier-badge spot-card__badge">{formatCertLabel(feature.properties.minCert, 'en')}</span>
+                  </div>
+                )}
+                <p class="spot-card__region">{feature.properties.region?.en}</p>
+                <h3 class="spot-card__name">{feature.properties.name}</h3>
+                <p class="spot-card__summary">{feature.properties.summary?.en}</p>
+                <div class="spot-card__meta">
+                  <span>Max {feature.properties.depthMaxM} m</span>
+                  <span>{feature.properties.types.slice(0, 2).map((t) => formatDiveTypeLabel(t, 'en')).join(' · ')}</span>
+                </div>
+                <div class="spot-card__actions">
+                  <a class="spot-card__btn spot-card__btn--primary" href={`/en/sitio/${encodeURIComponent(feature.properties.id)}/`}>View guide</a>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      ))}
+    </main>
+  </div>
+</BaseLayout>

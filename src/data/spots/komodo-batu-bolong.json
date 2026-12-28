@@ -37,51 +37,75 @@
   "monthly": [
     {
       "month": 1,
-      "rating": "shoulder"
+      "rating": "shoulder",
+      "waterTempC": 29,
+      "visibilityM": 24
     },
     {
       "month": 2,
-      "rating": "shoulder"
+      "rating": "shoulder",
+      "waterTempC": 29,
+      "visibilityM": 24
     },
     {
       "month": 3,
-      "rating": "good"
+      "rating": "good",
+      "waterTempC": 29,
+      "visibilityM": 28
     },
     {
       "month": 4,
-      "rating": "good"
+      "rating": "good",
+      "waterTempC": 29,
+      "visibilityM": 28
     },
     {
       "month": 5,
-      "rating": "peak"
+      "rating": "peak",
+      "waterTempC": 28,
+      "visibilityM": 32
     },
     {
       "month": 6,
-      "rating": "peak"
+      "rating": "peak",
+      "waterTempC": 27,
+      "visibilityM": 32
     },
     {
       "month": 7,
-      "rating": "peak"
+      "rating": "peak",
+      "waterTempC": 27,
+      "visibilityM": 32
     },
     {
       "month": 8,
-      "rating": "peak"
+      "rating": "peak",
+      "waterTempC": 27,
+      "visibilityM": 32
     },
     {
       "month": 9,
-      "rating": "good"
+      "rating": "good",
+      "waterTempC": 27,
+      "visibilityM": 28
     },
     {
       "month": 10,
-      "rating": "good"
+      "rating": "good",
+      "waterTempC": 27,
+      "visibilityM": 28
     },
     {
       "month": 11,
-      "rating": "shoulder"
+      "rating": "shoulder",
+      "waterTempC": 28,
+      "visibilityM": 24
     },
     {
       "month": 12,
-      "rating": "shoulder"
+      "rating": "shoulder",
+      "waterTempC": 29,
+      "visibilityM": 24
     }
   ],
   "bathymetryProfile": [
@@ -129,17 +153,19 @@
       "credit": "Wikimedia Commons · Komodo National Park"
     },
     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/TE-2022-50000-belakang.jpg/1280px-TE-2022-50000-belakang.jpg",
+      "url": "https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&w=1280&q=85",
       "type": "underwater",
       "caption": {
-        "es": "Batu Bolong — vista real del destino",
-        "en": "Batu Bolong — real destination highlight"
+        "es": "Batu Bolong — arrecife de coral en Komodo",
+        "en": "Batu Bolong — coral reef in Komodo"
       },
       "alt": {
-        "es": "Batu Bolong, Parque Nacional de Komodo (Indonesia)",
-        "en": "Batu Bolong, Komodo National Park (Indonesia)"
+        "es": "Arrecife de coral en Batu Bolong, Parque Nacional de Komodo (Indonesia)",
+        "en": "Coral reef at Batu Bolong, Komodo National Park (Indonesia)"
       },
-      "credit": "Wikimedia Commons · Komodo National Park"
+      "credit": "Qasim Malick · Unsplash",
+      "width": 1280,
+      "height": 853
     },
     {
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Dharavandhoo_Thila_-_Manata_Black_Pearl.JPG",
@@ -257,6 +283,59 @@
       "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
     },
     "operators": [
+      {
+        "name": "Blue Marlin Komodo",
+        "type": "dive_center",
+        "url": "https://bluemarlindive.com/komodo/",
+        "location": {
+          "es": "Labuan Bajo, Flores",
+          "en": "Labuan Bajo, Flores"
+        },
+        "description": {
+          "es": "Centro PADI 5-Star IDC con flota de lanchas rápidas y salidas diarias al Parque Nacional de Komodo.",
+          "en": "PADI 5-Star IDC resort with fast day boats running daily dives inside Komodo National Park."
+        },
+        "languages": [
+          "EN",
+          "ID",
+          "ES",
+          "DE"
+        ],
+        "ratings": {
+          "google": {
+            "score": 4.6,
+            "reviewCount": 950
+          }
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      },
+      {
+        "name": "Dive Komodo",
+        "type": "dive_center",
+        "url": "https://divekomodo.com/",
+        "location": {
+          "es": "Labuan Bajo, Flores",
+          "en": "Labuan Bajo, Flores"
+        },
+        "description": {
+          "es": "Uno de los operadores pioneros de Labuan Bajo, reconocido por su seguridad y guías experimentados en corrientes.",
+          "en": "Long-running pioneer operator in Labuan Bajo praised for safety and experienced current-diving guides."
+        },
+        "languages": [
+          "EN",
+          "ID",
+          "FR"
+        ],
+        "ratings": {
+          "google": {
+            "score": 4.8,
+            "reviewCount": 600
+          }
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      },
       {
         "name": "PADI Dive Shop Locator — Indonesia",
         "type": "marketplace",

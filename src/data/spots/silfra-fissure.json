@@ -26,51 +26,75 @@
   "monthly": [
     {
       "month": 1,
-      "rating": "off"
+      "rating": "off",
+      "waterTempC": 2,
+      "visibilityM": 100
     },
     {
       "month": 2,
-      "rating": "off"
+      "rating": "off",
+      "waterTempC": 2,
+      "visibilityM": 100
     },
     {
       "month": 3,
-      "rating": "good"
+      "rating": "good",
+      "waterTempC": 2,
+      "visibilityM": 100
     },
     {
       "month": 4,
-      "rating": "shoulder"
+      "rating": "shoulder",
+      "waterTempC": 3,
+      "visibilityM": 100
     },
     {
       "month": 5,
-      "rating": "peak"
+      "rating": "peak",
+      "waterTempC": 3,
+      "visibilityM": 100
     },
     {
       "month": 6,
-      "rating": "peak"
+      "rating": "peak",
+      "waterTempC": 4,
+      "visibilityM": 100
     },
     {
       "month": 7,
-      "rating": "peak"
+      "rating": "peak",
+      "waterTempC": 4,
+      "visibilityM": 100
     },
     {
       "month": 8,
-      "rating": "peak"
+      "rating": "peak",
+      "waterTempC": 4,
+      "visibilityM": 100
     },
     {
       "month": 9,
-      "rating": "shoulder"
+      "rating": "shoulder",
+      "waterTempC": 4,
+      "visibilityM": 100
     },
     {
       "month": 10,
-      "rating": "good"
+      "rating": "good",
+      "waterTempC": 4,
+      "visibilityM": 100
     },
     {
       "month": 11,
-      "rating": "off"
+      "rating": "off",
+      "waterTempC": 3,
+      "visibilityM": 100
     },
     {
       "month": 12,
-      "rating": "off"
+      "rating": "off",
+      "waterTempC": 3,
+      "visibilityM": 100
     }
   ],
   "summary": {
@@ -250,6 +274,59 @@
       "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
     },
     "operators": [
+      {
+        "name": "DIVE.IS",
+        "type": "dive_center",
+        "url": "https://www.dive.is/",
+        "location": {
+          "es": "Reykjavík / Þingvellir",
+          "en": "Reykjavik / Thingvellir"
+        },
+        "description": {
+          "es": "Especialistas pioneros en buceo con traje seco y snorkel en la fisura de Silfra, ganadores de Travelers Choice.",
+          "en": "Pioneer specialists in drysuit diving and snorkeling at Silfra Fissure, multiple Travelers Choice winners."
+        },
+        "languages": [
+          "EN",
+          "IS",
+          "DE"
+        ],
+        "ratings": {
+          "tripadvisor": {
+            "score": 5
+          }
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      },
+      {
+        "name": "Arctic Adventures",
+        "type": "dive_center",
+        "url": "https://adventures.is/",
+        "location": {
+          "es": "Reykjavík / Þingvellir",
+          "en": "Reykjavik / Thingvellir"
+        },
+        "description": {
+          "es": "Gran operador de aventura con excursiones guiadas a Silfra y paquetes combinados con el Círculo Dorado.",
+          "en": "Major adventure operator running guided Silfra tours and Golden Circle combo itineraries."
+        },
+        "languages": [
+          "EN",
+          "IS",
+          "ES"
+        ],
+        "ratings": {
+          "google": {
+            "score": 4.7
+          },
+          "tripadvisor": {
+            "score": 4.7
+          }
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      },
       {
         "name": "PADI Dive Shop Locator — Iceland",
         "type": "marketplace",

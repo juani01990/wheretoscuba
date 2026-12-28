@@ -27,51 +27,75 @@
   "monthly": [
     {
       "month": 1,
-      "rating": "shoulder"
+      "rating": "shoulder",
+      "waterTempC": 25,
+      "visibilityM": 16
     },
     {
       "month": 2,
-      "rating": "shoulder"
+      "rating": "shoulder",
+      "waterTempC": 25,
+      "visibilityM": 16
     },
     {
       "month": 3,
-      "rating": "shoulder"
+      "rating": "shoulder",
+      "waterTempC": 25,
+      "visibilityM": 16
     },
     {
       "month": 4,
-      "rating": "good"
+      "rating": "good",
+      "waterTempC": 24,
+      "visibilityM": 20
     },
     {
       "month": 5,
-      "rating": "good"
+      "rating": "good",
+      "waterTempC": 23,
+      "visibilityM": 20
     },
     {
       "month": 6,
-      "rating": "peak"
+      "rating": "peak",
+      "waterTempC": 21,
+      "visibilityM": 23
     },
     {
       "month": 7,
-      "rating": "peak"
+      "rating": "peak",
+      "waterTempC": 20,
+      "visibilityM": 23
     },
     {
       "month": 8,
-      "rating": "peak"
+      "rating": "peak",
+      "waterTempC": 20,
+      "visibilityM": 23
     },
     {
       "month": 9,
-      "rating": "peak"
+      "rating": "peak",
+      "waterTempC": 20,
+      "visibilityM": 23
     },
     {
       "month": 10,
-      "rating": "peak"
+      "rating": "peak",
+      "waterTempC": 21,
+      "visibilityM": 23
     },
     {
       "month": 11,
-      "rating": "good"
+      "rating": "good",
+      "waterTempC": 23,
+      "visibilityM": 20
     },
     {
       "month": 12,
-      "rating": "shoulder"
+      "rating": "shoulder",
+      "waterTempC": 24,
+      "visibilityM": 16
     }
   ],
   "summary": {

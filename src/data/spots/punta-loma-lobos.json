@@ -26,51 +26,75 @@
   "monthly": [
     {
       "month": 1,
-      "rating": "peak"
+      "rating": "peak",
+      "waterTempC": 17,
+      "visibilityM": 16
     },
     {
       "month": 2,
-      "rating": "peak"
+      "rating": "peak",
+      "waterTempC": 18,
+      "visibilityM": 16
     },
     {
       "month": 3,
-      "rating": "peak"
+      "rating": "peak",
+      "waterTempC": 17,
+      "visibilityM": 16
     },
     {
       "month": 4,
-      "rating": "good"
+      "rating": "good",
+      "waterTempC": 16,
+      "visibilityM": 14
     },
     {
       "month": 5,
-      "rating": "shoulder"
+      "rating": "shoulder",
+      "waterTempC": 14,
+      "visibilityM": 11
     },
     {
       "month": 6,
-      "rating": "shoulder"
+      "rating": "shoulder",
+      "waterTempC": 12,
+      "visibilityM": 11
     },
     {
       "month": 7,
-      "rating": "shoulder"
+      "rating": "shoulder",
+      "waterTempC": 10,
+      "visibilityM": 11
     },
     {
       "month": 8,
-      "rating": "shoulder"
+      "rating": "shoulder",
+      "waterTempC": 10,
+      "visibilityM": 11
     },
     {
       "month": 9,
-      "rating": "shoulder"
+      "rating": "shoulder",
+      "waterTempC": 10,
+      "visibilityM": 11
     },
     {
       "month": 10,
-      "rating": "good"
+      "rating": "good",
+      "waterTempC": 11,
+      "visibilityM": 14
     },
     {
       "month": 11,
-      "rating": "good"
+      "rating": "good",
+      "waterTempC": 14,
+      "visibilityM": 14
     },
     {
       "month": 12,
-      "rating": "peak"
+      "rating": "peak",
+      "waterTempC": 16,
+      "visibilityM": 16
     }
   ],
   "summary": {
@@ -249,6 +273,30 @@
       "en": "Book ahead in peak season and confirm thermal gear requirements for the water temperature."
     },
     "operators": [
+      {
+        "name": "Lobo Larsen Buceo",
+        "type": "dive_center",
+        "url": "https://lobolarsen.com/",
+        "location": {
+          "es": "Blvd. Almirante Brown 860, Puerto Madryn",
+          "en": "Blvd. Almirante Brown 860, Puerto Madryn"
+        },
+        "description": {
+          "es": "Operador local especializado en salidas de buceo y snorkel con lobos marinos en la reserva de Punta Loma.",
+          "en": "Local operator specializing in scuba diving and snorkeling excursions with sea lions at Punta Loma."
+        },
+        "languages": [
+          "ES",
+          "EN"
+        ],
+        "ratings": {
+          "google": {
+            "score": 4.4
+          }
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      },
       {
         "name": "PADI Dive Shop Locator — Argentina",
         "type": "marketplace",
