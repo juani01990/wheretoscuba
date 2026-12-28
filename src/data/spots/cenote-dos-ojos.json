@@ -173,6 +173,51 @@
       "en": "Guided snorkeling in the open pool, swimming, and jungle trails."
     }
   },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Entrance_to_Dos_Ojos.JPG/1280px-Entrance_to_Dos_Ojos.JPG",
+      "type": "underwater",
+      "caption": {
+        "es": "Cenote Dos Ojos — vista real del destino",
+        "en": "Cenote Dos Ojos — real destination highlight"
+      },
+      "alt": {
+        "es": "Cenote Dos Ojos, Riviera Maya, Quintana Roo (México)",
+        "en": "Cenote Dos Ojos, Riviera Maya, Quintana Roo (Mexico)"
+      },
+      "credit": "Wikimedia Commons · Dos Ojos"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — inmersión en Cenote Dos Ojos",
+        "en": "Coral reef — diving at Cenote Dos Ojos"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/1280px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga carey",
+        "en": "Highlight: Hawksbill sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga carey — inmersión en Cenote Dos Ojos",
+        "en": "Hawksbill sea turtle — diving at Cenote Dos Ojos"
+      },
+      "credit": "Wikimedia Commons · Hawksbill sea turtle",
+      "width": 1280,
+      "height": 853
+    }
+  ],
   "booking": {
     "priceRangeUsd": {
       "min": 130,
@@ -188,6 +233,57 @@
       "en": "Book the earliest morning slot to avoid crowds and catch crisp angled sunbeams."
     },
     "operators": [
+      {
+        "name": "Koox Diving",
+        "type": "dive_center",
+        "url": "https://kooxdiving.com/",
+        "location": {
+          "es": "Tulum, Quintana Roo",
+          "en": "Tulum, Quintana Roo"
+        },
+        "description": {
+          "es": "Operador local especializado en excursiones guiadas de caverna a Dos Ojos, El Pit y cenotes de la Riviera Maya.",
+          "en": "Local operator specializing in guided cavern dives at Dos Ojos, El Pit, and Riviera Maya cenotes."
+        },
+        "languages": [
+          "ES",
+          "EN",
+          "FR"
+        ],
+        "ratings": {
+          "google": {
+            "score": 4.8,
+            "reviewCount": 275
+          }
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      },
+      {
+        "name": "Mexidivers",
+        "type": "dive_center",
+        "url": "https://mexidivers.com/",
+        "location": {
+          "es": "Tulum, Quintana Roo",
+          "en": "Tulum, Quintana Roo"
+        },
+        "description": {
+          "es": "Centro familiar de grupos pequeños que recorre las rutas Barbie Line y Bat Cave en Cenote Dos Ojos.",
+          "en": "Family-run small-group dive center guiding both the Barbie Line and Bat Cave routes in Dos Ojos."
+        },
+        "languages": [
+          "ES",
+          "EN"
+        ],
+        "ratings": {
+          "google": {
+            "score": 4.9,
+            "reviewCount": 310
+          }
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      },
       {
         "name": "PADI Dive Shop Locator — Tulum",
         "type": "marketplace",

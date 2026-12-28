@@ -1,0 +1,266 @@
+{
+  "id": "cabo-de-palos-bajo-de-fuera",
+  "name": "Bajo de Fuera",
+  "country": {
+    "es": "España",
+    "en": "Spain"
+  },
+  "region": {
+    "es": "Cabo de Palos, Murcia",
+    "en": "Cabo de Palos, Murcia"
+  },
+  "coordinates": [
+    -0.6744,
+    37.6556
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 14,
+    "avg": 25,
+    "max": 38
+  },
+  "types": [
+    "pinnacle",
+    "wreck",
+    "pelagic"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "shoulder"
+    },
+    {
+      "month": 2,
+      "rating": "shoulder"
+    },
+    {
+      "month": 3,
+      "rating": "shoulder"
+    },
+    {
+      "month": 4,
+      "rating": "shoulder"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "peak"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "shoulder"
+    },
+    {
+      "month": 12,
+      "rating": "shoulder"
+    }
+  ],
+  "summary": {
+    "es": "Pináculo emblemático de la Reserva Marina de Cabo de Palos – Islas Hormigas, célebre por sus enormes meros, bancos de espetones y restos de naufragios históricos.",
+    "en": "Flagship seamount in the Cabo de Palos Marine Reserve, prized for giant dusky groupers, schooling barracuda, and historic Mediterranean shipwrecks."
+  },
+  "headingDeg": 25,
+  "cameraPreset": {
+    "zoom": 4,
+    "pitch": 22,
+    "headingDeg": 25
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 20,
+      "depthM": 12.6
+    },
+    {
+      "distancePct": 40,
+      "depthM": 25
+    },
+    {
+      "distancePct": 65,
+      "depthM": 38
+    },
+    {
+      "distancePct": 85,
+      "depthM": 31.5
+    },
+    {
+      "distancePct": 100,
+      "depthM": 14
+    }
+  ],
+  "current": "moderate",
+  "entryTypes": [
+    "boat"
+  ],
+  "nearestChamberKm": 32,
+  "bestFor": [
+    "photographers",
+    "shark_seekers"
+  ],
+  "pros": {
+    "es": [
+      "Una de las mayores concentraciones de meros del Mediterráneo.",
+      "Acceso rápido en lancha desde el puerto de Cabo de Palos.",
+      "Cupos estrictos que protegen el arrecife."
+    ],
+    "en": [
+      "Among the highest densities of dusky groupers in the Mediterranean.",
+      "Quick boat ride from Cabo de Palos harbor.",
+      "Protected daily diver quotas keep the reserve thriving."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Corrientes cambiantes en la cima del pináculo.",
+      "La reserva exige experiencia previa y flotabilidad controlada."
+    ],
+    "en": [
+      "Shifting currents around the pinnacle summit.",
+      "Reserve rules require proven experience and steady buoyancy."
+    ]
+  },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Cartagena%2C_Mar_Menor%2C_i_Cap_de_Pals_%28foto_sat%C3%A8l%C2%B7lit%29.jpg/1280px-Cartagena%2C_Mar_Menor%2C_i_Cap_de_Pals_%28foto_sat%C3%A8l%C2%B7lit%29.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Bajo de Fuera — vista real del destino",
+        "en": "Bajo de Fuera — real destination highlight"
+      },
+      "alt": {
+        "es": "Bajo de Fuera, Cabo de Palos, Murcia (España)",
+        "en": "Bajo de Fuera, Cabo de Palos, Murcia (Spain)"
+      },
+      "credit": "Wikimedia Commons · Cabo de Palos",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Faro_Cabo_de_Palos.jpg/1280px-Faro_Cabo_de_Palos.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Bajo de Fuera — vista real del destino",
+        "en": "Bajo de Fuera — real destination highlight"
+      },
+      "alt": {
+        "es": "Bajo de Fuera, Cabo de Palos, Murcia (España)",
+        "en": "Bajo de Fuera, Cabo de Palos, Murcia (Spain)"
+      },
+      "credit": "Wikimedia Commons · Cabo de Palos",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Mero_%28Epinephelus_marginatus%29%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-15%2C_DD_34.jpg/3840px-Mero_%28Epinephelus_marginatus%29%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-15%2C_DD_34.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Mero mediterráneo",
+        "en": "Highlight: Dusky grouper"
+      },
+      "alt": {
+        "es": "Mero mediterráneo — fauna y buceo en Bajo de Fuera",
+        "en": "Dusky grouper — marine life & diving at Bajo de Fuera"
+      },
+      "credit": "Wikimedia Commons · Dusky grouper",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Gran_barracuda_%28Sphyraena_barracuda%29%2C_Yeda%2C_Arabia_Saudita%2C_2025-05-20%2C_DD_118.jpg/3840px-Gran_barracuda_%28Sphyraena_barracuda%29%2C_Yeda%2C_Arabia_Saudita%2C_2025-05-20%2C_DD_118.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Gran barracuda",
+        "en": "Highlight: Great barracuda"
+      },
+      "alt": {
+        "es": "Gran barracuda — fauna y buceo en Bajo de Fuera",
+        "en": "Great barracuda — marine life & diving at Bajo de Fuera"
+      },
+      "credit": "Wikimedia Commons · Great barracuda",
+      "width": 1280,
+      "height": 853
+    }
+  ],
+  "marineLifeDetailed": [
+    {
+      "id": "mero-med",
+      "name": {
+        "es": "Mero mediterráneo gigante",
+        "en": "Giant dusky grouper"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "espeton",
+      "name": {
+        "es": "Bancos de espetones y dentones",
+        "en": "Schooling barracuda & dentex"
+      },
+      "category": "reef_fish",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Murcia (RMU) / Alicante (ALC)",
+    "transferTime": {
+      "es": "Acceso coordinado con centros de buceo en Cabo de Palos, Murcia.",
+      "en": "Access arranged through local dive centers in Cabo de Palos, Murcia."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de salida entre inmersiones.",
+      "en": "Surface interval aboard the boat or at the shore base between dives."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 65,
+      "max": 110,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y confirma equipo requerido según temperatura del agua.",
+      "en": "Book ahead in peak season and confirm thermal gear requirements for the water temperature."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Spain",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/spain/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Bajo de Fuera (Cabo de Palos, Murcia).",
+          "en": "Official directory of verified PADI dive centers operating trips to Bajo de Fuera (Cabo de Palos, Murcia)."
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

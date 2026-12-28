@@ -1,0 +1,258 @@
+{
+  "id": "lofoten-saltstraumen",
+  "name": "Saltstraumen",
+  "country": {
+    "es": "Noruega",
+    "en": "Norway"
+  },
+  "region": {
+    "es": "Bodø, Nordland",
+    "en": "Bodø, Nordland"
+  },
+  "coordinates": [
+    14.6144,
+    67.2306
+  ],
+  "minCert": "rescue",
+  "depthM": {
+    "min": 10,
+    "avg": 20,
+    "max": 35
+  },
+  "types": [
+    "drift",
+    "wall",
+    "macro"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "shoulder"
+    },
+    {
+      "month": 2,
+      "rating": "shoulder"
+    },
+    {
+      "month": 3,
+      "rating": "shoulder"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "peak"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "shoulder"
+    },
+    {
+      "month": 12,
+      "rating": "shoulder"
+    }
+  ],
+  "summary": {
+    "es": "La corriente de marea más fuerte del mundo: al cambiar la marea se abre una ventana de calma que permite bucear paredes cubiertas de anémonas, kelp y peces lobo.",
+    "en": "Home to the world’s strongest tidal current. Slack-tide windows reveal walls carpeted in cold-water anemones, kelp, and Atlantic wolffish."
+  },
+  "headingDeg": 25,
+  "cameraPreset": {
+    "zoom": 4,
+    "pitch": 22,
+    "headingDeg": 25
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 20,
+      "depthM": 9
+    },
+    {
+      "distancePct": 40,
+      "depthM": 20
+    },
+    {
+      "distancePct": 65,
+      "depthM": 35
+    },
+    {
+      "distancePct": 85,
+      "depthM": 27.5
+    },
+    {
+      "distancePct": 100,
+      "depthM": 10
+    }
+  ],
+  "current": "extreme",
+  "entryTypes": [
+    "boat",
+    "shore"
+  ],
+  "nearestChamberKm": 185,
+  "bestFor": [
+    "photographers",
+    "drift_lovers"
+  ],
+  "pros": {
+    "es": [
+      "Inmersión de adrenalina única en el planeta.",
+      "Increíble explosión de vida de aguas frías.",
+      "Guiado experto sincronizado con tablas de mareas."
+    ],
+    "en": [
+      "One-of-a-kind high-energy tidal dive experience.",
+      "Lush cold-water invertebrate and fish life.",
+      "Expert dive briefings timed to slack tide."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Agua fría (4–12 °C): traje seco obligatorio.",
+      "Solo operable con guías locales en la ventana exacta de marea."
+    ],
+    "en": [
+      "Cold water (4–12 °C): drysuit mandatory.",
+      "Strictly requires local guides timed to slack water."
+    ]
+  },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Saltstraumen.jpg/1280px-Saltstraumen.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Saltstraumen — vista real del destino",
+        "en": "Saltstraumen — real destination highlight"
+      },
+      "alt": {
+        "es": "Saltstraumen, Bodø, Nordland (Noruega)",
+        "en": "Saltstraumen, Bodø, Nordland (Norway)"
+      },
+      "credit": "Wikimedia Commons · Saltstraumen",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Saltstraumen_current_in_Norway.png/1280px-Saltstraumen_current_in_Norway.png",
+      "type": "underwater",
+      "caption": {
+        "es": "Saltstraumen — vista real del destino",
+        "en": "Saltstraumen — real destination highlight"
+      },
+      "alt": {
+        "es": "Saltstraumen, Bodø, Nordland (Noruega)",
+        "en": "Saltstraumen, Bodø, Nordland (Norway)"
+      },
+      "credit": "Wikimedia Commons · Saltstraumen",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — fauna y buceo en Saltstraumen",
+        "en": "Coral reef — marine life & diving at Saltstraumen"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Mero_%28Epinephelus_marginatus%29%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-15%2C_DD_34.jpg/3840px-Mero_%28Epinephelus_marginatus%29%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-15%2C_DD_34.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Mero mediterráneo",
+        "en": "Highlight: Dusky grouper"
+      },
+      "alt": {
+        "es": "Mero mediterráneo — fauna y buceo en Saltstraumen",
+        "en": "Dusky grouper — marine life & diving at Saltstraumen"
+      },
+      "credit": "Wikimedia Commons · Dusky grouper",
+      "width": 1280,
+      "height": 853
+    }
+  ],
+  "marineLifeDetailed": [
+    {
+      "id": "wolffish",
+      "name": {
+        "es": "Pez lobo atlántico y carboneros",
+        "en": "Atlantic wolffish & coalfish"
+      },
+      "category": "reef_fish",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Bodø (BOO)",
+    "transferTime": {
+      "es": "Acceso coordinado con centros de buceo en Bodø, Nordland.",
+      "en": "Access arranged through local dive centers in Bodø, Nordland."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de salida entre inmersiones.",
+      "en": "Surface interval aboard the boat or at the shore base between dives."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 140,
+      "max": 210,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y confirma equipo requerido según temperatura del agua.",
+      "en": "Book ahead in peak season and confirm thermal gear requirements for the water temperature."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Norway",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/norway/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Saltstraumen (Bodø, Nordland).",
+          "en": "Official directory of verified PADI dive centers operating trips to Saltstraumen (Bodø, Nordland)."
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

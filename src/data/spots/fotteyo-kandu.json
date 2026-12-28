@@ -113,5 +113,162 @@
       "distancePct": 100,
       "depthM": 33.4
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Vaavu_Atoll.png/1280px-Vaavu_Atoll.png",
+      "type": "underwater",
+      "caption": {
+        "es": "Fotteyo Kandu — vista real del destino",
+        "en": "Fotteyo Kandu — real destination highlight"
+      },
+      "alt": {
+        "es": "Fotteyo Kandu, Atolón Vaavu (Maldivas)",
+        "en": "Fotteyo Kandu, Vaavu Atoll (Maldives)"
+      },
+      "credit": "Wikimedia Commons · Vaavu Atoll"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a4/Hulhidhoo_island_felide_atoll.jpg/1280px-Hulhidhoo_island_felide_atoll.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Fotteyo Kandu — vista real del destino",
+        "en": "Fotteyo Kandu — real destination highlight"
+      },
+      "alt": {
+        "es": "Fotteyo Kandu, Atolón Vaavu (Maldivas)",
+        "en": "Fotteyo Kandu, Vaavu Atoll (Maldives)"
+      },
+      "credit": "Wikimedia Commons · Vaavu Atoll"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Carcharhinus_amblyrhynchos_59687414.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón gris de arrecife",
+        "en": "Highlight: Grey reef shark"
+      },
+      "alt": {
+        "es": "Tiburón gris de arrecife — fauna y buceo en Fotteyo Kandu",
+        "en": "Grey reef shark — marine life & diving at Fotteyo Kandu"
+      },
+      "credit": "Wikimedia Commons · Grey reef shark",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — inmersión en Fotteyo Kandu",
+        "en": "Coral reef — diving at Fotteyo Kandu"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "current": "strong",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "shark_seekers",
+    "drift_lovers",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Atolón Vaavu (Maldivas) con profundidades entre 12 y 38 m.",
+      "Alta probabilidad de encuentros con fauna pelágica en temporada.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Vaavu Atoll (Maldives) spanning 12 to 38 m.",
+      "Strong odds of pelagic encounters during peak season.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 38 m): controlar bien consumo y tiempo de fondo.",
+      "Posibles corrientes variables; recomendable llevar boya de superficie (SMB)."
+    ],
+    "en": [
+      "Deep profile (up to 38 m): monitor air consumption and no-decompression limits.",
+      "Variable currents possible; carrying a surface marker buoy (SMB) is recommended."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "fusiliers",
+      "name": {
+        "es": "Cardúmenes de fusileros y atunes",
+        "en": "Schools of fusiliers & tuna"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "eagle-ray",
+      "name": {
+        "es": "Raya águila en el azul",
+        "en": "Spotted eagle ray in the blue"
+      },
+      "category": "ray",
+      "probability": "seasonal"
+    },
+    {
+      "id": "gorgonian-life",
+      "name": {
+        "es": "Peces de pared entre gorgonias",
+        "en": "Wall fish among sea fans"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Atolón Vaavu.",
+      "en": "Boat departure arranged through local dive centers in Vaavu Atoll."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Maldives",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/maldives/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Fotteyo Kandu (Atolón Vaavu).",
+          "en": "Official directory of verified PADI dive centers operating trips to Fotteyo Kandu (Vaavu Atoll)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

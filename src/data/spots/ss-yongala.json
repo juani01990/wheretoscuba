@@ -113,5 +113,162 @@
       "distancePct": 100,
       "depthM": 15.4
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Yongala_%28ship%2C_1903%29_-_SLV_H91.108-2943.jpg/1280px-Yongala_%28ship%2C_1903%29_-_SLV_H91.108-2943.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "SS Yongala — vista real del destino",
+        "en": "SS Yongala — real destination highlight"
+      },
+      "alt": {
+        "es": "SS Yongala, Gran Barrera de Coral, Queensland (Australia)",
+        "en": "SS Yongala, Great Barrier Reef, Queensland (Australia)"
+      },
+      "credit": "Wikimedia Commons · SS Yongala"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/SS_Yongala_2.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "SS Yongala — vista real del destino",
+        "en": "SS Yongala — real destination highlight"
+      },
+      "alt": {
+        "es": "SS Yongala, Gran Barrera de Coral, Queensland (Australia)",
+        "en": "SS Yongala, Great Barrier Reef, Queensland (Australia)"
+      },
+      "credit": "Wikimedia Commons · SS Yongala"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/1280px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga carey",
+        "en": "Highlight: Hawksbill sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga carey — fauna y buceo en SS Yongala",
+        "en": "Hawksbill sea turtle — marine life & diving at SS Yongala"
+      },
+      "credit": "Wikimedia Commons · Hawksbill sea turtle",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — inmersión en SS Yongala",
+        "en": "Coral reef — diving at SS Yongala"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "current": "strong",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "wreck_lovers",
+    "shark_seekers",
+    "drift_lovers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Gran Barrera de Coral, Queensland (Australia) con profundidades entre 14 y 30 m.",
+      "Estructura sumergida de gran interés histórico y abundante vida marina residente.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Great Barrier Reef, Queensland (Australia) spanning 14 to 30 m.",
+      "Historic submerged structure rich with resident marine life.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 30 m): controlar bien consumo y tiempo de fondo.",
+      "Posibles corrientes variables; recomendable llevar boya de superficie (SMB)."
+    ],
+    "en": [
+      "Deep profile (up to 30 m): monitor air consumption and no-decompression limits.",
+      "Variable currents possible; carrying a surface marker buoy (SMB) is recommended."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "batfish-wreck",
+      "name": {
+        "es": "Peces murciélago y pargos residentes",
+        "en": "Resident batfish & snappers"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "moray-eel",
+      "name": {
+        "es": "Morenas y meros en estructura",
+        "en": "Moray eels & groupers on hull"
+      },
+      "category": "reef_fish",
+      "probability": "high"
+    },
+    {
+      "id": "reef-shark",
+      "name": {
+        "es": "Tiburón de arrecife",
+        "en": "Reef shark"
+      },
+      "category": "shark",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Gran Barrera de Coral, Queensland.",
+      "en": "Boat departure arranged through local dive centers in Great Barrier Reef, Queensland."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Australia",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/australia/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a SS Yongala (Gran Barrera de Coral, Queensland).",
+          "en": "Official directory of verified PADI dive centers operating trips to SS Yongala (Great Barrier Reef, Queensland)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

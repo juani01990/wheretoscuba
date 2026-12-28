@@ -112,5 +112,155 @@
       "distancePct": 100,
       "depthM": 1.5
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Ca%C3%B1%C3%B3n_Silfra%2C_Parque_Nacional_de_%C3%9Eingvellir%2C_Su%C3%B0urland%2C_Islandia%2C_2014-08-16%2C_DD_056.JPG/1280px-Ca%C3%B1%C3%B3n_Silfra%2C_Parque_Nacional_de_%C3%9Eingvellir%2C_Su%C3%B0urland%2C_Islandia%2C_2014-08-16%2C_DD_056.JPG",
+      "type": "underwater",
+      "caption": {
+        "es": "Silfra Fissure — vista real del destino",
+        "en": "Silfra Fissure — real destination highlight"
+      },
+      "alt": {
+        "es": "Silfra Fissure, Parque Nacional Þingvellir (Islandia)",
+        "en": "Silfra Fissure, Þingvellir National Park (Iceland)"
+      },
+      "credit": "Wikimedia Commons · Silfra"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Silfra_Fissure.jpg/1280px-Silfra_Fissure.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Silfra Fissure — vista real del destino",
+        "en": "Silfra Fissure — real destination highlight"
+      },
+      "alt": {
+        "es": "Silfra Fissure, Parque Nacional Þingvellir (Islandia)",
+        "en": "Silfra Fissure, Þingvellir National Park (Iceland)"
+      },
+      "credit": "Wikimedia Commons · Silfra"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Silfra_TectonicPlates.jpg/1280px-Silfra_TectonicPlates.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Silfra Fissure — vista real del destino",
+        "en": "Silfra Fissure — real destination highlight"
+      },
+      "alt": {
+        "es": "Silfra Fissure, Parque Nacional Þingvellir (Islandia)",
+        "en": "Silfra Fissure, Þingvellir National Park (Iceland)"
+      },
+      "credit": "Wikimedia Commons · Silfra"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — inmersión en Silfra Fissure",
+        "en": "Coral reef — diving at Silfra Fissure"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "current": "none",
+  "entryTypes": [
+    "walk"
+  ],
+  "bestFor": [
+    "beginners",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Parque Nacional Þingvellir (Islandia) con profundidades entre 3 y 18 m.",
+      "Visibilidad excepcional y formaciones geológicas únicas en agua protegida."
+    ],
+    "en": [
+      "Standout dive site in Þingvellir National Park (Iceland) spanning 3 to 18 m.",
+      "Exceptional clarity and unique geological formations in sheltered water."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Entorno bajo techo que exige buen control de flotabilidad y guía certificado."
+    ],
+    "en": [
+      "Overhead environment requiring careful buoyancy control and a certified guide."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "eagle-ray",
+      "name": {
+        "es": "Raya águila en el azul",
+        "en": "Spotted eagle ray in the blue"
+      },
+      "category": "ray",
+      "probability": "seasonal"
+    },
+    {
+      "id": "gorgonian-life",
+      "name": {
+        "es": "Peces de pared entre gorgonias",
+        "en": "Wall fish among sea fans"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "cave-molly",
+      "name": {
+        "es": "Peces de agua dulce de caverna",
+        "en": "Freshwater cavern fish"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Acceso terrestre sencillo desde la zona de Parque Nacional Þingvellir.",
+      "en": "Straightforward overland access from the Þingvellir National Park area."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Iceland",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/iceland/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Silfra Fissure (Parque Nacional Þingvellir).",
+          "en": "Official directory of verified PADI dive centers operating trips to Silfra Fissure (Þingvellir National Park)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

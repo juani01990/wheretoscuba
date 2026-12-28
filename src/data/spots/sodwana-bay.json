@@ -113,5 +113,162 @@
       "distancePct": 100,
       "depthM": 5
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/SODWANA_BAY_Beach_%28Humpback_whale_in_foreground%29_-_panoramio.jpg/1280px-SODWANA_BAY_Beach_%28Humpback_whale_in_foreground%29_-_panoramio.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Sodwana Bay — vista real del destino",
+        "en": "Sodwana Bay — real destination highlight"
+      },
+      "alt": {
+        "es": "Sodwana Bay, Parque iSimangaliso, KwaZulu-Natal (Sudáfrica)",
+        "en": "Sodwana Bay, iSimangaliso Park, KwaZulu-Natal (South Africa)"
+      },
+      "credit": "Wikimedia Commons · Sodwana Bay"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Ecoregions_of_SA_EEZ.png/1280px-Ecoregions_of_SA_EEZ.png",
+      "type": "underwater",
+      "caption": {
+        "es": "Sodwana Bay — vista real del destino",
+        "en": "Sodwana Bay — real destination highlight"
+      },
+      "alt": {
+        "es": "Sodwana Bay, Parque iSimangaliso, KwaZulu-Natal (Sudáfrica)",
+        "en": "Sodwana Bay, iSimangaliso Park, KwaZulu-Natal (South Africa)"
+      },
+      "credit": "Wikimedia Commons · Sodwana Bay"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Dharavandhoo_Thila_-_Manata_Black_Pearl.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Manta raya de arrecife",
+        "en": "Highlight: Reef manta ray"
+      },
+      "alt": {
+        "es": "Manta raya de arrecife — fauna y buceo en Sodwana Bay",
+        "en": "Reef manta ray — marine life & diving at Sodwana Bay"
+      },
+      "credit": "Wikimedia Commons · Reef manta ray",
+      "width": 1029,
+      "height": 683
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/1280px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga carey",
+        "en": "Highlight: Hawksbill sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga carey — fauna y buceo en Sodwana Bay",
+        "en": "Hawksbill sea turtle — marine life & diving at Sodwana Bay"
+      },
+      "credit": "Wikimedia Commons · Hawksbill sea turtle",
+      "width": 1280,
+      "height": 853
+    }
+  ],
+  "current": "strong",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "shark_seekers",
+    "drift_lovers",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Parque iSimangaliso, KwaZulu-Natal (Sudáfrica) con profundidades entre 10 y 30 m.",
+      "Alta probabilidad de encuentros con fauna pelágica en temporada.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in iSimangaliso Park, KwaZulu-Natal (South Africa) spanning 10 to 30 m.",
+      "Strong odds of pelagic encounters during peak season.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 30 m): controlar bien consumo y tiempo de fondo.",
+      "Posibles corrientes variables; recomendable llevar boya de superficie (SMB)."
+    ],
+    "en": [
+      "Deep profile (up to 30 m): monitor air consumption and no-decompression limits.",
+      "Variable currents possible; carrying a surface marker buoy (SMB) is recommended."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "sea-turtle",
+      "name": {
+        "es": "Tortuga carey / verde",
+        "en": "Hawksbill / green sea turtle"
+      },
+      "category": "turtle",
+      "probability": "high"
+    },
+    {
+      "id": "tropical-reef",
+      "name": {
+        "es": "Peces ángel, loro y anthias",
+        "en": "Angelfish, parrotfish & anthias"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "reef-shark",
+      "name": {
+        "es": "Tiburón de arrecife",
+        "en": "Reef shark"
+      },
+      "category": "shark",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Parque iSimangaliso, KwaZulu-Natal.",
+      "en": "Boat departure arranged through local dive centers in iSimangaliso Park, KwaZulu-Natal."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — South Africa",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/south-africa/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Sodwana Bay (Parque iSimangaliso, KwaZulu-Natal).",
+          "en": "Official directory of verified PADI dive centers operating trips to Sodwana Bay (iSimangaliso Park, KwaZulu-Natal)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

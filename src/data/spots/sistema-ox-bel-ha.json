@@ -111,5 +111,127 @@
       "distancePct": 100,
       "depthM": 0
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Muknalia_minima_mandible.jpg/1280px-Muknalia_minima_mandible.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Sistema Ox Bel Ha — vista real del destino",
+        "en": "Sistema Ox Bel Ha — real destination highlight"
+      },
+      "alt": {
+        "es": "Sistema Ox Bel Ha, Quintana Roo (México)",
+        "en": "Sistema Ox Bel Ha, Quintana Roo (Mexico)"
+      },
+      "credit": "Wikimedia Commons · Sistema Ox Bel Ha"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — inmersión en Sistema Ox Bel Ha",
+        "en": "Coral reef — diving at Sistema Ox Bel Ha"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/1280px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga carey",
+        "en": "Highlight: Hawksbill sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga carey — inmersión en Sistema Ox Bel Ha",
+        "en": "Hawksbill sea turtle — diving at Sistema Ox Bel Ha"
+      },
+      "credit": "Wikimedia Commons · Hawksbill sea turtle",
+      "width": 1280,
+      "height": 853
+    }
+  ],
+  "current": "none",
+  "entryTypes": [
+    "walk"
+  ],
+  "bestFor": [
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Quintana Roo (México) con profundidades entre 8 y 28 m.",
+      "Visibilidad excepcional y formaciones geológicas únicas en agua protegida.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Quintana Roo (Mexico) spanning 8 to 28 m.",
+      "Exceptional clarity and unique geological formations in sheltered water.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Entorno bajo techo que exige buen control de flotabilidad y guía certificado."
+    ],
+    "en": [
+      "Overhead environment requiring careful buoyancy control and a certified guide."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "blind-crustacean",
+      "name": {
+        "es": "Fauna adaptada a baja luz",
+        "en": "Low-light cavern fauna"
+      },
+      "category": "macro",
+      "probability": "seasonal"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Acceso terrestre sencillo desde la zona de Quintana Roo.",
+      "en": "Straightforward overland access from the Quintana Roo area."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Mexico",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/mexico/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Sistema Ox Bel Ha (Quintana Roo).",
+          "en": "Official directory of verified PADI dive centers operating trips to Sistema Ox Bel Ha (Quintana Roo)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

@@ -1,0 +1,265 @@
+{
+  "id": "punta-loma-lobos",
+  "name": "Punta Loma",
+  "country": {
+    "es": "Argentina",
+    "en": "Argentina"
+  },
+  "region": {
+    "es": "Puerto Madryn, Chubut",
+    "en": "Puerto Madryn, Chubut"
+  },
+  "coordinates": [
+    -64.8925,
+    -42.8208
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 4,
+    "avg": 8,
+    "max": 14
+  },
+  "types": [
+    "reef",
+    "pelagic"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "shoulder"
+    },
+    {
+      "month": 6,
+      "rating": "shoulder"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "shoulder"
+    },
+    {
+      "month": 9,
+      "rating": "shoulder"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "good"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "summary": {
+    "es": "Inmersión icónica de la Patagonia junto a una colonia permanente de lobos marinos de un pelo que juegan e interactúan con los buceadores en aguas poco profundas.",
+    "en": "Iconic Patagonian dive alongside a permanent colony of South American sea lions that playfully interact with divers in shallow temperate water."
+  },
+  "headingDeg": 25,
+  "cameraPreset": {
+    "zoom": 4,
+    "pitch": 22,
+    "headingDeg": 25
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 20,
+      "depthM": 3.6
+    },
+    {
+      "distancePct": 40,
+      "depthM": 8
+    },
+    {
+      "distancePct": 65,
+      "depthM": 14
+    },
+    {
+      "distancePct": 85,
+      "depthM": 11
+    },
+    {
+      "distancePct": 100,
+      "depthM": 4
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "boat"
+  ],
+  "nearestChamberKm": 20,
+  "bestFor": [
+    "beginners",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Encuentros muy cercanos y espontáneos con lobos marinos jóvenes.",
+      "Profundidad accesible ideal para buceadores Open Water.",
+      "Excelente logística desde Puerto Madryn."
+    ],
+    "en": [
+      "Close, spontaneous encounters with curious juvenile sea lions.",
+      "Shallow profile well suited to Open Water divers.",
+      "Easy boat logistics directly from Puerto Madryn."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Agua fría (10–18 °C): se recomienda traje de 7 mm con capucha y guantes o traje seco.",
+      "Visibilidad variable según viento y marea."
+    ],
+    "en": [
+      "Cold water (10–18 °C): 7 mm wetsuit with hood and gloves or drysuit recommended.",
+      "Visibility varies with wind and tide."
+    ]
+  },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Vista_de_Puerto_Madryn%2C_Argentina.jpg/1280px-Vista_de_Puerto_Madryn%2C_Argentina.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Punta Loma — vista real del destino",
+        "en": "Punta Loma — real destination highlight"
+      },
+      "alt": {
+        "es": "Punta Loma, Puerto Madryn, Chubut (Argentina)",
+        "en": "Punta Loma, Puerto Madryn, Chubut (Argentina)"
+      },
+      "credit": "Wikimedia Commons · Puerto Madryn",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Cerca_de_Puerto_Madryn.jpg/1280px-Cerca_de_Puerto_Madryn.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Punta Loma — vista real del destino",
+        "en": "Punta Loma — real destination highlight"
+      },
+      "alt": {
+        "es": "Punta Loma, Puerto Madryn, Chubut (Argentina)",
+        "en": "Punta Loma, Puerto Madryn, Chubut (Argentina)"
+      },
+      "credit": "Wikimedia Commons · Puerto Madryn",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Southern_Sea_Lions.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Lobo marino sudamericano",
+        "en": "Highlight: South American sea lion"
+      },
+      "alt": {
+        "es": "Lobo marino sudamericano — fauna y buceo en Punta Loma",
+        "en": "South American sea lion — marine life & diving at Punta Loma"
+      },
+      "credit": "Wikimedia Commons · South American sea lion",
+      "width": 1280,
+      "height": 1280
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Giantkelp2_300.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Bosque gigante de kelp",
+        "en": "Highlight: Giant kelp forest"
+      },
+      "alt": {
+        "es": "Bosque gigante de kelp — fauna y buceo en Punta Loma",
+        "en": "Giant kelp forest — marine life & diving at Punta Loma"
+      },
+      "credit": "Wikimedia Commons · Macrocystis pyrifera",
+      "width": 1271,
+      "height": 839
+    }
+  ],
+  "marineLifeDetailed": [
+    {
+      "id": "sea-lion",
+      "name": {
+        "es": "Lobo marino sudamericano",
+        "en": "South American sea lion"
+      },
+      "category": "mammal",
+      "probability": "very_high"
+    },
+    {
+      "id": "turco-fish",
+      "name": {
+        "es": "Pez turco y salmón de mar",
+        "en": "Patagonian reef fish"
+      },
+      "category": "reef_fish",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Puerto Madryn (PMY) / Trelew (REL)",
+    "transferTime": {
+      "es": "Acceso coordinado con centros de buceo en Puerto Madryn, Chubut.",
+      "en": "Access arranged through local dive centers in Puerto Madryn, Chubut."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de salida entre inmersiones.",
+      "en": "Surface interval aboard the boat or at the shore base between dives."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 110,
+      "max": 175,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y confirma equipo requerido según temperatura del agua.",
+      "en": "Book ahead in peak season and confirm thermal gear requirements for the water temperature."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Argentina",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/argentina/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Punta Loma (Puerto Madryn, Chubut).",
+          "en": "Official directory of verified PADI dive centers operating trips to Punta Loma (Puerto Madryn, Chubut)."
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

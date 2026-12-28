@@ -193,6 +193,64 @@
       "en": "Less suited to non-divers due to the long crossing; coastal reefs near Sharm work better."
     }
   },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Thistlegorm_train_parts_minus_red_edit.jpg/1280px-Thistlegorm_train_parts_minus_red_edit.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "SS Thistlegorm — vista real del destino",
+        "en": "SS Thistlegorm — real destination highlight"
+      },
+      "alt": {
+        "es": "SS Thistlegorm, Mar Rojo Norte, Sinaí (Egipto)",
+        "en": "SS Thistlegorm, Northern Red Sea, Sinai (Egypt)"
+      },
+      "credit": "Wikimedia Commons · SS Thistlegorm"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Thistlegorm_gun.jpg/1280px-Thistlegorm_gun.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "SS Thistlegorm — vista real del destino",
+        "en": "SS Thistlegorm — real destination highlight"
+      },
+      "alt": {
+        "es": "SS Thistlegorm, Mar Rojo Norte, Sinaí (Egipto)",
+        "en": "SS Thistlegorm, Northern Red Sea, Sinai (Egypt)"
+      },
+      "credit": "Wikimedia Commons · SS Thistlegorm"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Pez_murci%C3%A9lago_orbicular_%28Platax_orbicularis%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-19%2C_DD_01.jpg/1280px-Pez_murci%C3%A9lago_orbicular_%28Platax_orbicularis%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-19%2C_DD_01.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Pez murciélago",
+        "en": "Highlight: Orbicular batfish"
+      },
+      "alt": {
+        "es": "Pez murciélago — fauna y buceo en SS Thistlegorm",
+        "en": "Orbicular batfish — marine life & diving at SS Thistlegorm"
+      },
+      "credit": "Wikimedia Commons · Platax orbicularis",
+      "width": 1280,
+      "height": 927
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — inmersión en SS Thistlegorm",
+        "en": "Coral reef — diving at SS Thistlegorm"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
   "booking": {
     "priceRangeUsd": {
       "min": 140,
@@ -208,6 +266,63 @@
       "en": "Liveaboards typically dive the wreck at dawn before day boats arrive."
     },
     "operators": [
+      {
+        "name": "Camel Dive Club & Hotel",
+        "type": "dive_center",
+        "url": "https://www.cameldive.com/",
+        "location": {
+          "es": "Naama Bay, Sharm el-Sheikh",
+          "en": "Naama Bay, Sharm el-Sheikh"
+        },
+        "description": {
+          "es": "Centro SSI Diamond con hotel boutique integrado y salidas regulares en barco de día al SS Thistlegorm.",
+          "en": "SSI Diamond center with an integrated boutique hotel and regular day-boat trips to the SS Thistlegorm."
+        },
+        "languages": [
+          "EN",
+          "DE",
+          "IT",
+          "ES",
+          "FR"
+        ],
+        "ratings": {
+          "google": {
+            "score": 4.6
+          },
+          "tripadvisor": {
+            "score": 4.6
+          }
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      },
+      {
+        "name": "Emperor Divers Sharm El Sheikh",
+        "type": "dive_center",
+        "url": "https://www.emperordivers.com/",
+        "location": {
+          "es": "Marina Sharm Hotel, Naama Bay",
+          "en": "Marina Sharm Hotel, Naama Bay"
+        },
+        "description": {
+          "es": "Centro PADI 5-Star CDC con operaciones de día y flota de vida a bordo que incluye el Mar Rojo Norte.",
+          "en": "PADI 5-Star CDC offering both day diving and Northern Red Sea liveaboard itineraries."
+        },
+        "languages": [
+          "EN",
+          "DE",
+          "FR",
+          "IT",
+          "AR"
+        ],
+        "ratings": {
+          "google": {
+            "score": 4.5
+          }
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      },
       {
         "name": "PADI Dive Shop Locator — Egypt",
         "type": "marketplace",

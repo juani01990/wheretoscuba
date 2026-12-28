@@ -113,5 +113,160 @@
       "distancePct": 100,
       "depthM": 3
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Mnemba_island_water.jpg/1280px-Mnemba_island_water.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Mnemba Atoll — vista real del destino",
+        "en": "Mnemba Atoll — real destination highlight"
+      },
+      "alt": {
+        "es": "Mnemba Atoll, Zanzíbar (Tanzania)",
+        "en": "Mnemba Atoll, Zanzibar (Tanzania)"
+      },
+      "credit": "Wikimedia Commons · Mnemba Island"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/The_old_castle_in_Zanzibar.JPG/1280px-The_old_castle_in_Zanzibar.JPG",
+      "type": "underwater",
+      "caption": {
+        "es": "Mnemba Atoll — vista real del destino",
+        "en": "Mnemba Atoll — real destination highlight"
+      },
+      "alt": {
+        "es": "Mnemba Atoll, Zanzíbar (Tanzania)",
+        "en": "Mnemba Atoll, Zanzibar (Tanzania)"
+      },
+      "credit": "Wikimedia Commons · Zanzibar"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg/1280px-Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga verde",
+        "en": "Highlight: Green sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga verde — fauna y buceo en Mnemba Atoll",
+        "en": "Green sea turtle — marine life & diving at Mnemba Atoll"
+      },
+      "credit": "Wikimedia Commons · Green sea turtle",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Clown_fish_in_the_Andaman_Coral_Reef.jpg/1280px-Clown_fish_in_the_Andaman_Coral_Reef.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Pez payaso en anémona",
+        "en": "Highlight: Clownfish in anemone"
+      },
+      "alt": {
+        "es": "Pez payaso en anémona — fauna y buceo en Mnemba Atoll",
+        "en": "Clownfish in anemone — marine life & diving at Mnemba Atoll"
+      },
+      "credit": "Wikimedia Commons · Ocellaris clownfish",
+      "width": 1280,
+      "height": 857
+    }
+  ],
+  "current": "moderate",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "beginners",
+    "drift_lovers",
+    "macro_lovers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Zanzíbar (Tanzania) con profundidades entre 6 y 28 m.",
+      "Paraíso de fotografía macro con especies crípticas poco habituales.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Zanzibar (Tanzania) spanning 6 to 28 m.",
+      "Macro photography haven with rare cryptic species.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Posibles corrientes variables; recomendable llevar boya de superficie (SMB)."
+    ],
+    "en": [
+      "Variable currents possible; carrying a surface marker buoy (SMB) is recommended."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "sea-turtle",
+      "name": {
+        "es": "Tortuga carey / verde",
+        "en": "Hawksbill / green sea turtle"
+      },
+      "category": "turtle",
+      "probability": "high"
+    },
+    {
+      "id": "tropical-reef",
+      "name": {
+        "es": "Peces ángel, loro y anthias",
+        "en": "Angelfish, parrotfish & anthias"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "nudibranch",
+      "name": {
+        "es": "Nudibranquios y peces rana",
+        "en": "Nudibranchs & frogfish"
+      },
+      "category": "macro",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Zanzíbar.",
+      "en": "Boat departure arranged through local dive centers in Zanzibar."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Tanzania",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/tanzania/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Mnemba Atoll (Zanzíbar).",
+          "en": "Official directory of verified PADI dive centers operating trips to Mnemba Atoll (Zanzibar)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

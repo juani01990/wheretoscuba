@@ -113,5 +113,163 @@
       "distancePct": 100,
       "depthM": 28.8
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Isla_del_coco.jpg/1280px-Isla_del_coco.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Dirty Rock — vista real del destino",
+        "en": "Dirty Rock — real destination highlight"
+      },
+      "alt": {
+        "es": "Dirty Rock, Isla del Coco (Costa Rica)",
+        "en": "Dirty Rock, Cocos Island (Costa Rica)"
+      },
+      "credit": "Wikimedia Commons · Cocos Island"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/A_gorgeous_waterfall_on_isla_del_coco.jpg/1280px-A_gorgeous_waterfall_on_isla_del_coco.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Dirty Rock — vista real del destino",
+        "en": "Dirty Rock — real destination highlight"
+      },
+      "alt": {
+        "es": "Dirty Rock, Isla del Coco (Costa Rica)",
+        "en": "Dirty Rock, Cocos Island (Costa Rica)"
+      },
+      "credit": "Wikimedia Commons · Cocos Island"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Scalloped_hammerhead_shark_%28Sphyrna_lewini%29_Costa_Rica_%28cropped%29.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón martillo festoneado",
+        "en": "Highlight: Scalloped hammerhead"
+      },
+      "alt": {
+        "es": "Tiburón martillo festoneado — fauna y buceo en Dirty Rock",
+        "en": "Scalloped hammerhead — marine life & diving at Dirty Rock"
+      },
+      "credit": "Wikimedia Commons · Scalloped hammerhead",
+      "width": 1280,
+      "height": 786
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Similan_Dive_Center_-_great_whale_shark.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón ballena",
+        "en": "Highlight: Whale shark"
+      },
+      "alt": {
+        "es": "Tiburón ballena — fauna y buceo en Dirty Rock",
+        "en": "Whale shark — marine life & diving at Dirty Rock"
+      },
+      "credit": "Wikimedia Commons · Whale shark",
+      "width": 1000,
+      "height": 500
+    }
+  ],
+  "current": "strong",
+  "entryTypes": [
+    "liveaboard",
+    "boat"
+  ],
+  "bestFor": [
+    "shark_seekers",
+    "drift_lovers",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Isla del Coco (Costa Rica) con profundidades entre 18 y 40 m.",
+      "Alta probabilidad de encuentros con fauna pelágica en temporada.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Cocos Island (Costa Rica) spanning 18 to 40 m.",
+      "Strong odds of pelagic encounters during peak season.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 40 m): controlar bien consumo y tiempo de fondo.",
+      "Posibles corrientes variables; recomendable llevar boya de superficie (SMB)."
+    ],
+    "en": [
+      "Deep profile (up to 40 m): monitor air consumption and no-decompression limits.",
+      "Variable currents possible; carrying a surface marker buoy (SMB) is recommended."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "reef-shark",
+      "name": {
+        "es": "Tiburón de arrecife",
+        "en": "Reef shark"
+      },
+      "category": "shark",
+      "probability": "high"
+    },
+    {
+      "id": "pelagic-school",
+      "name": {
+        "es": "Bancos de barracudas y jureles",
+        "en": "Schooling barracuda & jacks"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "trevally-school",
+      "name": {
+        "es": "Bancos de carángidos y barracudas",
+        "en": "Schooling trevally & barracuda"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Acceso habitual mediante vida a bordo o salida larga desde Isla del Coco.",
+      "en": "Typically reached via liveaboard or long offshore crossing from Cocos Island."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 180,
+      "max": 320,
+      "unit": "per_day",
+      "note": {
+        "es": "Orientativo para salidas oceánicas o tarifa diaria equivalente.",
+        "en": "Indicative for offshore crossings or equivalent daily rate."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Costa Rica",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/costa-rica/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Dirty Rock (Isla del Coco).",
+          "en": "Official directory of verified PADI dive centers operating trips to Dirty Rock (Cocos Island)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

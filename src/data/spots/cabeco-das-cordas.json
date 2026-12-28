@@ -113,5 +113,162 @@
       "distancePct": 100,
       "depthM": 28.8
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Parque_Nacional_Marinho_de_Fernando_de_Noronha_por_Fernandoantoniofotos_%2801%29_%28cropped2%29.jpg/1280px-Parque_Nacional_Marinho_de_Fernando_de_Noronha_por_Fernandoantoniofotos_%2801%29_%28cropped2%29.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Cabeço das Cordas — vista real del destino",
+        "en": "Cabeço das Cordas — real destination highlight"
+      },
+      "alt": {
+        "es": "Cabeço das Cordas, Fernando de Noronha (Brasil)",
+        "en": "Cabeço das Cordas, Fernando de Noronha (Brazil)"
+      },
+      "credit": "Wikimedia Commons · Fernando de Noronha"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/EDUARDO_MURUCI_-_BAIA_DOS_PORCOS-%28recorte%29.jpg/1280px-EDUARDO_MURUCI_-_BAIA_DOS_PORCOS-%28recorte%29.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Cabeço das Cordas — vista real del destino",
+        "en": "Cabeço das Cordas — real destination highlight"
+      },
+      "alt": {
+        "es": "Cabeço das Cordas, Fernando de Noronha (Brasil)",
+        "en": "Cabeço das Cordas, Fernando de Noronha (Brazil)"
+      },
+      "credit": "Wikimedia Commons · Fernando de Noronha"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg/1280px-Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga verde",
+        "en": "Highlight: Green sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga verde — fauna y buceo en Cabeço das Cordas",
+        "en": "Green sea turtle — marine life & diving at Cabeço das Cordas"
+      },
+      "credit": "Wikimedia Commons · Green sea turtle",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Carcharhinus_amblyrhynchos_59687414.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón gris de arrecife",
+        "en": "Highlight: Grey reef shark"
+      },
+      "alt": {
+        "es": "Tiburón gris de arrecife — fauna y buceo en Cabeço das Cordas",
+        "en": "Grey reef shark — marine life & diving at Cabeço das Cordas"
+      },
+      "credit": "Wikimedia Commons · Grey reef shark",
+      "width": 1280,
+      "height": 960
+    }
+  ],
+  "current": "strong",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "shark_seekers",
+    "drift_lovers",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Fernando de Noronha (Brasil) con profundidades entre 18 y 40 m.",
+      "Alta probabilidad de encuentros con fauna pelágica en temporada.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Fernando de Noronha (Brazil) spanning 18 to 40 m.",
+      "Strong odds of pelagic encounters during peak season.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 40 m): controlar bien consumo y tiempo de fondo.",
+      "Posibles corrientes variables; recomendable llevar boya de superficie (SMB)."
+    ],
+    "en": [
+      "Deep profile (up to 40 m): monitor air consumption and no-decompression limits.",
+      "Variable currents possible; carrying a surface marker buoy (SMB) is recommended."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "trevally-school",
+      "name": {
+        "es": "Bancos de carángidos y barracudas",
+        "en": "Schooling trevally & barracuda"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "reef-shark",
+      "name": {
+        "es": "Tiburón de arrecife",
+        "en": "Reef shark"
+      },
+      "category": "shark",
+      "probability": "high"
+    },
+    {
+      "id": "pelagic-school",
+      "name": {
+        "es": "Bancos de barracudas y jureles",
+        "en": "Schooling barracuda & jacks"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Fernando de Noronha.",
+      "en": "Boat departure arranged through local dive centers in Fernando de Noronha."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Brazil",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/brazil/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Cabeço das Cordas (Fernando de Noronha).",
+          "en": "Official directory of verified PADI dive centers operating trips to Cabeço das Cordas (Fernando de Noronha)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

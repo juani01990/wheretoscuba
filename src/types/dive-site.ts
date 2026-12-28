@@ -98,10 +98,25 @@ export interface SiteLogistics {
   nonDiverActivities?: LocalizedText;
 }
 
+export interface OperatorPlatformRating {
+  score: number; // 0..5
+  reviewCount?: number;
+  url?: string;
+}
+
 export interface DiveOperator {
   name: string;
   type: 'dive_center' | 'liveaboard' | 'marketplace';
   url: string;
+  description?: LocalizedText;
+  location?: LocalizedText;
+  languages?: string[];
+  phone?: string;
+  email?: string;
+  ratings?: {
+    google?: OperatorPlatformRating;
+    tripadvisor?: OperatorPlatformRating;
+  };
   padiCenterId?: string;
   verifiedAt?: string;
   isAffiliate?: boolean;
@@ -139,6 +154,7 @@ export interface SpotIndexProperties {
   /** 12 chars (Jan..Dec): 'o' = off, 's' = shoulder, 'g' = good, 'p' = peak */
   season: string;
   summary?: LocalizedText;
+  coverImage?: string;
 }
 
 export interface SpotFeature {

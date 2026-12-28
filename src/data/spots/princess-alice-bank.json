@@ -213,6 +213,64 @@
       "en": "Whale watching, volcanic crater hikes, and UNESCO vineyards on Pico and Faial."
     }
   },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Madalena_do_Pico_-_panoramio_%288%29.jpg/1280px-Madalena_do_Pico_-_panoramio_%288%29.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Princess Alice Bank — vista real del destino",
+        "en": "Princess Alice Bank — real destination highlight"
+      },
+      "alt": {
+        "es": "Princess Alice Bank, Azores, Faial / Pico (Portugal)",
+        "en": "Princess Alice Bank, Azores, Faial / Pico (Portugal)"
+      },
+      "credit": "Wikimedia Commons · Pico Island"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Pico-pos.png/1280px-Pico-pos.png",
+      "type": "underwater",
+      "caption": {
+        "es": "Princess Alice Bank — vista real del destino",
+        "en": "Princess Alice Bank — real destination highlight"
+      },
+      "alt": {
+        "es": "Princess Alice Bank, Azores, Faial / Pico (Portugal)",
+        "en": "Princess Alice Bank, Azores, Faial / Pico (Portugal)"
+      },
+      "credit": "Wikimedia Commons · Pico Island"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Chilean_Devil_Ray.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Raya mobula (diablo de mar)",
+        "en": "Highlight: Sicklefin devil ray"
+      },
+      "alt": {
+        "es": "Raya mobula (diablo de mar) — fauna y buceo en Princess Alice Bank",
+        "en": "Sicklefin devil ray — marine life & diving at Princess Alice Bank"
+      },
+      "credit": "Wikimedia Commons · Sicklefin devil ray",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — inmersión en Princess Alice Bank",
+        "en": "Coral reef — diving at Princess Alice Bank"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
   "booking": {
     "priceRangeUsd": {
       "min": 220,
@@ -232,7 +290,27 @@
         "name": "CW Azores — Centro de buceo (Pico)",
         "type": "dive_center",
         "url": "https://www.cwazores.com/princessalice",
-        "verifiedAt": "2026-12-23",
+        "location": {
+          "es": "Madalena, Isla de Pico, Azores",
+          "en": "Madalena, Pico Island, Azores"
+        },
+        "description": {
+          "es": "Centro especializado en expediciones oceánicas a Princess Alice Bank, buceo con tiburones y avistamiento de cetáceos.",
+          "en": "Specialist center running offshore Princess Alice Bank expeditions, blue shark dives, and whale watching."
+        },
+        "languages": [
+          "PT",
+          "EN",
+          "DE",
+          "ES"
+        ],
+        "ratings": {
+          "google": {
+            "score": 4.6,
+            "reviewCount": 600
+          }
+        },
+        "verifiedAt": "2026-12-25",
         "isAffiliate": false
       },
       {

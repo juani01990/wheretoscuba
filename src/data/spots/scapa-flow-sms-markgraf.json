@@ -111,5 +111,149 @@
       "distancePct": 100,
       "depthM": 30.8
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/SMS_Konig.jpg/1280px-SMS_Konig.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "SMS Markgraf — vista real del destino",
+        "en": "SMS Markgraf — real destination highlight"
+      },
+      "alt": {
+        "es": "SMS Markgraf, Scapa Flow, Orcadas (Reino Unido)",
+        "en": "SMS Markgraf, Scapa Flow, Orkney (United Kingdom)"
+      },
+      "credit": "Wikimedia Commons · SMS Markgraf"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/ca/Launch_of_SMS_Markgraf.png/1280px-Launch_of_SMS_Markgraf.png",
+      "type": "underwater",
+      "caption": {
+        "es": "SMS Markgraf — vista real del destino",
+        "en": "SMS Markgraf — real destination highlight"
+      },
+      "alt": {
+        "es": "SMS Markgraf, Scapa Flow, Orcadas (Reino Unido)",
+        "en": "SMS Markgraf, Scapa Flow, Orkney (United Kingdom)"
+      },
+      "credit": "Wikimedia Commons · SMS Markgraf"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/10/Konig-class_battleship_at_Jutland%2C_Claus_Bergen_2.jpg/1280px-Konig-class_battleship_at_Jutland%2C_Claus_Bergen_2.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "SMS Markgraf — vista real del destino",
+        "en": "SMS Markgraf — real destination highlight"
+      },
+      "alt": {
+        "es": "SMS Markgraf, Scapa Flow, Orcadas (Reino Unido)",
+        "en": "SMS Markgraf, Scapa Flow, Orkney (United Kingdom)"
+      },
+      "credit": "Wikimedia Commons · SMS Markgraf"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — inmersión en SMS Markgraf",
+        "en": "Coral reef — diving at SMS Markgraf"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "wreck_lovers",
+    "photographers",
+    "liveaboard_fans"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Scapa Flow, Orcadas (Reino Unido) con profundidades entre 28 y 46 m.",
+      "Estructura sumergida de gran interés histórico y abundante vida marina residente."
+    ],
+    "en": [
+      "Standout dive site in Scapa Flow, Orkney (United Kingdom) spanning 28 to 46 m.",
+      "Historic submerged structure rich with resident marine life."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 46 m): controlar bien consumo y tiempo de fondo.",
+      "Conviene confirmar visibilidad y estado del mar con el centro local antes de salir."
+    ],
+    "en": [
+      "Deep profile (up to 46 m): monitor air consumption and no-decompression limits.",
+      "Check local visibility and sea conditions with your dive shop before departure."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "batfish-wreck",
+      "name": {
+        "es": "Peces murciélago y pargos residentes",
+        "en": "Resident batfish & snappers"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "moray-eel",
+      "name": {
+        "es": "Morenas y meros en estructura",
+        "en": "Moray eels & groupers on hull"
+      },
+      "category": "reef_fish",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Scapa Flow, Orcadas.",
+      "en": "Boat departure arranged through local dive centers in Scapa Flow, Orkney."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — United Kingdom",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/united-kingdom/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a SMS Markgraf (Scapa Flow, Orcadas).",
+          "en": "Official directory of verified PADI dive centers operating trips to SMS Markgraf (Scapa Flow, Orkney)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

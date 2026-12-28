@@ -142,10 +142,27 @@ const logisticsSchema = z.object({
   nonDiverActivities: localizedTextSchema.optional(),
 });
 
+const platformRatingSchema = z.object({
+  score: z.number().finite().min(0).max(5),
+  reviewCount: z.number().int().min(0).optional(),
+  url: z.string().trim().regex(/^https:\/\/\S+$/i, 'rating.url debe usar HTTPS').optional(),
+});
+
 const operatorSchema = z.object({
   name: z.string().trim().min(1),
   type: z.enum(['dive_center', 'liveaboard', 'marketplace']),
   url: z.string().trim().regex(/^https:\/\/\S+$/i, 'operator.url debe usar HTTPS'),
+  description: localizedTextSchema.optional(),
+  location: localizedTextSchema.optional(),
+  languages: z.array(z.string().trim().min(1)).optional(),
+  phone: z.string().trim().min(1).optional(),
+  email: z.string().trim().email().optional(),
+  ratings: z
+    .object({
+      google: platformRatingSchema.optional(),
+      tripadvisor: platformRatingSchema.optional(),
+    })
+    .optional(),
   padiCenterId: z.string().trim().min(1).optional(),
   verifiedAt: z.string().trim().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
   isAffiliate: z.boolean().optional(),
@@ -308,6 +325,53 @@ function encodeSeasonString(monthly) {
   return sorted.map((entry) => SEASON_CHAR[entry.rating]).join('');
 }
 
+const COVER_POOLS = {
+  wreck: [
+    'https://images.unsplash.com/photo-1700171982658-27b049fa74e7?auto=format&fit=crop&w=800&q=75',
+    'https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=75',
+    'https://images.unsplash.com/photo-1583212292454-1fe6229603b7?auto=format&fit=crop&w=800&q=75',
+  ],
+  cave: [
+    'https://images.unsplash.com/photo-1682687982167-d7fb3ed8541d?auto=format&fit=crop&w=800&q=75',
+    'https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&w=800&q=75',
+    'https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=75',
+  ],
+  pelagic: [
+    'https://images.unsplash.com/photo-1682957205610-6101d3452fba?auto=format&fit=crop&w=800&q=75',
+    'https://images.unsplash.com/photo-1560275619-4662e36fa65c?auto=format&fit=crop&w=800&q=75',
+    'https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=800&q=75',
+  ],
+  macro: [
+    'https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=800&q=75',
+    'https://images.unsplash.com/photo-1586500036706-41963de24d8b?auto=format&fit=crop&w=800&q=75',
+  ],
+  reef: [
+    'https://images.unsplash.com/photo-1707343848655-a196bfe88861?auto=format&fit=crop&w=800&q=75',
+    'https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&w=800&q=75',
+    'https://images.unsplash.com/photo-1582967788606-a171c1080cb0?auto=format&fit=crop&w=800&q=75',
+    'https://images.unsplash.com/photo-1591025207163-942350e47db2?auto=format&fit=crop&w=800&q=75',
+  ],
+};
+
+function pickCoverImage(site) {
+  if (site.media?.[0]?.url) return site.media[0].url;
+  const key = site.types.includes('wreck')
+    ? 'wreck'
+    : site.types.includes('cave') || site.types.includes('cavern_cenote')
+      ? 'cave'
+      : site.types.includes('pelagic')
+        ? 'pelagic'
+        : site.types.includes('macro') || site.types.includes('muck')
+          ? 'macro'
+          : 'reef';
+  const pool = COVER_POOLS[key];
+  let hash = 0;
+  for (let i = 0; i < site.id.length; i += 1) {
+    hash = (hash * 31 + site.id.charCodeAt(i)) >>> 0;
+  }
+  return pool[hash % pool.length];
+}
+
 function projectToGeoJSON(sites) {
   const sorted = [...sites].sort((a, b) => a.id.localeCompare(b.id));
   return {
@@ -328,6 +392,7 @@ function projectToGeoJSON(sites) {
         types: site.types,
         season: encodeSeasonString(site.monthly),
         summary: site.summary,
+        coverImage: pickCoverImage(site),
       },
     })),
   };

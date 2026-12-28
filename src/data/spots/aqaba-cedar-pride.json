@@ -1,0 +1,257 @@
+{
+  "id": "aqaba-cedar-pride",
+  "name": "Cedar Pride Wreck",
+  "country": {
+    "es": "Jordania",
+    "en": "Jordan"
+  },
+  "region": {
+    "es": "Golfo de Áqaba, Mar Rojo",
+    "en": "Gulf of Aqaba, Red Sea"
+  },
+  "coordinates": [
+    34.9708,
+    29.4567
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 10,
+    "avg": 18,
+    "max": 27
+  },
+  "types": [
+    "wreck",
+    "reef"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "shoulder"
+    },
+    {
+      "month": 2,
+      "rating": "shoulder"
+    },
+    {
+      "month": 3,
+      "rating": "good"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "good"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "shoulder"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "shoulder"
+    }
+  ],
+  "summary": {
+    "es": "Carguero libanés de 74 metros hundido deliberadamente en 1985 frente a la costa de Áqaba; reposa inclinado sobre dos arrecifes de coral en aguas muy tranquilas.",
+    "en": "74-meter Lebanese freighter deliberately sunk in 1985 off Aqaba, resting on its side across two coral reefs in remarkably calm, clear water."
+  },
+  "headingDeg": 25,
+  "cameraPreset": {
+    "zoom": 4,
+    "pitch": 22,
+    "headingDeg": 25
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 20,
+      "depthM": 9
+    },
+    {
+      "distancePct": 40,
+      "depthM": 18
+    },
+    {
+      "distancePct": 65,
+      "depthM": 27
+    },
+    {
+      "distancePct": 85,
+      "depthM": 22.5
+    },
+    {
+      "distancePct": 100,
+      "depthM": 10
+    }
+  ],
+  "current": "none",
+  "entryTypes": [
+    "shore",
+    "boat"
+  ],
+  "nearestChamberKm": 12,
+  "bestFor": [
+    "beginners",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Acceso directo desde la costa sin largas navegaciones.",
+      "Muy poca corriente y excelente visibilidad del Mar Rojo.",
+      "Ideal para combinar con Petra y Wadi Rum."
+    ],
+    "en": [
+      "Easy shore access with no long boat crossings.",
+      "Minimal current and clear Red Sea visibility.",
+      "Pairs naturally with overland visits to Petra and Wadi Rum."
+    ]
+  },
+  "cons": {
+    "es": [
+      "El agua se refresca a ~21 °C en invierno (enero–febrero).",
+      "Penetración interior recomendada solo con formación específica."
+    ],
+    "en": [
+      "Water cools to ~21 °C during winter (Jan–Feb).",
+      "Interior penetration suited only to wreck-trained divers."
+    ]
+  },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/AQABA_2.png/1280px-AQABA_2.png",
+      "type": "underwater",
+      "caption": {
+        "es": "Cedar Pride Wreck — vista real del destino",
+        "en": "Cedar Pride Wreck — real destination highlight"
+      },
+      "alt": {
+        "es": "Cedar Pride Wreck, Golfo de Áqaba, Mar Rojo (Jordania)",
+        "en": "Cedar Pride Wreck, Gulf of Aqaba, Red Sea (Jordan)"
+      },
+      "credit": "Wikimedia Commons · Aqaba",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/AqabaComposite.png/1280px-AqabaComposite.png",
+      "type": "underwater",
+      "caption": {
+        "es": "Cedar Pride Wreck — vista real del destino",
+        "en": "Cedar Pride Wreck — real destination highlight"
+      },
+      "alt": {
+        "es": "Cedar Pride Wreck, Golfo de Áqaba, Mar Rojo (Jordania)",
+        "en": "Cedar Pride Wreck, Gulf of Aqaba, Red Sea (Jordan)"
+      },
+      "credit": "Wikimedia Commons · Aqaba",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Red_lionfish_near_Gilli_Banta_Island.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Pez león",
+        "en": "Highlight: Lionfish"
+      },
+      "alt": {
+        "es": "Pez león — fauna y buceo en Cedar Pride Wreck",
+        "en": "Lionfish — marine life & diving at Cedar Pride Wreck"
+      },
+      "credit": "Wikimedia Commons · Pterois",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — fauna y buceo en Cedar Pride Wreck",
+        "en": "Coral reef — marine life & diving at Cedar Pride Wreck"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "marineLifeDetailed": [
+    {
+      "id": "cedar-lion",
+      "name": {
+        "es": "Peces león, anthias y corales blandos",
+        "en": "Lionfish, anthias & soft corals"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Áqaba (AQJ)",
+    "transferTime": {
+      "es": "Acceso coordinado con centros de buceo en Golfo de Áqaba, Mar Rojo.",
+      "en": "Access arranged through local dive centers in Gulf of Aqaba, Red Sea."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de salida entre inmersiones.",
+      "en": "Surface interval aboard the boat or at the shore base between dives."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 80,
+      "max": 135,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y confirma equipo requerido según temperatura del agua.",
+      "en": "Book ahead in peak season and confirm thermal gear requirements for the water temperature."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Jordan",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/jordan/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Cedar Pride Wreck (Golfo de Áqaba, Mar Rojo).",
+          "en": "Official directory of verified PADI dive centers operating trips to Cedar Pride Wreck (Gulf of Aqaba, Red Sea)."
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

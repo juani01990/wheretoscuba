@@ -113,5 +113,164 @@
       "distancePct": 100,
       "depthM": 35.2
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Darwinarch.jpg/1280px-Darwinarch.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Darwin Island — vista real del destino",
+        "en": "Darwin Island — real destination highlight"
+      },
+      "alt": {
+        "es": "Darwin Island, Islas Galápagos Norte (Ecuador)",
+        "en": "Darwin Island, Northern Galapagos Islands (Ecuador)"
+      },
+      "credit": "Wikimedia Commons · Darwin Island"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Scalloped_hammerhead_shark_%28Sphyrna_lewini%29_Costa_Rica_%28cropped%29.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón martillo festoneado",
+        "en": "Highlight: Scalloped hammerhead"
+      },
+      "alt": {
+        "es": "Tiburón martillo festoneado — fauna y buceo en Darwin Island",
+        "en": "Scalloped hammerhead — marine life & diving at Darwin Island"
+      },
+      "credit": "Wikimedia Commons · Scalloped hammerhead",
+      "width": 1280,
+      "height": 786
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Similan_Dive_Center_-_great_whale_shark.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón ballena",
+        "en": "Highlight: Whale shark"
+      },
+      "alt": {
+        "es": "Tiburón ballena — fauna y buceo en Darwin Island",
+        "en": "Whale shark — marine life & diving at Darwin Island"
+      },
+      "credit": "Wikimedia Commons · Whale shark",
+      "width": 1000,
+      "height": 500
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — inmersión en Darwin Island",
+        "en": "Coral reef — diving at Darwin Island"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "current": "strong",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "shark_seekers",
+    "drift_lovers",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Islas Galápagos Norte (Ecuador) con profundidades entre 15 y 40 m.",
+      "Alta probabilidad de encuentros con fauna pelágica en temporada.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Northern Galapagos Islands (Ecuador) spanning 15 to 40 m.",
+      "Strong odds of pelagic encounters during peak season.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 40 m): controlar bien consumo y tiempo de fondo.",
+      "Posibles corrientes variables; recomendable llevar boya de superficie (SMB)."
+    ],
+    "en": [
+      "Deep profile (up to 40 m): monitor air consumption and no-decompression limits.",
+      "Variable currents possible; carrying a surface marker buoy (SMB) is recommended."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "reef-shark",
+      "name": {
+        "es": "Tiburón de arrecife",
+        "en": "Reef shark"
+      },
+      "category": "shark",
+      "probability": "high"
+    },
+    {
+      "id": "pelagic-school",
+      "name": {
+        "es": "Bancos de barracudas y jureles",
+        "en": "Schooling barracuda & jacks"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "fusiliers",
+      "name": {
+        "es": "Cardúmenes de fusileros y atunes",
+        "en": "Schools of fusiliers & tuna"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Islas Galápagos Norte.",
+      "en": "Boat departure arranged through local dive centers in Northern Galapagos Islands."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Ecuador",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/ecuador/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Darwin Island (Islas Galápagos Norte).",
+          "en": "Official directory of verified PADI dive centers operating trips to Darwin Island (Northern Galapagos Islands)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

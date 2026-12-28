@@ -112,5 +112,161 @@
       "distancePct": 100,
       "depthM": 30.8
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Little_Cayman_Island_ISS.jpg/1280px-Little_Cayman_Island_ISS.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Bloody Bay Wall — vista real del destino",
+        "en": "Bloody Bay Wall — real destination highlight"
+      },
+      "alt": {
+        "es": "Bloody Bay Wall, Little Cayman (Islas Caimán)",
+        "en": "Bloody Bay Wall, Little Cayman (Cayman Islands)"
+      },
+      "credit": "Wikimedia Commons · Little Cayman"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Little_Cayman_from_air.JPG/1280px-Little_Cayman_from_air.JPG",
+      "type": "underwater",
+      "caption": {
+        "es": "Bloody Bay Wall — vista real del destino",
+        "en": "Bloody Bay Wall — real destination highlight"
+      },
+      "alt": {
+        "es": "Bloody Bay Wall, Little Cayman (Islas Caimán)",
+        "en": "Bloody Bay Wall, Little Cayman (Cayman Islands)"
+      },
+      "credit": "Wikimedia Commons · Little Cayman"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/1280px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga carey",
+        "en": "Highlight: Hawksbill sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga carey — fauna y buceo en Bloody Bay Wall",
+        "en": "Hawksbill sea turtle — marine life & diving at Bloody Bay Wall"
+      },
+      "credit": "Wikimedia Commons · Hawksbill sea turtle",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — fauna y buceo en Bloody Bay Wall",
+        "en": "Coral reef — marine life & diving at Bloody Bay Wall"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "beginners",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Little Cayman (Islas Caimán) con profundidades entre 6 y 35 m.",
+      "Buena biodiversidad y relieve submarino atractivo para distintos perfiles.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Little Cayman (Cayman Islands) spanning 6 to 35 m.",
+      "Rich biodiversity and compelling underwater topography.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 35 m): controlar bien consumo y tiempo de fondo.",
+      "Conviene confirmar visibilidad y estado del mar con el centro local antes de salir."
+    ],
+    "en": [
+      "Deep profile (up to 35 m): monitor air consumption and no-decompression limits.",
+      "Check local visibility and sea conditions with your dive shop before departure."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "eagle-ray",
+      "name": {
+        "es": "Raya águila en el azul",
+        "en": "Spotted eagle ray in the blue"
+      },
+      "category": "ray",
+      "probability": "seasonal"
+    },
+    {
+      "id": "gorgonian-life",
+      "name": {
+        "es": "Peces de pared entre gorgonias",
+        "en": "Wall fish among sea fans"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "sea-turtle",
+      "name": {
+        "es": "Tortuga carey / verde",
+        "en": "Hawksbill / green sea turtle"
+      },
+      "category": "turtle",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Little Cayman.",
+      "en": "Boat departure arranged through local dive centers in Little Cayman."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Cayman Islands",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/cayman-islands/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Bloody Bay Wall (Little Cayman).",
+          "en": "Official directory of verified PADI dive centers operating trips to Bloody Bay Wall (Little Cayman)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

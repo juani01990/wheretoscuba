@@ -112,5 +112,160 @@
       "distancePct": 100,
       "depthM": 3
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/EFS_highres_STS091_STS091-731-32.JPG/1280px-EFS_highres_STS091_STS091-731-32.JPG",
+      "type": "underwater",
+      "caption": {
+        "es": "Tiger Beach — vista real del destino",
+        "en": "Tiger Beach — real destination highlight"
+      },
+      "alt": {
+        "es": "Tiger Beach, Gran Bahama (Bahamas)",
+        "en": "Tiger Beach, Grand Bahama (Bahamas)"
+      },
+      "credit": "Wikimedia Commons · Grand Bahama"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/LucayanNationalPark.JPG/1280px-LucayanNationalPark.JPG",
+      "type": "underwater",
+      "caption": {
+        "es": "Tiger Beach — vista real del destino",
+        "en": "Tiger Beach — real destination highlight"
+      },
+      "alt": {
+        "es": "Tiger Beach, Gran Bahama (Bahamas)",
+        "en": "Tiger Beach, Grand Bahama (Bahamas)"
+      },
+      "credit": "Wikimedia Commons · Grand Bahama"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Tiger_shark.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón tigre",
+        "en": "Highlight: Tiger shark"
+      },
+      "alt": {
+        "es": "Tiburón tigre — fauna y buceo en Tiger Beach",
+        "en": "Tiger shark — marine life & diving at Tiger Beach"
+      },
+      "credit": "Wikimedia Commons · Tiger shark",
+      "width": 1280,
+      "height": 949
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Lemonshark.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón limón",
+        "en": "Highlight: Lemon shark"
+      },
+      "alt": {
+        "es": "Tiburón limón — fauna y buceo en Tiger Beach",
+        "en": "Lemon shark — marine life & diving at Tiger Beach"
+      },
+      "credit": "Wikimedia Commons · Lemon shark",
+      "width": 1280,
+      "height": 698
+    }
+  ],
+  "current": "strong",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "shark_seekers",
+    "drift_lovers",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Gran Bahama (Bahamas) con profundidades entre 6 y 14 m.",
+      "Alta probabilidad de encuentros con fauna pelágica en temporada.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Grand Bahama (Bahamas) spanning 6 to 14 m.",
+      "Strong odds of pelagic encounters during peak season.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Posibles corrientes variables; recomendable llevar boya de superficie (SMB)."
+    ],
+    "en": [
+      "Variable currents possible; carrying a surface marker buoy (SMB) is recommended."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "reef-shark",
+      "name": {
+        "es": "Tiburón de arrecife",
+        "en": "Reef shark"
+      },
+      "category": "shark",
+      "probability": "high"
+    },
+    {
+      "id": "pelagic-school",
+      "name": {
+        "es": "Bancos de barracudas y jureles",
+        "en": "Schooling barracuda & jacks"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "fusiliers",
+      "name": {
+        "es": "Cardúmenes de fusileros y atunes",
+        "en": "Schools of fusiliers & tuna"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Gran Bahama.",
+      "en": "Boat departure arranged through local dive centers in Grand Bahama."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Bahamas",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/bahamas/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Tiger Beach (Gran Bahama).",
+          "en": "Official directory of verified PADI dive centers operating trips to Tiger Beach (Grand Bahama)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

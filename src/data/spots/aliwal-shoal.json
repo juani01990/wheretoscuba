@@ -1,0 +1,257 @@
+{
+  "id": "aliwal-shoal",
+  "name": "Aliwal Shoal",
+  "country": {
+    "es": "Sudáfrica",
+    "en": "South Africa"
+  },
+  "region": {
+    "es": "Umkomaas, KwaZulu-Natal",
+    "en": "Umkomaas, KwaZulu-Natal"
+  },
+  "coordinates": [
+    30.8286,
+    -30.2647
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 12,
+    "avg": 20,
+    "max": 30
+  },
+  "types": [
+    "pelagic",
+    "reef",
+    "wreck"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "shoulder"
+    },
+    {
+      "month": 2,
+      "rating": "shoulder"
+    },
+    {
+      "month": 3,
+      "rating": "shoulder"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "peak"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "good"
+    },
+    {
+      "month": 12,
+      "rating": "shoulder"
+    }
+  ],
+  "summary": {
+    "es": "Arrecife fósil frente a la costa de KwaZulu-Natal mundialmente famoso por las agregaciones invernales de tiburón toro arena (ragged-tooth) y encuentros con tiburón tigre.",
+    "en": "Fossilized dune reef off KwaZulu-Natal renowned for seasonal ragged-tooth (sand tiger) shark gatherings and oceanic tiger shark encounters."
+  },
+  "headingDeg": 25,
+  "cameraPreset": {
+    "zoom": 4,
+    "pitch": 22,
+    "headingDeg": 25
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 20,
+      "depthM": 10.8
+    },
+    {
+      "distancePct": 40,
+      "depthM": 20
+    },
+    {
+      "distancePct": 65,
+      "depthM": 30
+    },
+    {
+      "distancePct": 85,
+      "depthM": 25
+    },
+    {
+      "distancePct": 100,
+      "depthM": 12
+    }
+  ],
+  "current": "moderate",
+  "entryTypes": [
+    "boat"
+  ],
+  "nearestChamberKm": 48,
+  "bestFor": [
+    "photographers",
+    "shark_seekers"
+  ],
+  "pros": {
+    "es": [
+      "Uno de los mejores puntos de África para buceo con tiburones.",
+      "Combina cuevas, arcos y dos pecios cercanos.",
+      "Temporada extensa y precios moderados."
+    ],
+    "en": [
+      "One of Africa’s premier shark-diving destinations.",
+      "Combines caverns, arches, and two nearby shipwrecks.",
+      "Long diving season and moderate trip pricing."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Lanzamiento en lancha semirrígida a través de la rompiente (surf launch).",
+      "Corrientes y mar movido ocasional en el Índico."
+    ],
+    "en": [
+      "Exciting RIB surf launch through shore break.",
+      "Occasional strong surge and Indian Ocean swell."
+    ]
+  },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Arch_at_Cathedral_DSC05788a.jpg/1280px-Arch_at_Cathedral_DSC05788a.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Aliwal Shoal — vista real del destino",
+        "en": "Aliwal Shoal — real destination highlight"
+      },
+      "alt": {
+        "es": "Aliwal Shoal, Umkomaas, KwaZulu-Natal (Sudáfrica)",
+        "en": "Aliwal Shoal, Umkomaas, KwaZulu-Natal (South Africa)"
+      },
+      "credit": "Wikimedia Commons · Aliwal Shoal",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Ecoregions_of_SA_EEZ.png/1280px-Ecoregions_of_SA_EEZ.png",
+      "type": "underwater",
+      "caption": {
+        "es": "Aliwal Shoal — vista real del destino",
+        "en": "Aliwal Shoal — real destination highlight"
+      },
+      "alt": {
+        "es": "Aliwal Shoal, Umkomaas, KwaZulu-Natal (Sudáfrica)",
+        "en": "Aliwal Shoal, Umkomaas, KwaZulu-Natal (South Africa)"
+      },
+      "credit": "Wikimedia Commons · Aliwal Shoal",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Tiger_shark.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón tigre",
+        "en": "Highlight: Tiger shark"
+      },
+      "alt": {
+        "es": "Tiburón tigre — fauna y buceo en Aliwal Shoal",
+        "en": "Tiger shark — marine life & diving at Aliwal Shoal"
+      },
+      "credit": "Wikimedia Commons · Tiger shark",
+      "width": 1280,
+      "height": 949
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Oceanic_Whitetip_Shark_%28cropped%29.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón oceánico de puntas blancas",
+        "en": "Highlight: Oceanic whitetip shark"
+      },
+      "alt": {
+        "es": "Tiburón oceánico de puntas blancas — fauna y buceo en Aliwal Shoal",
+        "en": "Oceanic whitetip shark — marine life & diving at Aliwal Shoal"
+      },
+      "credit": "Wikimedia Commons · Oceanic whitetip shark",
+      "width": 1280,
+      "height": 780
+    }
+  ],
+  "marineLifeDetailed": [
+    {
+      "id": "raggie-shark",
+      "name": {
+        "es": "Tiburón ragged-tooth y tigre",
+        "en": "Ragged-tooth & tiger sharks"
+      },
+      "category": "shark",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Durban (DUR)",
+    "transferTime": {
+      "es": "Acceso coordinado con centros de buceo en Umkomaas, KwaZulu-Natal.",
+      "en": "Access arranged through local dive centers in Umkomaas, KwaZulu-Natal."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de salida entre inmersiones.",
+      "en": "Surface interval aboard the boat or at the shore base between dives."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 100,
+      "max": 165,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y confirma equipo requerido según temperatura del agua.",
+      "en": "Book ahead in peak season and confirm thermal gear requirements for the water temperature."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — South Africa",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/south-africa/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Aliwal Shoal (Umkomaas, KwaZulu-Natal).",
+          "en": "Official directory of verified PADI dive centers operating trips to Aliwal Shoal (Umkomaas, KwaZulu-Natal)."
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

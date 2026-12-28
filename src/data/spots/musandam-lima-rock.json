@@ -1,0 +1,258 @@
+{
+  "id": "musandam-lima-rock",
+  "name": "Lima Rock",
+  "country": {
+    "es": "Omán",
+    "en": "Oman"
+  },
+  "region": {
+    "es": "Península de Musandam",
+    "en": "Musandam Peninsula"
+  },
+  "coordinates": [
+    56.4533,
+    25.9394
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 10,
+    "avg": 20,
+    "max": 32
+  },
+  "types": [
+    "wall",
+    "drift",
+    "pelagic"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "good"
+    },
+    {
+      "month": 2,
+      "rating": "good"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "shoulder"
+    },
+    {
+      "month": 6,
+      "rating": "shoulder"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "shoulder"
+    },
+    {
+      "month": 9,
+      "rating": "shoulder"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "summary": {
+    "es": "Islote escarpado en los fiordos desérticos de Musandam donde convergen corrientes del golfo de Omán, atrayendo grandes bancos de peces, tortugas y tiburones de arrecife.",
+    "en": "Steep sea stack off Musandam’s desert fjords swept by Gulf of Oman currents that draw dense fish schools, green turtles, and reef sharks."
+  },
+  "headingDeg": 25,
+  "cameraPreset": {
+    "zoom": 4,
+    "pitch": 22,
+    "headingDeg": 25
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 20,
+      "depthM": 9
+    },
+    {
+      "distancePct": 40,
+      "depthM": 20
+    },
+    {
+      "distancePct": 65,
+      "depthM": 32
+    },
+    {
+      "distancePct": 85,
+      "depthM": 26
+    },
+    {
+      "distancePct": 100,
+      "depthM": 10
+    }
+  ],
+  "current": "moderate",
+  "entryTypes": [
+    "boat",
+    "liveaboard"
+  ],
+  "nearestChamberKm": 130,
+  "bestFor": [
+    "photographers",
+    "shark_seekers"
+  ],
+  "pros": {
+    "es": [
+      "Paisaje único de fiordos montañosos y aguas poco concurridas.",
+      "Excelente biomasa de coral y peces de escuela.",
+      "Fácil acceso por carretera desde Dubái."
+    ],
+    "en": [
+      "Dramatic fjord backdrop with far fewer crowds than the Red Sea.",
+      "High biomass of corals and schooling reef fish.",
+      "Convenient overland transfer from Dubai."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Calor extremo en superficie entre junio y agosto.",
+      "Visibilidad variable en verano por plancton."
+    ],
+    "en": [
+      "Intense surface heat between June and August.",
+      "Visibility fluctuates in summer due to plankton."
+    ]
+  },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/JEBEL_HARIM_2024.jpg/1280px-JEBEL_HARIM_2024.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Lima Rock — vista real del destino",
+        "en": "Lima Rock — real destination highlight"
+      },
+      "alt": {
+        "es": "Lima Rock, Península de Musandam (Omán)",
+        "en": "Lima Rock, Musandam Peninsula (Oman)"
+      },
+      "credit": "Wikimedia Commons · Musandam Governorate",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Dhow_in_the_fjords_of_Khasab%2C_Oman_-_panoramio.jpg/1280px-Dhow_in_the_fjords_of_Khasab%2C_Oman_-_panoramio.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Lima Rock — vista real del destino",
+        "en": "Lima Rock — real destination highlight"
+      },
+      "alt": {
+        "es": "Lima Rock, Península de Musandam (Omán)",
+        "en": "Lima Rock, Musandam Peninsula (Oman)"
+      },
+      "credit": "Wikimedia Commons · Musandam Governorate",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg/3840px-Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga verde",
+        "en": "Highlight: Green sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga verde — fauna y buceo en Lima Rock",
+        "en": "Green sea turtle — marine life & diving at Lima Rock"
+      },
+      "credit": "Wikimedia Commons · Green sea turtle",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Gran_barracuda_%28Sphyraena_barracuda%29%2C_Yeda%2C_Arabia_Saudita%2C_2025-05-20%2C_DD_118.jpg/3840px-Gran_barracuda_%28Sphyraena_barracuda%29%2C_Yeda%2C_Arabia_Saudita%2C_2025-05-20%2C_DD_118.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Gran barracuda",
+        "en": "Highlight: Great barracuda"
+      },
+      "alt": {
+        "es": "Gran barracuda — fauna y buceo en Lima Rock",
+        "en": "Great barracuda — marine life & diving at Lima Rock"
+      },
+      "credit": "Wikimedia Commons · Great barracuda",
+      "width": 1280,
+      "height": 853
+    }
+  ],
+  "marineLifeDetailed": [
+    {
+      "id": "musandam-turtle",
+      "name": {
+        "es": "Tortugas verdes, barracudas y rayas",
+        "en": "Green turtles, barracuda & rays"
+      },
+      "category": "turtle",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Dubái (DXB) / Khasab (KHS)",
+    "transferTime": {
+      "es": "Acceso coordinado con centros de buceo en Península de Musandam.",
+      "en": "Access arranged through local dive centers in Musandam Peninsula."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de salida entre inmersiones.",
+      "en": "Surface interval aboard the boat or at the shore base between dives."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 120,
+      "max": 195,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y confirma equipo requerido según temperatura del agua.",
+      "en": "Book ahead in peak season and confirm thermal gear requirements for the water temperature."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Oman",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/oman/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Lima Rock (Península de Musandam).",
+          "en": "Official directory of verified PADI dive centers operating trips to Lima Rock (Musandam Peninsula)."
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

@@ -6,6 +6,41 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          30.8286,
+          -30.2647
+        ]
+      },
+      "properties": {
+        "id": "aliwal-shoal",
+        "name": "Aliwal Shoal",
+        "country": {
+          "es": "Sudáfrica",
+          "en": "South Africa"
+        },
+        "region": {
+          "es": "Umkomaas, KwaZulu-Natal",
+          "en": "Umkomaas, KwaZulu-Natal"
+        },
+        "minCert": "advanced",
+        "depthMaxM": 30,
+        "types": [
+          "pelagic",
+          "reef",
+          "wreck"
+        ],
+        "season": "sssggpppppgs",
+        "summary": {
+          "es": "Arrecife fósil frente a la costa de KwaZulu-Natal mundialmente famoso por las agregaciones invernales de tiburón toro arena (ragged-tooth) y encuentros con tiburón tigre.",
+          "en": "Fossilized dune reef off KwaZulu-Natal renowned for seasonal ragged-tooth (sand tiger) shark gatherings and oceanic tiger shark encounters."
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Arch_at_Cathedral_DSC05788a.jpg/1280px-Arch_at_Cathedral_DSC05788a.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           120.8925,
           13.7325
         ]
@@ -32,7 +67,76 @@
         "summary": {
           "es": "Clásico de fotografía macro en Filipinas sobre pendiente arenosa poco profunda. Ideal para encontrar pulpos de anillos azules, nudibranquios raros y peces pipa.",
           "en": "Classic Philippine macro photography site on a calm sandy slope, famous for blue-ringed octopuses, vibrant nudibranchs, and ornate ghost pipefish."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Plaza_Mabini%2C_Mabini%2C_Batangas%2C_Nov_2025_%281%29.jpg/1280px-Plaza_Mabini%2C_Mabini%2C_Batangas%2C_Nov_2025_%281%29.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.9708,
+          29.4567
+        ]
+      },
+      "properties": {
+        "id": "aqaba-cedar-pride",
+        "name": "Cedar Pride Wreck",
+        "country": {
+          "es": "Jordania",
+          "en": "Jordan"
+        },
+        "region": {
+          "es": "Golfo de Áqaba, Mar Rojo",
+          "en": "Gulf of Aqaba, Red Sea"
+        },
+        "minCert": "open_water",
+        "depthMaxM": 27,
+        "types": [
+          "wreck",
+          "reef"
+        ],
+        "season": "ssgppgssgpps",
+        "summary": {
+          "es": "Carguero libanés de 74 metros hundido deliberadamente en 1985 frente a la costa de Áqaba; reposa inclinado sobre dos arrecifes de coral en aguas muy tranquilas.",
+          "en": "74-meter Lebanese freighter deliberately sunk in 1985 off Aqaba, resting on its side across two coral reefs in remarkably calm, clear water."
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/AQABA_2.png/1280px-AQABA_2.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -42.0122,
+          -22.9711
+        ]
+      },
+      "properties": {
+        "id": "arraial-do-cabo",
+        "name": "Ilha dos Porcos",
+        "country": {
+          "es": "Brasil",
+          "en": "Brazil"
+        },
+        "region": {
+          "es": "Arraial do Cabo, Río de Janeiro",
+          "en": "Arraial do Cabo, Rio de Janeiro"
+        },
+        "minCert": "open_water",
+        "depthMaxM": 20,
+        "types": [
+          "reef",
+          "macro"
+        ],
+        "season": "ssgppsssgppg",
+        "summary": {
+          "es": "Aguas turquesas protegidas por surgencias frías en la costa de Río de Janeiro, famosas por sus tortugas verdes, rayas y abundante vida costera.",
+          "en": "Turquoise bays fed by nutrient-rich upwelling off Rio de Janeiro, well known for green sea turtles, rays, and vibrant coastal reef life."
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Oven_S_Beach_Arraial_Do_Cabo_%28247765557%29.jpeg/1280px-Oven_S_Beach_Arraial_Do_Cabo_%28247765557%29.jpeg"
       }
     },
     {
@@ -67,7 +171,8 @@
         "summary": {
           "es": "Pared oceánica abrupta donde se forman vórtices hipnóticos de miles de barracudas, acompañados por tortugas verdes, tiburones de punta blanca y jardines de coral sano.",
           "en": "Steep oceanic drop-off celebrated for swirling tornadoes of thousands of barracuda, green sea turtles, whitetip reef sharks, and vibrant coral walls."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Pulau_Sipadan.jpg/1280px-Pulau_Sipadan.jpg"
       }
     },
     {
@@ -100,7 +205,8 @@
         "summary": {
           "es": "Mítica pared vertical que cae casi desde la superficie hacia el abismo caribeño, con visibilidad excepcional y esponjas gigantes de colores.",
           "en": "Legendary vertical drop-off plunging straight from shallow coral gardens into the Caribbean abyss, praised for effortless clarity and vivid sponges."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Little_Cayman_Island_ISS.jpg/1280px-Little_Cayman_Island_ISS.jpg"
       }
     },
     {
@@ -134,7 +240,8 @@
         "summary": {
           "es": "Una de las inmersiones de corriente más famosas del Pacífico. Su meseta coralina atrae tiburones grises de arrecife, napoleones, barracudas y grandes bancos de peces.",
           "en": "One of the Pacific's premier drift dives. Nutrient-rich currents sweep across the coral plateau, attracting gray reef sharks, Napoleon wrasse, barracuda, and dense fish schools."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Ngerukewid-2016-aerial-view-Luka-Peternel.jpg/1280px-Ngerukewid-2016-aerial-view-Luka-Peternel.jpg"
       }
     },
     {
@@ -167,7 +274,8 @@
         "summary": {
           "es": "Piscina natural de roca caliza conectada con mar abierto por un amplio arco sumergido a 7 metros, rodeada de paredes y visibilidad mediterránea cristalina.",
           "en": "Natural limestone sinkhole opening to the Mediterranean through a wide underwater arch at 7 meters, celebrated for clear water and sculpted rock walls."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Malta_Gozo%2C_Azure_Window_%2810264176345%29.jpg/1280px-Malta_Gozo%2C_Azure_Window_%2810264176345%29.jpg"
       }
     },
     {
@@ -201,7 +309,8 @@
         "summary": {
           "es": "Dos pequeñas islas oceánicas rodeadas por paredes cubiertas de gorgonias, los pecios Numidia y Aida, y avistamientos frecuentes de tiburón oceánico de puntas blancas.",
           "en": "Twin offshore islands encircled by gorgonian-covered walls, the historic Numidia and Aida wrecks, and frequent oceanic whitetip shark encounters."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Tihama_on_the_Red_Sea_near_Khaukha%2C_Yemen.jpg/1280px-Tihama_on_the_Red_Sea_near_Khaukha%2C_Yemen.jpg"
       }
     },
     {
@@ -235,7 +344,8 @@
         "summary": {
           "es": "Canal de aguas frías e intensas mareas tapizado de anémonas plumosas, pulpos gigantes del Pacífico y peces lobo. Exige buen control de flotabilidad y corrientes.",
           "en": "Cold-water tidal pass carpeted in plumose anemones, giant Pacific octopuses, and wolf eels. Strong tidal exchanges reward experienced divers."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Port_Hardy.jpg/1280px-Port_Hardy.jpg"
       }
     },
     {
@@ -269,7 +379,8 @@
         "summary": {
           "es": "Impresionantes paredes verticales llenas de corales, grietas y esponjas. Conocido por concentrar decenas de tortugas verdes y carey en un solo recorrido.",
           "en": "Towering vertical coral walls packed with fissures and sponges, celebrated for spotting dozens of green and hawksbill turtles in a single drift."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Bunaken01.JPG/1280px-Bunaken01.JPG"
       }
     },
     {
@@ -303,7 +414,43 @@
         "summary": {
           "es": "Formación rocosa oceánica profunda frente a Noronha conocida por sus aguas azul intenso, barracudas, jureles, rayas y presencia ocasional de tiburones de arrecife.",
           "en": "Deep offshore rock pinnacle off Fernando de Noronha prized for electric blue water, barracuda, jacks, rays, and passing reef sharks."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Parque_Nacional_Marinho_de_Fernando_de_Noronha_por_Fernandoantoniofotos_%2801%29_%28cropped2%29.jpg/1280px-Parque_Nacional_Marinho_de_Fernando_de_Noronha_por_Fernandoantoniofotos_%2801%29_%28cropped2%29.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6744,
+          37.6556
+        ]
+      },
+      "properties": {
+        "id": "cabo-de-palos-bajo-de-fuera",
+        "name": "Bajo de Fuera",
+        "country": {
+          "es": "España",
+          "en": "Spain"
+        },
+        "region": {
+          "es": "Cabo de Palos, Murcia",
+          "en": "Cabo de Palos, Murcia"
+        },
+        "minCert": "advanced",
+        "depthMaxM": 38,
+        "types": [
+          "pinnacle",
+          "wreck",
+          "pelagic"
+        ],
+        "season": "ssssgppppgss",
+        "summary": {
+          "es": "Pináculo emblemático de la Reserva Marina de Cabo de Palos – Islas Hormigas, célebre por sus enormes meros, bancos de espetones y restos de naufragios históricos.",
+          "en": "Flagship seamount in the Cabo de Palos Marine Reserve, prized for giant dusky groupers, schooling barracuda, and historic Mediterranean shipwrecks."
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Cartagena%2C_Mar_Menor%2C_i_Cap_de_Pals_%28foto_sat%C3%A8l%C2%B7lit%29.jpg/1280px-Cartagena%2C_Mar_Menor%2C_i_Cap_de_Pals_%28foto_sat%C3%A8l%C2%B7lit%29.jpg"
       }
     },
     {
@@ -336,7 +483,43 @@
         "summary": {
           "es": "Reserva marina ejemplar que alberga el único arrecife de coral duro del Mar de Cortés. Famoso por sus gigantescos bancos de jureles y avistamientos de tiburones toro.",
           "en": "Celebrated marine reserve protecting the Sea of Cortez's only hard coral reef. Famous for massive baitball tornadoes of jacks and seasonal bull shark encounters."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Cabo_Pulmo.jpg/1280px-Cabo_Pulmo.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.8981,
+          22.8758
+        ]
+      },
+      "properties": {
+        "id": "cabo-san-lucas-lands-end",
+        "name": "Land's End & Pelican Rock",
+        "country": {
+          "es": "México",
+          "en": "Mexico"
+        },
+        "region": {
+          "es": "Cabo San Lucas, Baja California Sur",
+          "en": "Cabo San Lucas, Baja California Sur"
+        },
+        "minCert": "open_water",
+        "depthMaxM": 28,
+        "types": [
+          "wall",
+          "pelagic",
+          "reef"
+        ],
+        "season": "ssssgpppppgs",
+        "summary": {
+          "es": "Punto donde confluyen el Pacífico y el Mar de Cortés, famoso por sus cascadas de arena submarinas, bancos de peces tropicales y colonias de lobos marinos.",
+          "en": "Meeting point of the Pacific Ocean and Sea of Cortez, famous for underwater sandfalls, dense fish schools, and playful sea lions."
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Cabo_San_Lucas_Los_Arcos_3.jpg/1280px-Cabo_San_Lucas_Los_Arcos_3.jpg"
       }
     },
     {
@@ -370,7 +553,8 @@
         "summary": {
           "es": "Sitio emblemático de biodiversidad marina récord. La unión de corrientes en la punta alimenta corales exuberantes, mantas, tiburones wobbegong y enormes bancos de peces.",
           "en": "Legendary biodiversity hotspot holding a record fish-species count on a single dive. Converging currents fuel lush corals, patrolling sharks, wobbegongs, and dense fish schools."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Raja_Ampat_Islands_-_journal.pbio.1001457.g001.png/1280px-Raja_Ampat_Islands_-_journal.pbio.1001457.g001.png"
       }
     },
     {
@@ -403,7 +587,8 @@
         "summary": {
           "es": "Sima circular en la selva con una surrealista nube de sulfuro de hidrógeno cerca de los 30 metros que separa agua dulce y salada alrededor de una isla sumergida.",
           "en": "Circular jungle sinkhole featuring a surreal hydrogen sulfide cloud near 30 meters separating fresh and salt water around a ghostly sunken island."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Cenote_2.jpg/1280px-Cenote_2.jpg"
       }
     },
     {
@@ -436,7 +621,8 @@
         "summary": {
           "es": "Conocido por sus tres aberturas que recuerdan una calavera, da acceso a una espectacular haloclina y a galerías oscuras aptas para buceo de cueva.",
           "en": "Named for its three skull-like surface openings, offering dramatic light beams, a crisp halocline, and dark limestone passages for certified cave divers."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Cenote_en_Chich%C3%A9n_Itz%C3%A1%2C_Yucat%C3%A1n%2C_M%C3%A9xico.jpg/1280px-Cenote_en_Chich%C3%A9n_Itz%C3%A1%2C_Yucat%C3%A1n%2C_M%C3%A9xico.jpg"
       }
     },
     {
@@ -468,7 +654,8 @@
         "summary": {
           "es": "Sistema de cavernas inundadas de agua dulce cristalina con visibilidad superior a 50 metros. Haces de luz natural atraviesan la selva e iluminan espeleotemas milenarios.",
           "en": "Crystal-clear freshwater flooded cavern system offering visibility over 50 meters. Beams of sunlight pierce through jungle openings to illuminate ancient speleothems."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Entrance_to_Dos_Ojos.JPG/1280px-Entrance_to_Dos_Ojos.JPG"
       }
     },
     {
@@ -500,7 +687,8 @@
         "summary": {
           "es": "Uno de los pecios más fotogénicos de Chuuk Lagoon: en sus bodegas reposan aviones Zero de la Segunda Guerra Mundial cubiertos de esponjas y corales blandos.",
           "en": "One of Chuuk Lagoon’s most photogenic wrecks, holding remarkably preserved WWII Zero aircraft inside coral-encrusted cargo holds."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Chuuk_islands_%28satellite%29.JPG/1280px-Chuuk_islands_%28satellite%29.JPG"
       }
     },
     {
@@ -534,7 +722,8 @@
         "summary": {
           "es": "Estación de limpieza oceánica en pleno Pacífico donde desfilan grandes escuelas de tiburones martillo, galápagos, rayas águila y tiburón ballena.",
           "en": "Remote Pacific cleaning station celebrated for massive schooling hammerheads, Galapagos sharks, marble rays, and passing whale sharks."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Isla_del_coco.jpg/1280px-Isla_del_coco.jpg"
       }
     },
     {
@@ -566,7 +755,8 @@
         "summary": {
           "es": "Buque frigorífico japonés hundido en 1944 y considerado el pecio mejor conservado de Coron. Su profundidad y galerías interiores favorecen inmersiones técnicas.",
           "en": "Japanese refrigeration ship sunk in 1944 and widely regarded as Coron’s finest wreck, offering intact compartments ideal for deep and technical divers."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Japanese_supply_ship_Irako_1944.jpg/1280px-Japanese_supply_ship_Irako_1944.jpg"
       }
     },
     {
@@ -600,7 +790,8 @@
         "summary": {
           "es": "Reserva marina frente a Praslin con aguas claras y arrecifes de granito poco profundos donde abundan tortugas carey, rayas águila, tiburones punta blanca y peces de arrecife.",
           "en": "Marine reserve off Praslin featuring clear water and shallow granite-reef habitats teeming with hawksbill turtles, eagle rays, whitetip sharks, and schooling reef fish."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Giant_Tortoise.JPG/1280px-Giant_Tortoise.JPG"
       }
     },
     {
@@ -634,7 +825,8 @@
         "summary": {
           "es": "Arrecife remoto coronado por un faro en pleno Mar Rojo. Famoso por sus mesetas coralinas donde se congregan tiburones martillo en verano y otoño.",
           "en": "Remote lighthouse-crowned Red Sea reef prized for expansive coral walls and summer-to-autumn schooling scalloped hammerhead sharks."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Daedalus_Reef_lighthouse_in_the_Red_Sea.JPG/1280px-Daedalus_Reef_lighthouse_in_the_Red_Sea.JPG"
       }
     },
     {
@@ -667,7 +859,8 @@
         "summary": {
           "es": "Célebre sima submarina junto a la costa del Sinaí con entrada directa al arrecife The Bells y un imponente arco profundo reservado para buceadores muy experimentados.",
           "en": "Famous shoreline sinkhole along the Sinai coast linked to The Bells drift entry and a dramatic deep arch strictly for experienced deep/technical divers."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Blue_Whole%2C_Dahab.jpg/1280px-Blue_Whole%2C_Dahab.jpg"
       }
     },
     {
@@ -701,7 +894,8 @@
         "summary": {
           "es": "Considerado uno de los sitios más extraordinarios del planeta por el tránsito estacional de tiburones ballena, enormes bancos de martillos y fuertes corrientes oceánicas.",
           "en": "Widely regarded as one of Earth’s greatest dive sites, famous for seasonal pregnant whale sharks, massive schooling hammerheads, and brisk oceanic currents."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Darwinarch.jpg/1280px-Darwinarch.jpg"
       }
     },
     {
@@ -735,7 +929,8 @@
         "summary": {
           "es": "Montaña volcánica submarina dentro de la reserva marina del Mar de las Calmas. Destaca por sus contraluces, grandes medregales, mantas y visibilidad atlántica.",
           "en": "Volcanic seamount inside El Hierro’s marine reserve praised for dramatic light, schooling amberjacks, visiting rays, and pristine Atlantic visibility."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Santa_Cruz_de_Tenerife_SPOT_1320.jpg/1280px-Santa_Cruz_de_Tenerife_SPOT_1320.jpg"
       }
     },
     {
@@ -769,7 +964,8 @@
         "summary": {
           "es": "Legendaria pared tapizada de corales blandos blancos que florecen al ritmo de las corrientes del estrecho de Somosomo. Accesible a través de un túnel de coral.",
           "en": "Legendary sheer wall carpeted in snow-white soft corals that bloom in Somosomo Strait’s nutrient-rich currents, entered via a scenic coral tunnel."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/TaveuniNASA.jpg/1280px-TaveuniNASA.jpg"
       }
     },
     {
@@ -803,7 +999,8 @@
         "summary": {
           "es": "Área marina protegida también conocida como Mushimasmingili Thila. Sus cuevas y salientes concentran tiburones grises de arrecife, fusileros y grandes napoleones.",
           "en": "Protected submerged pinnacle also known as Mushimasmingili Thila, packed with gray reef sharks, schooling fusiliers, overhangs, and Napoleon wrasse."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Alif_Alif_Atoll.jpg/1280px-Alif_Alif_Atoll.jpg"
       }
     },
     {
@@ -837,7 +1034,8 @@
         "summary": {
           "es": "Canal de entrada dinámico lleno de arcos y corales blandos amarillos. Con corriente entrante atrae tiburones, rayas águila y grandes bancos de peces arrecifales.",
           "en": "Dynamic channel dive packed with swim-through arches and golden soft corals. Incoming tides draw reef sharks, eagle rays, and massive fish schools."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Vaavu_Atoll.png/1280px-Vaavu_Atoll.png"
       }
     },
     {
@@ -870,7 +1068,42 @@
         "summary": {
           "es": "Famoso sistema de manantiales y cuevas de agua dulce a temperatura constante todo el año, con alto caudal y galerías de piedra caliza esculpida.",
           "en": "Renowned freshwater spring and cave system offering year-round constant temperatures, lively outflow currents, and sculpted limestone corridors."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Ginnie_Springs-3.jpg/1280px-Ginnie_Springs-3.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.6611,
+          -14.6667
+        ]
+      },
+      "properties": {
+        "id": "great-barrier-reef-cod-hole",
+        "name": "Cod Hole",
+        "country": {
+          "es": "Australia",
+          "en": "Australia"
+        },
+        "region": {
+          "es": "Ribbon Reefs, Gran Barrera de Coral",
+          "en": "Ribbon Reefs, Great Barrier Reef"
+        },
+        "minCert": "open_water",
+        "depthMaxM": 25,
+        "types": [
+          "reef",
+          "pelagic"
+        ],
+        "season": "sssssgppppgs",
+        "summary": {
+          "es": "Sitio legendario del norte de la Gran Barrera de Coral famoso por sus enormes meros patata residentes que nadan con calma junto a los buceadores.",
+          "en": "Legendary northern Great Barrier Reef site famous for giant resident potato cod (groupers) that cruise calmly beside divers."
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/ISS-45_StoryOfWater%2C_Great_Barrier_Reef%2C_Australia.jpg/1280px-ISS-45_StoryOfWater%2C_Great_Barrier_Reef%2C_Australia.jpg"
       }
     },
     {
@@ -903,7 +1136,8 @@
         "summary": {
           "es": "Icónica sima marina circular de agua azul profundo rodeada por un anillo de coral. El descenso clásico bordea paredes verticales y estalactitas sumergidas a partir de los 30 metros.",
           "en": "Iconic circular marine sinkhole surrounded by a shallow coral rim. The classic dive descends along vertical limestone walls past massive submerged stalactites below 30 meters."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Great_Blue_Hole.jpg/1280px-Great_Blue_Hole.jpg"
       }
     },
     {
@@ -937,7 +1171,42 @@
         "summary": {
           "es": "Carguero de 72 metros reposando de costado sobre arena blanca y rodeado de doble arrecife, accesible desde costa y espectacular en inmersión nocturna.",
           "en": "A 72-meter cargo vessel resting cleanly on its starboard side between double reefs, easy to reach from shore and thrilling for night dives."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Hilma_hooker.jpg/1280px-Hilma_hooker.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.7372,
+          21.1961
+        ]
+      },
+      "properties": {
+        "id": "isla-mujeres-musa",
+        "name": "MUSA Museo Subacuático",
+        "country": {
+          "es": "México",
+          "en": "Mexico"
+        },
+        "region": {
+          "es": "Cancún / Isla Mujeres",
+          "en": "Cancún / Isla Mujeres"
+        },
+        "minCert": "open_water",
+        "depthMaxM": 10,
+        "types": [
+          "reef",
+          "macro"
+        ],
+        "season": "ggppppgsssgg",
+        "summary": {
+          "es": "Más de 500 esculturas sumergidas a tamaño real concebidas como arrecife artificial para aliviar la presión turística sobre los corales naturales de Manchones.",
+          "en": "Over 500 life-sized submerged sculptures functioning as an artificial reef to relieve diver pressure on natural reefs around Cancún and Isla Mujeres."
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/DSCN0626_%2814108251890%29.jpg/1280px-DSCN0626_%2814108251890%29.jpg"
       }
     },
     {
@@ -971,7 +1240,8 @@
         "summary": {
           "es": "Uno de los ecosistemas de arrecife mejor preservados del Caribe. Su estricto nivel de protección permite bucear junto a tiburones sedosos, de arrecife, meros goliat y corales intactos.",
           "en": "One of the Caribbean's most pristine marine parks. Strict conservation supports abundant silky and Caribbean reef sharks, goliath groupers, and healthy coral gardens."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/ISS006-E-36006_-_View_of_Cuba_-_Jardines_de_la_Reina-_cayo_Caballones%2C_cayo_Grande%2C_cayo_Bret%C3%B3n.jpg/1280px-ISS006-E-36006_-_View_of_Cuba_-_Jardines_de_la_Reina-_cayo_Caballones%2C_cayo_Grande%2C_cayo_Bret%C3%B3n.jpg"
       }
     },
     {
@@ -1005,7 +1275,42 @@
         "summary": {
           "es": "Roca volcánica en medio del estrecho de Komodo rodeada por un estallido vertical de coral, miles de anthias, tortugas y tiburones patrullando las caras expuestas.",
           "en": "Volcanic rock spire in Komodo Strait bursting with dense coral cover, clouds of anthias, sea turtles, and patrolling reef sharks."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Komodo_dragon_at_Komodo_National_Park.jpg/1280px-Komodo_dragon_at_Komodo_National_Park.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.0539,
+          19.7206
+        ]
+      },
+      "properties": {
+        "id": "kona-manta-night-dive",
+        "name": "Kona Manta Night Dive",
+        "country": {
+          "es": "Estados Unidos",
+          "en": "United States"
+        },
+        "region": {
+          "es": "Isla Grande, Hawái",
+          "en": "Big Island, Hawaii"
+        },
+        "minCert": "open_water",
+        "depthMaxM": 16,
+        "types": [
+          "night",
+          "pelagic"
+        ],
+        "season": "gggpppppppgg",
+        "summary": {
+          "es": "Una de las inmersiones nocturnas más célebres del planeta: potentes focos atraen plancton y decenas de mantas raya de arrecife ejecutan acrobacias a centímetros.",
+          "en": "One of the world’s most famous night dives: underwater lights attract plankton, drawing reef manta rays that barrel-roll inches above seated divers."
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Kona_Mauka.jpg/1280px-Kona_Mauka.jpg"
       }
     },
     {
@@ -1039,7 +1344,43 @@
         "summary": {
           "es": "Capital mundial del muck diving sobre arena volcánica oscura. Hogar de pulpos mimo, peces rana peludos, caballitos pigmeos y criaturas raras de noche y de día.",
           "en": "The world capital of black-sand muck diving, renowned for mimic octopuses, hairy frogfish, pygmy seahorses, and surreal critters day and night."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Lembeh_Island_view_from_Port_of_Bitung.JPG/1280px-Lembeh_Island_view_from_Port_of_Bitung.JPG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.6144,
+          67.2306
+        ]
+      },
+      "properties": {
+        "id": "lofoten-saltstraumen",
+        "name": "Saltstraumen",
+        "country": {
+          "es": "Noruega",
+          "en": "Norway"
+        },
+        "region": {
+          "es": "Bodø, Nordland",
+          "en": "Bodø, Nordland"
+        },
+        "minCert": "rescue",
+        "depthMaxM": 35,
+        "types": [
+          "drift",
+          "wall",
+          "macro"
+        ],
+        "season": "sssgpppppgss",
+        "summary": {
+          "es": "La corriente de marea más fuerte del mundo: al cambiar la marea se abre una ventana de calma que permite bucear paredes cubiertas de anémonas, kelp y peces lobo.",
+          "en": "Home to the world’s strongest tidal current. Slack-tide windows reveal walls carpeted in cold-water anemones, kelp, and Atlantic wolffish."
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Saltstraumen.jpg/1280px-Saltstraumen.jpg"
       }
     },
     {
@@ -1073,7 +1414,42 @@
         "summary": {
           "es": "Famoso pináculo circular maldivo considerado una de las mejores inmersiones nocturnas del mundo, con tiburones punta blanca, jureles y rayas cazando bajo los focos.",
           "en": "Iconic Maldivian coral pinnacle hailed as one of the world’s top night dives, where whitetip reef sharks, trevally, and rays actively hunt in the beams."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Landaa_Giraavaru_vue_du_ciel.JPG/1280px-Landaa_Giraavaru_vue_du_ciel.JPG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.1972,
+          11.3075
+        ]
+      },
+      "properties": {
+        "id": "malapascua-monad-shoal",
+        "name": "Monad Shoal",
+        "country": {
+          "es": "Filipinas",
+          "en": "Philippines"
+        },
+        "region": {
+          "es": "Isla Malapascua, Cebú",
+          "en": "Malapascua Island, Cebu"
+        },
+        "minCert": "advanced",
+        "depthMaxM": 32,
+        "types": [
+          "pelagic",
+          "pinnacle"
+        ],
+        "season": "gppppsssssgg",
+        "summary": {
+          "es": "El lugar más confiable del planeta para observar tiburones zorro pelágicos al amanecer mientras acuden a las estaciones de limpieza del banco sumergido.",
+          "en": "The world’s most reliable dive site to encounter pelagic thresher sharks visiting submerged cleaning stations at dawn."
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Malapascua_%28island%29%2C_Tropical_lagoon%2C_Pure_tropical_bliss%2C_Philippines.jpg/1280px-Malapascua_%28island%29%2C_Tropical_lagoon%2C_Pure_tropical_bliss%2C_Philippines.jpg"
       }
     },
     {
@@ -1107,7 +1483,8 @@
         "summary": {
           "es": "Caverna monumental abierta al océano en el santuario de Malpelo, rodeada por paredes abruptas, bancos de martillos y tiburones sedosos.",
           "en": "Monumental ocean-facing cavern in Colombia’s Malpelo sanctuary flanked by sheer walls, schooling hammerheads, and silky sharks."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Malpelo_island_NOAA.jpg/1280px-Malpelo_island_NOAA.jpg"
       }
     },
     {
@@ -1140,7 +1517,8 @@
         "summary": {
           "es": "Reserva marina protegida en el Mediterráneo famosa por sus enormes meros residentes, túneles de roca, bancos de barracudas y gorgonias rojas.",
           "en": "Protected Mediterranean marine reserve known for fearless resident dusky groupers, scenic rock tunnels, schooling barracuda, and red gorgonians."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Medes_estartit.jpg/1280px-Medes_estartit.jpg"
       }
     },
     {
@@ -1174,7 +1552,43 @@
         "summary": {
           "es": "Atolón coralino frente al noreste de Zanzíbar con aguas cálidas y tranquilas, jardines de coral poblados de peces hoja, tortugas verdes y delfines frecuentes.",
           "en": "Scenic coral atoll off northeast Zanzibar featuring warm calm slopes, leaf scorpionfish, green turtles, and regular passing dolphin pods."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Mnemba_island_water.jpg/1280px-Mnemba_island_water.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.3661,
+          9.9481
+        ]
+      },
+      "properties": {
+        "id": "moalboal-sardine-run",
+        "name": "Moalboal Sardine Run",
+        "country": {
+          "es": "Filipinas",
+          "en": "Philippines"
+        },
+        "region": {
+          "es": "Moalboal, Cebú",
+          "en": "Moalboal, Cebu"
+        },
+        "minCert": "open_water",
+        "depthMaxM": 30,
+        "types": [
+          "pelagic",
+          "wall",
+          "reef"
+        ],
+        "season": "gppppsssssgg",
+        "summary": {
+          "es": "Millones de sardinas permanecen todo el año a pocos metros de la playa Panagsama, formando muros plateados que cambian de forma sobre la pared de coral.",
+          "en": "Millions of sardines gather year-round just off Panagsama Beach, swirling into shimmering living curtains directly above the reef drop-off."
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Moalboal_2025-07-05_021.jpg/1280px-Moalboal_2025-07-05_021.jpg"
       }
     },
     {
@@ -1207,7 +1621,113 @@
         "summary": {
           "es": "Uno de los arrecifes más visitados de los Cayos de Florida, ideal para inmersiones poco profundas y nocturnas entre tortugas, morenas y bancos de pargos.",
           "en": "One of the Florida Keys’ classic shallow reefs, ideal for relaxed day and night dives alongside sea turtles, moray eels, and schooling grunts."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Winch_at_Molasses_Reef_20080309.jpg/1280px-Winch_at_Molasses_Reef_20080309.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.9522,
+          36.5161
+        ]
+      },
+      "properties": {
+        "id": "monterey-point-lobos",
+        "name": "Point Lobos",
+        "country": {
+          "es": "Estados Unidos",
+          "en": "United States"
+        },
+        "region": {
+          "es": "Monterey, California",
+          "en": "Monterey, California"
+        },
+        "minCert": "open_water",
+        "depthMaxM": 24,
+        "types": [
+          "reef",
+          "macro",
+          "wall"
+        ],
+        "season": "sssssssgppgs",
+        "summary": {
+          "es": "Considerada la joya de la reserva marina de California: bosques gigantes de kelp bañados por rayos de luz, nutrias marinas, lobos marinos y peces roca.",
+          "en": "Widely called the crown jewel of California marine reserves: towering kelp forests, sea otters, harbor seals, and colorful temperate reef fish."
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Whaler%27s_Cove%2C_Point_Lobos%2C_CA%2C_US_-_May_2013.jpg/1280px-Whaler%27s_Cove%2C_Point_Lobos%2C_CA%2C_US_-_May_2013.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.4533,
+          25.9394
+        ]
+      },
+      "properties": {
+        "id": "musandam-lima-rock",
+        "name": "Lima Rock",
+        "country": {
+          "es": "Omán",
+          "en": "Oman"
+        },
+        "region": {
+          "es": "Península de Musandam",
+          "en": "Musandam Peninsula"
+        },
+        "minCert": "advanced",
+        "depthMaxM": 32,
+        "types": [
+          "wall",
+          "drift",
+          "pelagic"
+        ],
+        "season": "ggppsssssppp",
+        "summary": {
+          "es": "Islote escarpado en los fiordos desérticos de Musandam donde convergen corrientes del golfo de Omán, atrayendo grandes bancos de peces, tortugas y tiburones de arrecife.",
+          "en": "Steep sea stack off Musandam’s desert fjords swept by Gulf of Oman currents that draw dense fish schools, green turtles, and reef sharks."
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/JEBEL_HARIM_2024.jpg/1280px-JEBEL_HARIM_2024.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          -21.8197
+        ]
+      },
+      "properties": {
+        "id": "ningaloo-navy-pier",
+        "name": "Navy Pier",
+        "country": {
+          "es": "Australia",
+          "en": "Australia"
+        },
+        "region": {
+          "es": "Exmouth, Australia Occidental",
+          "en": "Exmouth, Western Australia"
+        },
+        "minCert": "open_water",
+        "depthMaxM": 15,
+        "types": [
+          "macro",
+          "night",
+          "reef"
+        ],
+        "season": "ssgppppgggss",
+        "summary": {
+          "es": "Considerada una de las mejores inmersiones de muelle del mundo: sus pilotes albergan una densidad asombrosa de peces rana, escorpión, tiburones nodriza y barracudas.",
+          "en": "Widely ranked among the world’s top pier dives, its pilings shelter an extraordinary density of frogfish, scorpionfish, wobbegong sharks, and barracuda."
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Ningaloo.jpg/1280px-Ningaloo.jpg"
       }
     },
     {
@@ -1240,7 +1760,8 @@
         "summary": {
           "es": "Estación de limpieza al pie de acantilados calizos en Nusa Penida donde se observan mantas de arrecife durante casi todo el año entre aguas frescas del sur.",
           "en": "Coastal cleaning station beneath dramatic limestone cliffs at Nusa Penida, offering reliable year-round encounters with reef manta rays."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Broken_Bay%2C_Nusa_Penida.jpg/1280px-Broken_Bay%2C_Nusa_Penida.jpg"
       }
     },
     {
@@ -1274,7 +1795,8 @@
         "summary": {
           "es": "Atolón oceánico remoto que se eleva abruptamente desde profundidades abisales. Destaca por su excelente visibilidad, paredes cubiertas de gorgonias y presencia constante de tiburones.",
           "en": "Remote oceanic atoll rising dramatically from deep Coral Sea waters. Renowned for exceptional clarity, gorgonian-draped walls, and reliable reef shark action."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Coral_Garden.jpg/1280px-Coral_Garden.jpg"
       }
     },
     {
@@ -1308,7 +1830,8 @@
         "summary": {
           "es": "Sistema emblemático de arrecife en Cozumel famoso por sus pináculos de coral, pasadizos iluminados y suaves corrientes con excelente visibilidad.",
           "en": "Signature Cozumel coral reef system renowned for towering coral pinnacles, sunlit swim-throughs, and effortless drift diving in crystal-clear water."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Palancar_reef.jpg/1280px-Palancar_reef.jpg"
       }
     },
     {
@@ -1342,7 +1865,8 @@
         "summary": {
           "es": "Reserva marina subtropical con enormes cuevas y arcos volcánicos como Rikoriko Cave, densos bosques de kelp y una sorprendente mezcla de peces templados y tropicales.",
           "en": "Subtropical marine reserve filled with colossal volcanic sea caves and arches like Rikoriko, golden kelp forests, and dense schools of colorful fish."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Xeronema.jpg/1280px-Xeronema.jpg"
       }
     },
     {
@@ -1376,7 +1900,42 @@
         "summary": {
           "es": "Monte submarino oceánico en medio del Atlántico Norte famoso por sus encuentros veraniegos con decenas de rayas mobula, además de atunes, barracudas y otros pelágicos.",
           "en": "Mid-Atlantic offshore seamount celebrated for summer gatherings of dozens of mobula rays alongside tuna, barracuda, and passing pelagic wildlife."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Madalena_do_Pico_-_panoramio_%288%29.jpg/1280px-Madalena_do_Pico_-_panoramio_%288%29.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.8925,
+          -42.8208
+        ]
+      },
+      "properties": {
+        "id": "punta-loma-lobos",
+        "name": "Punta Loma",
+        "country": {
+          "es": "Argentina",
+          "en": "Argentina"
+        },
+        "region": {
+          "es": "Puerto Madryn, Chubut",
+          "en": "Puerto Madryn, Chubut"
+        },
+        "minCert": "open_water",
+        "depthMaxM": 14,
+        "types": [
+          "reef",
+          "pelagic"
+        ],
+        "season": "pppgsssssggp",
+        "summary": {
+          "es": "Inmersión icónica de la Patagonia junto a una colonia permanente de lobos marinos de un pelo que juegan e interactúan con los buceadores en aguas poco profundas.",
+          "en": "Iconic Patagonian dive alongside a permanent colony of South American sea lions that playfully interact with divers in shallow temperate water."
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Vista_de_Puerto_Madryn%2C_Argentina.jpg/1280px-Vista_de_Puerto_Madryn%2C_Argentina.jpg"
       }
     },
     {
@@ -1409,7 +1968,8 @@
         "summary": {
           "es": "Aguja volcánica sumergida en aguas oceánicas famosa por la interacción cercana con mantas gigantes del Pacífico y el paso de delfines nariz de botella.",
           "en": "Submerged volcanic spire in the open Pacific famous for close encounters with giant oceanic manta rays and curious bottlenose dolphins."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Declaratoria_Oficial_de_Patrimonio_Mundial_del_Archipi%C3%A9lago_de_Revillagigedo.jpg/1280px-Declaratoria_Oficial_de_Patrimonio_Mundial_del_Archipi%C3%A9lago_de_Revillagigedo.jpg"
       }
     },
     {
@@ -1443,7 +2003,8 @@
         "summary": {
           "es": "Pináculo en forma de herradura cubierto de corales blandos púrpura. Combina excelente vida macro con visitas estacionales de tiburón ballena y grandes bancos de jureles.",
           "en": "Horseshoe-shaped limestone pinnacle blanketed in purple soft corals. Pairs rewarding macro life with dense schooling trevally and seasonal whale shark visits."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ko_Surin.png/1280px-Ko_Surin.png"
       }
     },
     {
@@ -1476,7 +2037,42 @@
         "summary": {
           "es": "Espectacular red de grietas volcánicas verticales cubiertas de coral negro y esponjas tubo que descienden por la pared sur de Roatán.",
           "en": "Dramatic network of narrow volcanic fissures lined with black coral and tube sponges cutting straight down Roatan’s south wall."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Westbay2106.jpg/1280px-Westbay2106.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.7375,
+          12.5025
+        ]
+      },
+      "properties": {
+        "id": "san-andres-blue-wall",
+        "name": "Blue Wall",
+        "country": {
+          "es": "Colombia",
+          "en": "Colombia"
+        },
+        "region": {
+          "es": "San Andrés y Providencia",
+          "en": "San Andrés & Providencia"
+        },
+        "minCert": "advanced",
+        "depthMaxM": 40,
+        "types": [
+          "wall",
+          "reef"
+        ],
+        "season": "gppppggssssg",
+        "summary": {
+          "es": "Pared vertical caribeña de agua cristalina en el suroeste de San Andrés, cubierta de esponjas tubulares, gorgonias y frecuentes avistamientos de rayas águila.",
+          "en": "Vertical Caribbean drop-off off southwestern San Andrés draped in tube sponges and sea fans with regular spotted eagle ray sightings."
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/ESC_large_ISS006_ISS006-E-14568-NurSanAndres.jpg/1280px-ESC_large_ISS006_ISS006-E-14568-NurSanAndres.jpg"
       }
     },
     {
@@ -1509,7 +2105,8 @@
         "summary": {
           "es": "Migración invernal de millones de sardinas a lo largo de la costa sudafricana. Reúne delfines, tiburones cobrizos, alcatraces y ballenas en pleno océano abierto.",
           "en": "Winter migration of millions of sardines along South Africa's Wild Coast, drawing dolphins, bronze whaler sharks, Cape gannets, and Bryde's whales in open water."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Sardine_Shoal_Amanzimtoti_23_07_2010.JPG/1280px-Sardine_Shoal_Amanzimtoti_23_07_2010.JPG"
       }
     },
     {
@@ -1541,7 +2138,8 @@
         "summary": {
           "es": "Acorazado alemán de la Primera Guerra Mundial hundido en 1919 y reposando invertido sobre el fondo de Scapa Flow. Inmersión fría y técnica de gran valor histórico.",
           "en": "World War I German battleship scuttled in 1919, lying inverted across the Scapa Flow seabed—a cold-water historic wreck ideal for deep/technical divers."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/SMS_Konig.jpg/1280px-SMS_Konig.jpg"
       }
     },
     {
@@ -1574,7 +2172,43 @@
         "summary": {
           "es": "Grieta tectónica entre las placas euroasiática y norteamericana llena de agua glaciar filtrada durante décadas. Ofrece visibilidad excepcional de hasta 100 metros en agua fría.",
           "en": "Tectonic fissure between the Eurasian and North American plates filled with glacial meltwater filtered through lava rock. Famous for up to 100-meter visibility in frigid water."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Ca%C3%B1%C3%B3n_Silfra%2C_Parque_Nacional_de_%C3%9Eingvellir%2C_Su%C3%B0urland%2C_Islandia%2C_2014-08-16%2C_DD_056.JPG/1280px-Ca%C3%B1%C3%B3n_Silfra%2C_Parque_Nacional_de_%C3%9Eingvellir%2C_Su%C3%B0urland%2C_Islandia%2C_2014-08-16%2C_DD_056.JPG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          97.6386,
+          8.6347
+        ]
+      },
+      "properties": {
+        "id": "similan-elephant-head-rock",
+        "name": "Elephant Head Rock",
+        "country": {
+          "es": "Tailandia",
+          "en": "Thailand"
+        },
+        "region": {
+          "es": "Islas Similan, Mar de Andamán",
+          "en": "Similan Islands, Andaman Sea"
+        },
+        "minCert": "advanced",
+        "depthMaxM": 35,
+        "types": [
+          "pinnacle",
+          "drift",
+          "reef"
+        ],
+        "season": "ppppssssssgg",
+        "summary": {
+          "es": "Gigantescos bloques de granito apilados que forman pasadizos y arcos sumergidos con excelente visibilidad en el parque nacional de las islas Similan.",
+          "en": "Colossal granite boulders stacked into underwater swim-throughs and arches bathed in clear Andaman Sea visibility."
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Similan_islands.png/1280px-Similan_islands.png"
       }
     },
     {
@@ -1606,7 +2240,8 @@
         "summary": {
           "es": "Uno de los sistemas de cuevas inundadas más extensos del mundo, reservado para buceadores de cueva certificada por sus largos recorridos sin salida directa a superficie.",
           "en": "One of the world’s longest flooded cave systems, reserved for certified full-cave divers exploring delicate limestone passages beneath the Yucatan jungle."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Muknalia_minima_mandible.jpg/1280px-Muknalia_minima_mandible.jpg"
       }
     },
     {
@@ -1640,7 +2275,8 @@
         "summary": {
           "es": "Arrecifes coralinos subtropicales dentro del área marina protegida de iSimangaliso, famosos por sus mantas, tiburones de arrecife, tortugas y rica diversidad de peces.",
           "en": "Subtropical coral reefs inside iSimangaliso Marine Protected Area, celebrated for manta rays, reef sharks, sea turtles, and remarkable fish diversity."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/SODWANA_BAY_Beach_%28Humpback_whale_in_foreground%29_-_panoramio.jpg/1280px-SODWANA_BAY_Beach_%28Humpback_whale_in_foreground%29_-_panoramio.jpg"
       }
     },
     {
@@ -1673,7 +2309,8 @@
         "summary": {
           "es": "Carguero británico hundido en 1941 durante la Segunda Guerra Mundial. Sus bodegas conservan motocicletas, camiones Bedford y equipamiento militar convertido en arrecife artificial.",
           "en": "World War II British cargo ship sunk in 1941. Its holds still preserve motorcycles, Bedford trucks, and military supplies transformed into a thriving artificial reef."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Thistlegorm_train_parts_minus_red_edit.jpg/1280px-Thistlegorm_train_parts_minus_red_edit.jpg"
       }
     },
     {
@@ -1707,7 +2344,8 @@
         "summary": {
           "es": "Vapor hundido por un ciclón en 1911 en medio de un fondo arenoso plano. Actúa como imán de vida marina con tortugas, mantas, tiburones toro y meros gigantes.",
           "en": "Historic 1911 steamer resting on an open sandy plain that acts as a booming oasis for sea turtles, bull sharks, manta rays, and giant Queensland groupers."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Yongala_%28ship%2C_1903%29_-_SLV_H91.108-2943.jpg/1280px-Yongala_%28ship%2C_1903%29_-_SLV_H91.108-2943.jpg"
       }
     },
     {
@@ -1740,7 +2378,8 @@
         "summary": {
           "es": "Banco de arena turquesa y poco profundo reconocido mundialmente por encuentros controlados con tiburones tigre, limón y de arrecife.",
           "en": "Shallow turquoise sandbank world-famous for reliable, clear-water encounters with tiger, lemon, and Caribbean reef sharks."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/EFS_highres_STS091_STS091-731-32.JPG/1280px-EFS_highres_STS091_STS091-731-32.JPG"
       }
     },
     {
@@ -1774,7 +2413,43 @@
         "summary": {
           "es": "Uno de los canales de deriva más emocionantes del planeta. El flujo oceánico reúne decenas de tiburones grises de arrecife, delfines nariz de botella y grandes rayas.",
           "en": "One of the planet’s most exhilarating drift passes, where incoming ocean tides assemble walls of gray reef sharks, playful dolphins, and eagle rays."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Rangiroa_STS51I-31-25.jpg/1280px-Rangiroa_STS51I-31-25.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5653,
+          -23.8542
+        ]
+      },
+      "properties": {
+        "id": "tofo-manta-reef",
+        "name": "Manta Reef",
+        "country": {
+          "es": "Mozambique",
+          "en": "Mozambique"
+        },
+        "region": {
+          "es": "Praia do Tofo, Inhambane",
+          "en": "Tofo Beach, Inhambane"
+        },
+        "minCert": "advanced",
+        "depthMaxM": 28,
+        "types": [
+          "pelagic",
+          "reef",
+          "drift"
+        ],
+        "season": "pppggsssgppp",
+        "summary": {
+          "es": "Estación de limpieza legendaria en el Índico africano donde mantas raya de arrecife y oceánicas comparten aguas ricas en plancton con tiburones ballena.",
+          "en": "Legendary Indian Ocean cleaning station where reef and oceanic manta rays glide over plankton-rich waters alongside passing whale sharks."
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Praia_do_Tofo_Moz_view_2008.jpg/1280px-Praia_do_Tofo_Moz_view_2008.jpg"
       }
     },
     {
@@ -1806,7 +2481,8 @@
         "summary": {
           "es": "Conocido como el \"pecio del millón de dólares\" por los tanques y munición aún visibles en cubierta. Profundidad apta exclusivamente para buceo técnico.",
           "en": "Known as the “Million Dollar Wreck” for the light tanks, trucks, and mines still resting on deck—deep depths suited strictly to technical divers."
-        }
+        },
+        "coverImage": "https://images.unsplash.com/photo-1700171982658-27b049fa74e7?auto=format&fit=crop&w=1280&q=85"
       }
     },
     {
@@ -1840,7 +2516,8 @@
         "summary": {
           "es": "Atolón coralino remoto solo accesible en temporada corta de primavera. Su plataforma plana concentra tiburones punta blanca, grises, rayas águila y mantas.",
           "en": "Remote Sulu Sea atoll accessible only during a brief spring window, featuring shark-lined sandy ledges, sheer coral walls, and passing mantas."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Tubbataha_Shark.jpg/1280px-Tubbataha_Shark.jpg"
       }
     },
     {
@@ -1874,7 +2551,8 @@
         "summary": {
           "es": "Pecio estadounidense de la Segunda Guerra Mundial accesible directamente desde la playa de cantos negros de Tulamben. Espectacular al amanecer y en inmersión nocturna.",
           "en": "World War II US cargo wreck lying just offshore from Tulamben’s volcanic beach—beloved for easy access, lush corals, sunrise dives, and night dives."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/USAT_Liberty.jpg/1280px-USAT_Liberty.jpg"
       }
     },
     {
@@ -1907,7 +2585,43 @@
         "summary": {
           "es": "El mayor arrecife artificial hundido intencionalmente: un portaaviones de 270 metros cuya superestructura recibe pelágicos, barracudas y grandes meros.",
           "en": "The world’s largest intentionally sunk artificial reef: a 270-meter aircraft carrier whose massive island attracts barracuda, amberjack, and reef sharks."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/USS_Oriskany_%28CVA-34%29_near_Midway_Atoll_1967.jpg/1280px-USS_Oriskany_%28CVA-34%29_near_Midway_Atoll_1967.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.1967,
+          38.7242
+        ]
+      },
+      "properties": {
+        "id": "ustica-secca-colombara",
+        "name": "Secca della Colombara",
+        "country": {
+          "es": "Italia",
+          "en": "Italy"
+        },
+        "region": {
+          "es": "Ustica, Sicilia",
+          "en": "Ustica, Sicily"
+        },
+        "minCert": "advanced",
+        "depthMaxM": 38,
+        "types": [
+          "pinnacle",
+          "wall",
+          "reef"
+        ],
+        "season": "ssssgppppgss",
+        "summary": {
+          "es": "Pináculo volcánico en la primera reserva marina de Italia. Sus paredes bajan hasta más de 40 m con excelente visibilidad, meros, barracudas y restos de pecios.",
+          "en": "Volcanic seamount inside Italy’s first marine protected area, featuring clear blue walls past 40 m, dusky groupers, barracuda, and reef arches."
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mia_amata_Ustica.jpg/1280px-Mia_amata_Ustica.jpg"
       }
     },
     {
@@ -1940,7 +2654,8 @@
         "summary": {
           "es": "Canal somero de Yap famoso por sus estaciones de limpieza donde las mantas de arrecife planean con calma frente a los buceadores sobre el fondo arenoso.",
           "en": "Shallow Yap lagoon channel famous for tranquil cleaning stations where resident reef manta rays glide gracefully overhead."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Yap.png/1280px-Yap.png"
       }
     },
     {
@@ -1974,7 +2689,42 @@
         "summary": {
           "es": "Imponente formación rocosa escalonada bajo el mar con terrazas y paredes rectas. Suele presentar corrientes fuertes y en invierno destaca por los avistamientos de tiburones martillo.",
           "en": "Dramatic stepped underwater sandstone formation with flat terraces and sharp angles. Often swept by strong currents and famous in winter for schooling hammerhead sharks."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Yonaguni_Monument_Terraces_midpart_NWW.jpg/1280px-Yonaguni_Monument_Terraces_midpart_NWW.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.8225,
+          37.6561
+        ]
+      },
+      "properties": {
+        "id": "zakynthos-keri-caves",
+        "name": "Keri Caves",
+        "country": {
+          "es": "Grecia",
+          "en": "Greece"
+        },
+        "region": {
+          "es": "Zante, Islas Jónicas",
+          "en": "Zakynthos, Ionian Islands"
+        },
+        "minCert": "open_water",
+        "depthMaxM": 24,
+        "types": [
+          "cavern_cenote",
+          "wall"
+        ],
+        "season": "ssssgppppgss",
+        "summary": {
+          "es": "Arcos, grutas y cavernas de roca caliza en aguas jónicas color cobalto con haces de luz natural y avistamientos ocasionales de tortuga boba.",
+          "en": "Limestone arches and sunlit caverns in cobalt-blue Ionian waters with dramatic light beams and occasional loggerhead sea turtles."
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Zakintos_-_panorama.jpg/1280px-Zakintos_-_panorama.jpg"
       }
     },
     {
@@ -2006,7 +2756,8 @@
         "summary": {
           "es": "Transbordador sueco de 172 metros hundido en 1980 con decenas de camiones aún encadenados en sus cubiertas. Referente absoluto del buceo en pecios en el Mediterráneo.",
           "en": "Massive 172-meter roll-on/roll-off ferry sunk in 1980 with dozens of cargo trucks still chained to its decks—the Mediterranean’s premier wreck dive."
-        }
+        },
+        "coverImage": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/87/MS_Zenobia_listing.jpg/1280px-MS_Zenobia_listing.jpg"
       }
     }
   ]

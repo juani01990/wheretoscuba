@@ -113,5 +113,163 @@
       "distancePct": 100,
       "depthM": 37
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Malpelo_island_NOAA.jpg/1280px-Malpelo_island_NOAA.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "La Catedral — vista real del destino",
+        "en": "La Catedral — real destination highlight"
+      },
+      "alt": {
+        "es": "La Catedral, Isla de Malpelo (Colombia)",
+        "en": "La Catedral, Malpelo Island (Colombia)"
+      },
+      "credit": "Wikimedia Commons · Malpelo Island"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Malpelo_Island_Cliffs.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "La Catedral — vista real del destino",
+        "en": "La Catedral — real destination highlight"
+      },
+      "alt": {
+        "es": "La Catedral, Isla de Malpelo (Colombia)",
+        "en": "La Catedral, Malpelo Island (Colombia)"
+      },
+      "credit": "Wikimedia Commons · Malpelo Island"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Scalloped_hammerhead_shark_%28Sphyrna_lewini%29_Costa_Rica_%28cropped%29.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón martillo festoneado",
+        "en": "Highlight: Scalloped hammerhead"
+      },
+      "alt": {
+        "es": "Tiburón martillo festoneado — fauna y buceo en La Catedral",
+        "en": "Scalloped hammerhead — marine life & diving at La Catedral"
+      },
+      "credit": "Wikimedia Commons · Scalloped hammerhead",
+      "width": 1280,
+      "height": 786
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Similan_Dive_Center_-_great_whale_shark.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón ballena",
+        "en": "Highlight: Whale shark"
+      },
+      "alt": {
+        "es": "Tiburón ballena — fauna y buceo en La Catedral",
+        "en": "Whale shark — marine life & diving at La Catedral"
+      },
+      "credit": "Wikimedia Commons · Whale shark",
+      "width": 1000,
+      "height": 500
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "liveaboard",
+    "boat"
+  ],
+  "bestFor": [
+    "shark_seekers",
+    "photographers",
+    "liveaboard_fans"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Isla de Malpelo (Colombia) con profundidades entre 18 y 42 m.",
+      "Alta probabilidad de encuentros con fauna pelágica en temporada.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Malpelo Island (Colombia) spanning 18 to 42 m.",
+      "Strong odds of pelagic encounters during peak season.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 42 m): controlar bien consumo y tiempo de fondo.",
+      "Conviene confirmar visibilidad y estado del mar con el centro local antes de salir."
+    ],
+    "en": [
+      "Deep profile (up to 42 m): monitor air consumption and no-decompression limits.",
+      "Check local visibility and sea conditions with your dive shop before departure."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "reef-shark",
+      "name": {
+        "es": "Tiburón de arrecife",
+        "en": "Reef shark"
+      },
+      "category": "shark",
+      "probability": "high"
+    },
+    {
+      "id": "pelagic-school",
+      "name": {
+        "es": "Bancos de barracudas y jureles",
+        "en": "Schooling barracuda & jacks"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "eagle-ray",
+      "name": {
+        "es": "Raya águila en el azul",
+        "en": "Spotted eagle ray in the blue"
+      },
+      "category": "ray",
+      "probability": "seasonal"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Acceso habitual mediante vida a bordo o salida larga desde Isla de Malpelo.",
+      "en": "Typically reached via liveaboard or long offshore crossing from Malpelo Island."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 180,
+      "max": 320,
+      "unit": "per_day",
+      "note": {
+        "es": "Orientativo para salidas oceánicas o tarifa diaria equivalente.",
+        "en": "Indicative for offshore crossings or equivalent daily rate."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Colombia",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/colombia/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a La Catedral (Isla de Malpelo).",
+          "en": "Official directory of verified PADI dive centers operating trips to La Catedral (Malpelo Island)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

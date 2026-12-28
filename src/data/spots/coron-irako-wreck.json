@@ -111,5 +111,153 @@
       "distancePct": 100,
       "depthM": 30.8
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Japanese_supply_ship_Irako_1944.jpg/1280px-Japanese_supply_ship_Irako_1944.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Irako Maru — vista real del destino",
+        "en": "Irako Maru — real destination highlight"
+      },
+      "alt": {
+        "es": "Irako Maru, Bahía de Coron, Palawan (Filipinas)",
+        "en": "Irako Maru, Coron Bay, Palawan (Philippines)"
+      },
+      "credit": "Wikimedia Commons · Japanese food supply ship Irako"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Busunga_Wrack.jpg/1280px-Busunga_Wrack.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Irako Maru — vista real del destino",
+        "en": "Irako Maru — real destination highlight"
+      },
+      "alt": {
+        "es": "Irako Maru, Bahía de Coron, Palawan (Filipinas)",
+        "en": "Irako Maru, Coron Bay, Palawan (Philippines)"
+      },
+      "credit": "Wikimedia Commons · Coron Bay"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Red_lionfish_near_Gilli_Banta_Island.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Pez león",
+        "en": "Highlight: Lionfish"
+      },
+      "alt": {
+        "es": "Pez león — fauna y buceo en Irako Maru",
+        "en": "Lionfish — marine life & diving at Irako Maru"
+      },
+      "credit": "Wikimedia Commons · Pterois",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — fauna y buceo en Irako Maru",
+        "en": "Coral reef — marine life & diving at Irako Maru"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "wreck_lovers",
+    "photographers",
+    "liveaboard_fans"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Bahía de Coron, Palawan (Filipinas) con profundidades entre 28 y 43 m.",
+      "Estructura sumergida de gran interés histórico y abundante vida marina residente.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Coron Bay, Palawan (Philippines) spanning 28 to 43 m.",
+      "Historic submerged structure rich with resident marine life.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 43 m): controlar bien consumo y tiempo de fondo.",
+      "Conviene confirmar visibilidad y estado del mar con el centro local antes de salir."
+    ],
+    "en": [
+      "Deep profile (up to 43 m): monitor air consumption and no-decompression limits.",
+      "Check local visibility and sea conditions with your dive shop before departure."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "batfish-wreck",
+      "name": {
+        "es": "Peces murciélago y pargos residentes",
+        "en": "Resident batfish & snappers"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "moray-eel",
+      "name": {
+        "es": "Morenas y meros en estructura",
+        "en": "Moray eels & groupers on hull"
+      },
+      "category": "reef_fish",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Bahía de Coron, Palawan.",
+      "en": "Boat departure arranged through local dive centers in Coron Bay, Palawan."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Philippines",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/philippines/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Irako Maru (Bahía de Coron, Palawan).",
+          "en": "Official directory of verified PADI dive centers operating trips to Irako Maru (Coron Bay, Palawan)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

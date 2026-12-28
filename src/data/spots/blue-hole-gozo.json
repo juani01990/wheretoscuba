@@ -112,5 +112,157 @@
       "distancePct": 100,
       "depthM": 0
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Malta_Gozo%2C_Azure_Window_%2810264176345%29.jpg/1280px-Malta_Gozo%2C_Azure_Window_%2810264176345%29.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Blue Hole Gozo — vista real del destino",
+        "en": "Blue Hole Gozo — real destination highlight"
+      },
+      "alt": {
+        "es": "Blue Hole Gozo, Dwejra, Isla de Gozo (Malta)",
+        "en": "Blue Hole Gozo, Dwejra, Gozo Island (Malta)"
+      },
+      "credit": "Wikimedia Commons · Dwejra Bay"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Richard_Ellis%2C_Azure_Window%2C_1890s.jpg/1280px-Richard_Ellis%2C_Azure_Window%2C_1890s.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Blue Hole Gozo — vista real del destino",
+        "en": "Blue Hole Gozo — real destination highlight"
+      },
+      "alt": {
+        "es": "Blue Hole Gozo, Dwejra, Isla de Gozo (Malta)",
+        "en": "Blue Hole Gozo, Dwejra, Gozo Island (Malta)"
+      },
+      "credit": "Wikimedia Commons · Dwejra Bay"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Mero_%28Epinephelus_marginatus%29%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-15%2C_DD_34.jpg/1280px-Mero_%28Epinephelus_marginatus%29%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-15%2C_DD_34.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Mero mediterráneo",
+        "en": "Highlight: Dusky grouper"
+      },
+      "alt": {
+        "es": "Mero mediterráneo — fauna y buceo en Blue Hole Gozo",
+        "en": "Dusky grouper — marine life & diving at Blue Hole Gozo"
+      },
+      "credit": "Wikimedia Commons · Dusky grouper",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — fauna y buceo en Blue Hole Gozo",
+        "en": "Coral reef — marine life & diving at Blue Hole Gozo"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "current": "none",
+  "entryTypes": [
+    "walk"
+  ],
+  "bestFor": [
+    "beginners",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Dwejra, Isla de Gozo (Malta) con profundidades entre 6 y 26 m.",
+      "Visibilidad excepcional y formaciones geológicas únicas en agua protegida."
+    ],
+    "en": [
+      "Standout dive site in Dwejra, Gozo Island (Malta) spanning 6 to 26 m.",
+      "Exceptional clarity and unique geological formations in sheltered water."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Entorno bajo techo que exige buen control de flotabilidad y guía certificado."
+    ],
+    "en": [
+      "Overhead environment requiring careful buoyancy control and a certified guide."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "cave-molly",
+      "name": {
+        "es": "Peces de agua dulce de caverna",
+        "en": "Freshwater cavern fish"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "eagle-ray",
+      "name": {
+        "es": "Raya águila en el azul",
+        "en": "Spotted eagle ray in the blue"
+      },
+      "category": "ray",
+      "probability": "seasonal"
+    },
+    {
+      "id": "gorgonian-life",
+      "name": {
+        "es": "Peces de pared entre gorgonias",
+        "en": "Wall fish among sea fans"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Acceso terrestre sencillo desde la zona de Dwejra, Isla de Gozo.",
+      "en": "Straightforward overland access from the Dwejra, Gozo Island area."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Malta",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/malta/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Blue Hole Gozo (Dwejra, Isla de Gozo).",
+          "en": "Official directory of verified PADI dive centers operating trips to Blue Hole Gozo (Dwejra, Gozo Island)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

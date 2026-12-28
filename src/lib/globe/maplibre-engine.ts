@@ -474,8 +474,11 @@ export function createMapLibreGlobeEngine({
   };
 
   const flyToSpot = (coordinates: [number, number], preset?: CameraPreset) => {
-    const zoom = preset?.zoom ?? 7.5;
-    const pitch = preset?.pitch ?? 45;
+    const MAX_SPOT_FOCUS_ZOOM = 4.2;
+    const DEFAULT_SPOT_FOCUS_ZOOM = 3.6;
+    const targetZoom = Math.min(preset?.zoom ?? DEFAULT_SPOT_FOCUS_ZOOM, MAX_SPOT_FOCUS_ZOOM);
+    const zoom = Math.max(map.getZoom(), targetZoom);
+    const pitch = Math.min(preset?.pitch ?? 20, 25);
     const bearing = preset?.headingDeg ?? 0;
 
     if (prefersReducedMotion()) {
@@ -488,7 +491,7 @@ export function createMapLibreGlobeEngine({
       zoom,
       pitch,
       bearing,
-      duration: 1100,
+      duration: 900,
       essential: true,
     });
   };

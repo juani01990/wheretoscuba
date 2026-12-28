@@ -19,14 +19,15 @@ const {
 ---
 
 <main class="globe-shell" data-globe-shell aria-label={ariaLabel}>
+  <h1 class="sr-only">WhereToScuba — Atlas 3D de 80 sitios de buceo del mundo</h1>
   <div id="globe-canvas" class="globe-canvas" data-globe-canvas></div>
 
-  <div class="top-chrome" data-top-chrome>
+  <header class="top-chrome" data-top-chrome>
     <div class="top-chrome__bar">
       <FilterBar />
       <SiteSettings />
     </div>
-  </div>
+  </header>
 
   <SpotListView />
 
@@ -206,21 +207,21 @@ const {
 
   const spotsData = JSON.parse(spotsRaw) as SpotsIndexGeoJSON;
   const COUNTRY_FLAGS: Record<string, string> = {
-    Australia: '🇦🇺', Bahamas: '🇧🇸', Belice: '🇧🇿', Bonaire: '🇧🇶', Brasil: '🇧🇷',
+    Argentina: '🇦🇷', Australia: '🇦🇺', Bahamas: '🇧🇸', Belice: '🇧🇿', Bonaire: '🇧🇶', Brasil: '🇧🇷',
     Canadá: '🇨🇦', Chipre: '🇨🇾', Colombia: '🇨🇴', 'Costa Rica': '🇨🇷', Cuba: '🇨🇺',
     Ecuador: '🇪🇨', Egipto: '🇪🇬', España: '🇪🇸', 'Estados Unidos': '🇺🇸',
-    Filipinas: '🇵🇭', Fiyi: '🇫🇯', Honduras: '🇭🇳', Indonesia: '🇮🇩', Islandia: '🇮🇸',
-    'Islas Caimán': '🇰🇾', Japón: '🇯🇵', Malasia: '🇲🇾', Maldivas: '🇲🇻', Malta: '🇲🇹',
-    México: '🇲🇽', Micronesia: '🇫🇲', 'Nueva Zelanda': '🇳🇿', Palaos: '🇵🇼',
+    Filipinas: '🇵🇭', Fiyi: '🇫🇯', Grecia: '🇬🇷', Honduras: '🇭🇳', Indonesia: '🇮🇩', Islandia: '🇮🇸',
+    'Islas Caimán': '🇰🇾', Italia: '🇮🇹', Japón: '🇯🇵', Jordania: '🇯🇴', Malasia: '🇲🇾', Maldivas: '🇲🇻', Malta: '🇲🇹',
+    México: '🇲🇽', Micronesia: '🇫🇲', Mozambique: '🇲🇿', Noruega: '🇳🇴', 'Nueva Zelanda': '🇳🇿', Omán: '🇴🇲', Palaos: '🇵🇼',
     'Polinesia Francesa': '🇵🇫', Portugal: '🇵🇹', 'Reino Unido': '🇬🇧',
     Seychelles: '🇸🇨', 'Sudáfrica': '🇿🇦', Tailandia: '🇹🇭', Tanzania: '🇹🇿',
   };
   const COUNTRY_CODES: Record<string, string> = {
-    Australia: 'au', Bahamas: 'bs', Belice: 'bz', Bonaire: 'bq', Brasil: 'br', Canadá: 'ca',
+    Argentina: 'ar', Australia: 'au', Bahamas: 'bs', Belice: 'bz', Bonaire: 'bq', Brasil: 'br', Canadá: 'ca',
     Chipre: 'cy', Colombia: 'co', 'Costa Rica': 'cr', Cuba: 'cu', Ecuador: 'ec', Egipto: 'eg',
-    España: 'es', 'Estados Unidos': 'us', Filipinas: 'ph', Fiyi: 'fj', Honduras: 'hn',
-    Indonesia: 'id', Islandia: 'is', 'Islas Caimán': 'ky', Japón: 'jp', Malasia: 'my',
-    Maldivas: 'mv', Malta: 'mt', México: 'mx', Micronesia: 'fm', 'Nueva Zelanda': 'nz',
+    España: 'es', 'Estados Unidos': 'us', Filipinas: 'ph', Fiyi: 'fj', Grecia: 'gr', Honduras: 'hn',
+    Indonesia: 'id', Islandia: 'is', 'Islas Caimán': 'ky', Italia: 'it', Japón: 'jp', Jordania: 'jo', Malasia: 'my',
+    Maldivas: 'mv', Malta: 'mt', México: 'mx', Micronesia: 'fm', Mozambique: 'mz', Noruega: 'no', 'Nueva Zelanda': 'nz', Omán: 'om',
     Palaos: 'pw', 'Polinesia Francesa': 'pf', Portugal: 'pt', 'Reino Unido': 'gb',
     Seychelles: 'sc', 'Sudáfrica': 'za', Tailandia: 'th', Tanzania: 'tz',
   };
@@ -369,6 +370,7 @@ const {
     const bookingSectionEl = document.querySelector<HTMLElement>('[data-spot-booking-section]');
     const bookingLabelEl = document.querySelector<HTMLElement>('[data-spot-booking-label]');
     const bookingContentEl = document.querySelector<HTMLElement>('[data-spot-booking]');
+    const detailLinkEl = document.querySelector<HTMLAnchorElement>('[data-spot-detail-link]');
     const coordsEl = document.querySelector<HTMLElement>('[data-spot-coords]');
 
     if (!container || !panel || engine) return;
@@ -734,6 +736,22 @@ const {
           const card = document.createElement('article');
           card.className = 'spot-card';
 
+          if (props.coverImage) {
+            const mediaWrap = document.createElement('div');
+            mediaWrap.className = 'spot-card__media';
+            const img = document.createElement('img');
+            img.src = props.coverImage;
+            img.alt = props.name;
+            img.loading = 'lazy';
+            img.decoding = 'async';
+            mediaWrap.appendChild(img);
+            const badge = document.createElement('span');
+            badge.className = `spot-tier-badge spot-tier-badge--${tier} spot-card__badge`;
+            badge.textContent = formatCertLabel(props.minCert, currentLocale);
+            mediaWrap.appendChild(badge);
+            card.appendChild(mediaWrap);
+          }
+
           const top = document.createElement('div');
           top.className = 'spot-card__top';
 
@@ -752,10 +770,12 @@ const {
           headingBox.appendChild(nameEl);
           top.appendChild(headingBox);
 
-          const badge = document.createElement('span');
-          badge.className = `spot-tier-badge spot-tier-badge--${tier}`;
-          badge.textContent = formatCertLabel(props.minCert, currentLocale);
-          top.appendChild(badge);
+          if (!props.coverImage) {
+            const badge = document.createElement('span');
+            badge.className = `spot-tier-badge spot-tier-badge--${tier}`;
+            badge.textContent = formatCertLabel(props.minCert, currentLocale);
+            top.appendChild(badge);
+          }
           card.appendChild(top);
 
           const meta = document.createElement('div');
@@ -774,15 +794,17 @@ const {
             );
             meta.appendChild(seasonSpan);
           } else {
-            const bestMonths = props.season
+            const goodIndices = Array.from(props.season)
               .map((rating, index) => ({ rating, index }))
-              .filter(({ rating }) => rating === 'peak' || rating === 'good')
-              .slice(0, 4)
-              .map(({ index }) => UI_STRINGS[currentLocale].monthShort[index]);
-            if (bestMonths.length) {
+              .filter(({ rating }) => rating === 'p' || rating === 'g')
+              .map(({ index }) => index);
+            if (goodIndices.length) {
+              const bestMonths = goodIndices
+                .slice(0, 4)
+                .map((index) => UI_STRINGS[currentLocale].monthShort[index]);
               const seasonSpan = document.createElement('span');
               seasonSpan.className = 'spot-card__season';
-              seasonSpan.textContent = `${currentLocale === 'es' ? 'Mejor época' : 'Best season'}: ${bestMonths.join(', ')}${props.season.filter((rating) => rating === 'peak' || rating === 'good').length > 4 ? '…' : ''}`;
+              seasonSpan.textContent = `${currentLocale === 'es' ? 'Mejor época' : 'Best season'}: ${bestMonths.join(', ')}${goodIndices.length > 4 ? '…' : ''}`;
               meta.appendChild(seasonSpan);
             }
           }
@@ -941,6 +963,8 @@ const {
         emptyClearMonthBtn.hidden = filterState.month === null;
       }
 
+      if (updateUrl) syncUrl();
+
       if (filterState.view === 'list') {
         renderListView(filtered);
       }
@@ -951,8 +975,6 @@ const {
       ) {
         engine?.clearSelection();
       }
-
-      if (updateUrl) syncUrl();
     };
 
     const setViewMode = (mode: ViewMode) => {
@@ -1212,7 +1234,10 @@ const {
             a.href = op.url;
             a.target = '_blank';
             a.rel = 'noopener noreferrer';
-            a.textContent = op.name;
+            const ratingBits: string[] = [];
+            if (op.ratings?.google) ratingBits.push(`Google ${op.ratings.google.score.toFixed(1)}`);
+            if (op.ratings?.tripadvisor) ratingBits.push(`TA ${op.ratings.tripadvisor.score.toFixed(1)}`);
+            a.textContent = ratingBits.length ? `${op.name} (${ratingBits.join(' · ')})` : op.name;
             list.appendChild(a);
           }
           bookingContentEl.appendChild(list);
@@ -1220,6 +1245,11 @@ const {
       }
 
       if (coordsEl) coordsEl.textContent = formatCoordinates(detail.coordinates);
+      if (detailLinkEl) {
+        detailLinkEl.href = buildDetailHref(detail.id);
+        detailLinkEl.textContent = currentLocale === 'es' ? 'Ver ficha completa' : 'View full sheet';
+        detailLinkEl.setAttribute('aria-label', `${currentLocale === 'es' ? 'Ver ficha completa' : 'View full sheet'}: ${detail.name}`);
+      }
     };
 
     const openPanel = () => {
@@ -1241,6 +1271,17 @@ const {
       syncUrl();
     };
 
+    const buildDetailHref = (id: string) => {
+      const returnParams = new URLSearchParams(window.location.search);
+      returnParams.delete('spot');
+      const returnTo = `${window.location.pathname}${returnParams.size ? `?${returnParams.toString()}` : ''}`;
+      const detailParams = new URLSearchParams({
+        return: returnTo,
+        lang: currentLocale,
+      });
+      return `/sitio/${encodeURIComponent(id)}?${detailParams.toString()}`;
+    };
+
     const openSpotById = async (id: string, flyCamera: boolean) => {
       const feature = spotFeatureMap.get(id);
       if (!feature) return;
@@ -1250,6 +1291,11 @@ const {
       renderPanelLabels();
       if (titleEl) titleEl.textContent = feature.properties.name;
       if (locationEl) locationEl.textContent = feature.properties.country[currentLocale];
+      if (detailLinkEl) {
+        detailLinkEl.href = buildDetailHref(id);
+        detailLinkEl.textContent = currentLocale === 'es' ? 'Ver ficha completa' : 'View full sheet';
+        detailLinkEl.setAttribute('aria-label', `${currentLocale === 'es' ? 'Ver ficha completa' : 'View full sheet'}: ${feature.properties.name}`);
+      }
       if (summaryEl && currentDetail?.id !== id) {
         summaryEl.textContent = PANEL_COPY[currentLocale].loadingSummary;
       }
@@ -1287,11 +1333,7 @@ const {
             closePanel();
             return;
           }
-          const detailParams = new URLSearchParams({
-            return: `${window.location.pathname}${window.location.search}`,
-            lang: currentLocale,
-          });
-          window.location.assign(`/sitio/${encodeURIComponent(spot.id)}?${detailParams.toString()}`);
+          void openSpotById(spot.id, true);
         },
       },
     });

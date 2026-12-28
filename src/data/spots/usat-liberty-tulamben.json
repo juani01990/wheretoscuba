@@ -113,5 +113,163 @@
       "distancePct": 100,
       "depthM": 5.5
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/USAT_Liberty.jpg/1280px-USAT_Liberty.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "USAT Liberty — vista real del destino",
+        "en": "USAT Liberty — real destination highlight"
+      },
+      "alt": {
+        "es": "USAT Liberty, Tulamben, Bali (Indonesia)",
+        "en": "USAT Liberty, Tulamben, Bali (Indonesia)"
+      },
+      "credit": "Wikimedia Commons · USAT Liberty"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Liberty-wreck1.JPG/1280px-Liberty-wreck1.JPG",
+      "type": "underwater",
+      "caption": {
+        "es": "USAT Liberty — vista real del destino",
+        "en": "USAT Liberty — real destination highlight"
+      },
+      "alt": {
+        "es": "USAT Liberty, Tulamben, Bali (Indonesia)",
+        "en": "USAT Liberty, Tulamben, Bali (Indonesia)"
+      },
+      "credit": "Wikimedia Commons · USAT Liberty"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — inmersión en USAT Liberty",
+        "en": "Coral reef — diving at USAT Liberty"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/1280px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga carey",
+        "en": "Highlight: Hawksbill sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga carey — inmersión en USAT Liberty",
+        "en": "Hawksbill sea turtle — diving at USAT Liberty"
+      },
+      "credit": "Wikimedia Commons · Hawksbill sea turtle",
+      "width": 1280,
+      "height": 853
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "shore",
+    "boat"
+  ],
+  "bestFor": [
+    "beginners",
+    "wreck_lovers",
+    "macro_lovers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Tulamben, Bali (Indonesia) con profundidades entre 5 y 30 m.",
+      "Estructura sumergida de gran interés histórico y abundante vida marina residente.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Tulamben, Bali (Indonesia) spanning 5 to 30 m.",
+      "Historic submerged structure rich with resident marine life.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 30 m): controlar bien consumo y tiempo de fondo.",
+      "Conviene confirmar visibilidad y estado del mar con el centro local antes de salir."
+    ],
+    "en": [
+      "Deep profile (up to 30 m): monitor air consumption and no-decompression limits.",
+      "Check local visibility and sea conditions with your dive shop before departure."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "batfish-wreck",
+      "name": {
+        "es": "Peces murciélago y pargos residentes",
+        "en": "Resident batfish & snappers"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "moray-eel",
+      "name": {
+        "es": "Morenas y meros en estructura",
+        "en": "Moray eels & groupers on hull"
+      },
+      "category": "reef_fish",
+      "probability": "high"
+    },
+    {
+      "id": "nudibranch",
+      "name": {
+        "es": "Nudibranquios y peces rana",
+        "en": "Nudibranchs & frogfish"
+      },
+      "category": "macro",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Tulamben, Bali.",
+      "en": "Boat departure arranged through local dive centers in Tulamben, Bali."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Indonesia",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/indonesia/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a USAT Liberty (Tulamben, Bali).",
+          "en": "Official directory of verified PADI dive centers operating trips to USAT Liberty (Tulamben, Bali)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

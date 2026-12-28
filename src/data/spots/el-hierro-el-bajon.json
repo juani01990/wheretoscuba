@@ -113,5 +113,161 @@
       "distancePct": 100,
       "depthM": 27.4
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Santa_Cruz_de_Tenerife_SPOT_1320.jpg/1280px-Santa_Cruz_de_Tenerife_SPOT_1320.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "El Bajón — vista real del destino",
+        "en": "El Bajón — real destination highlight"
+      },
+      "alt": {
+        "es": "El Bajón, La Restinga, Islas Canarias (España)",
+        "en": "El Bajón, La Restinga, Canary Islands (Spain)"
+      },
+      "credit": "Wikimedia Commons · El Hierro"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Africa_1595%2C_Gerardus_Mercator_%283797082-recto%29.jpg/1280px-Africa_1595%2C_Gerardus_Mercator_%283797082-recto%29.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "El Bajón — vista real del destino",
+        "en": "El Bajón — real destination highlight"
+      },
+      "alt": {
+        "es": "El Bajón, La Restinga, Islas Canarias (España)",
+        "en": "El Bajón, La Restinga, Canary Islands (Spain)"
+      },
+      "credit": "Wikimedia Commons · El Hierro"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Mero_%28Epinephelus_marginatus%29%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-15%2C_DD_34.jpg/1280px-Mero_%28Epinephelus_marginatus%29%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-15%2C_DD_34.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Mero mediterráneo",
+        "en": "Highlight: Dusky grouper"
+      },
+      "alt": {
+        "es": "Mero mediterráneo — fauna y buceo en El Bajón",
+        "en": "Dusky grouper — marine life & diving at El Bajón"
+      },
+      "credit": "Wikimedia Commons · Dusky grouper",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Chilean_Devil_Ray.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Raya mobula (diablo de mar)",
+        "en": "Highlight: Sicklefin devil ray"
+      },
+      "alt": {
+        "es": "Raya mobula (diablo de mar) — fauna y buceo en El Bajón",
+        "en": "Sicklefin devil ray — marine life & diving at El Bajón"
+      },
+      "credit": "Wikimedia Commons · Sicklefin devil ray",
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "shark_seekers",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en La Restinga, Islas Canarias (España) con profundidades entre 9 y 38 m.",
+      "Alta probabilidad de encuentros con fauna pelágica en temporada.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in La Restinga, Canary Islands (Spain) spanning 9 to 38 m.",
+      "Strong odds of pelagic encounters during peak season.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 38 m): controlar bien consumo y tiempo de fondo.",
+      "Conviene confirmar visibilidad y estado del mar con el centro local antes de salir."
+    ],
+    "en": [
+      "Deep profile (up to 38 m): monitor air consumption and no-decompression limits.",
+      "Check local visibility and sea conditions with your dive shop before departure."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "trevally-school",
+      "name": {
+        "es": "Bancos de carángidos y barracudas",
+        "en": "Schooling trevally & barracuda"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "reef-shark",
+      "name": {
+        "es": "Tiburón de arrecife",
+        "en": "Reef shark"
+      },
+      "category": "shark",
+      "probability": "high"
+    },
+    {
+      "id": "pelagic-school",
+      "name": {
+        "es": "Bancos de barracudas y jureles",
+        "en": "Schooling barracuda & jacks"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en La Restinga, Islas Canarias.",
+      "en": "Boat departure arranged through local dive centers in La Restinga, Canary Islands."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Spain",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/spain/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a El Bajón (La Restinga, Islas Canarias).",
+          "en": "Official directory of verified PADI dive centers operating trips to El Bajón (La Restinga, Canary Islands)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

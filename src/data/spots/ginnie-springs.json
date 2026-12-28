@@ -112,5 +112,149 @@
       "distancePct": 100,
       "depthM": 0
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Ginnie_Springs-3.jpg/1280px-Ginnie_Springs-3.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Ginnie Springs — vista real del destino",
+        "en": "Ginnie Springs — real destination highlight"
+      },
+      "alt": {
+        "es": "Ginnie Springs, High Springs, Florida (Estados Unidos)",
+        "en": "Ginnie Springs, High Springs, Florida (United States)"
+      },
+      "credit": "Wikimedia Commons · Ginnie Springs"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Santa_Fe_River_High_Springs_east03.jpg/1280px-Santa_Fe_River_High_Springs_east03.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Ginnie Springs — vista real del destino",
+        "en": "Ginnie Springs — real destination highlight"
+      },
+      "alt": {
+        "es": "Ginnie Springs, High Springs, Florida (Estados Unidos)",
+        "en": "Ginnie Springs, High Springs, Florida (United States)"
+      },
+      "credit": "Wikimedia Commons · Santa Fe River (Florida)"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/NB_FL_231-235_Bridge_over_Santa_Fe_River.jpg/1280px-NB_FL_231-235_Bridge_over_Santa_Fe_River.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Ginnie Springs — vista real del destino",
+        "en": "Ginnie Springs — real destination highlight"
+      },
+      "alt": {
+        "es": "Ginnie Springs, High Springs, Florida (Estados Unidos)",
+        "en": "Ginnie Springs, High Springs, Florida (United States)"
+      },
+      "credit": "Wikimedia Commons · Santa Fe River (Florida)"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — inmersión en Ginnie Springs",
+        "en": "Coral reef — diving at Ginnie Springs"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "current": "none",
+  "entryTypes": [
+    "walk"
+  ],
+  "bestFor": [
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en High Springs, Florida (Estados Unidos) con profundidades entre 9 y 30 m.",
+      "Visibilidad excepcional y formaciones geológicas únicas en agua protegida.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in High Springs, Florida (United States) spanning 9 to 30 m.",
+      "Exceptional clarity and unique geological formations in sheltered water.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 30 m): controlar bien consumo y tiempo de fondo.",
+      "Entorno bajo techo que exige buen control de flotabilidad y guía certificado."
+    ],
+    "en": [
+      "Deep profile (up to 30 m): monitor air consumption and no-decompression limits.",
+      "Overhead environment requiring careful buoyancy control and a certified guide."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "blind-crustacean",
+      "name": {
+        "es": "Fauna adaptada a baja luz",
+        "en": "Low-light cavern fauna"
+      },
+      "category": "macro",
+      "probability": "seasonal"
+    },
+    {
+      "id": "cave-molly",
+      "name": {
+        "es": "Peces de agua dulce de caverna",
+        "en": "Freshwater cavern fish"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Acceso terrestre sencillo desde la zona de High Springs, Florida.",
+      "en": "Straightforward overland access from the High Springs, Florida area."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — United States",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/united-states/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Ginnie Springs (High Springs, Florida).",
+          "en": "Official directory of verified PADI dive centers operating trips to Ginnie Springs (High Springs, Florida)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

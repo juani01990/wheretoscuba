@@ -113,5 +113,162 @@
       "distancePct": 100,
       "depthM": 4
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Raja_Ampat_Islands_-_journal.pbio.1001457.g001.png/1280px-Raja_Ampat_Islands_-_journal.pbio.1001457.g001.png",
+      "type": "underwater",
+      "caption": {
+        "es": "Cape Kri — vista real del destino",
+        "en": "Cape Kri — real destination highlight"
+      },
+      "alt": {
+        "es": "Cape Kri, Estrecho de Dampier, Raja Ampat (Indonesia)",
+        "en": "Cape Kri, Dampier Strait, Raja Ampat (Indonesia)"
+      },
+      "credit": "Wikimedia Commons · Raja Ampat Islands"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Karta_ID_RajaAmpat_Isl.PNG/1280px-Karta_ID_RajaAmpat_Isl.PNG",
+      "type": "underwater",
+      "caption": {
+        "es": "Cape Kri — vista real del destino",
+        "en": "Cape Kri — real destination highlight"
+      },
+      "alt": {
+        "es": "Cape Kri, Estrecho de Dampier, Raja Ampat (Indonesia)",
+        "en": "Cape Kri, Dampier Strait, Raja Ampat (Indonesia)"
+      },
+      "credit": "Wikimedia Commons · Raja Ampat Islands"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Dharavandhoo_Thila_-_Manata_Black_Pearl.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Manta raya de arrecife",
+        "en": "Highlight: Reef manta ray"
+      },
+      "alt": {
+        "es": "Manta raya de arrecife — fauna y buceo en Cape Kri",
+        "en": "Reef manta ray — marine life & diving at Cape Kri"
+      },
+      "credit": "Wikimedia Commons · Reef manta ray",
+      "width": 1029,
+      "height": 683
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — fauna y buceo en Cape Kri",
+        "en": "Coral reef — marine life & diving at Cape Kri"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "current": "moderate",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "drift_lovers",
+    "macro_lovers",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Estrecho de Dampier, Raja Ampat (Indonesia) con profundidades entre 8 y 30 m.",
+      "Paraíso de fotografía macro con especies crípticas poco habituales.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Dampier Strait, Raja Ampat (Indonesia) spanning 8 to 30 m.",
+      "Macro photography haven with rare cryptic species.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 30 m): controlar bien consumo y tiempo de fondo.",
+      "Posibles corrientes variables; recomendable llevar boya de superficie (SMB)."
+    ],
+    "en": [
+      "Deep profile (up to 30 m): monitor air consumption and no-decompression limits.",
+      "Variable currents possible; carrying a surface marker buoy (SMB) is recommended."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "sea-turtle",
+      "name": {
+        "es": "Tortuga carey / verde",
+        "en": "Hawksbill / green sea turtle"
+      },
+      "category": "turtle",
+      "probability": "high"
+    },
+    {
+      "id": "tropical-reef",
+      "name": {
+        "es": "Peces ángel, loro y anthias",
+        "en": "Angelfish, parrotfish & anthias"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "fusiliers",
+      "name": {
+        "es": "Cardúmenes de fusileros y atunes",
+        "en": "Schools of fusiliers & tuna"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Estrecho de Dampier, Raja Ampat.",
+      "en": "Boat departure arranged through local dive centers in Dampier Strait, Raja Ampat."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Indonesia",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/indonesia/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Cape Kri (Estrecho de Dampier, Raja Ampat).",
+          "en": "Official directory of verified PADI dive centers operating trips to Cape Kri (Dampier Strait, Raja Ampat)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

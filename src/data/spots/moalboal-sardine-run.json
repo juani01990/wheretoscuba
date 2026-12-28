@@ -1,0 +1,258 @@
+{
+  "id": "moalboal-sardine-run",
+  "name": "Moalboal Sardine Run",
+  "country": {
+    "es": "Filipinas",
+    "en": "Philippines"
+  },
+  "region": {
+    "es": "Moalboal, Cebú",
+    "en": "Moalboal, Cebu"
+  },
+  "coordinates": [
+    123.3661,
+    9.9481
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 4,
+    "avg": 14,
+    "max": 30
+  },
+  "types": [
+    "pelagic",
+    "wall",
+    "reef"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "good"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "shoulder"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "shoulder"
+    },
+    {
+      "month": 9,
+      "rating": "shoulder"
+    },
+    {
+      "month": 10,
+      "rating": "shoulder"
+    },
+    {
+      "month": 11,
+      "rating": "good"
+    },
+    {
+      "month": 12,
+      "rating": "good"
+    }
+  ],
+  "summary": {
+    "es": "Millones de sardinas permanecen todo el año a pocos metros de la playa Panagsama, formando muros plateados que cambian de forma sobre la pared de coral.",
+    "en": "Millions of sardines gather year-round just off Panagsama Beach, swirling into shimmering living curtains directly above the reef drop-off."
+  },
+  "headingDeg": 25,
+  "cameraPreset": {
+    "zoom": 4,
+    "pitch": 22,
+    "headingDeg": 25
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 20,
+      "depthM": 3.6
+    },
+    {
+      "distancePct": 40,
+      "depthM": 14
+    },
+    {
+      "distancePct": 65,
+      "depthM": 30
+    },
+    {
+      "distancePct": 85,
+      "depthM": 22
+    },
+    {
+      "distancePct": 100,
+      "depthM": 4
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "shore",
+    "boat"
+  ],
+  "nearestChamberKm": 88,
+  "bestFor": [
+    "beginners",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Disponible todo el año sin depender de migraciones estacionales.",
+      "Acceso inmediato desde la orilla y precios muy accesibles.",
+      "Tortugas marinas residentes en cada inmersión."
+    ],
+    "en": [
+      "Reliable year-round spectacle right off the beach.",
+      "Easy shore entry and budget-friendly dive pricing.",
+      "Resident sea turtles spotted on virtually every dive."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Gran número de buceadores y snorkelistas en la zona poco profunda.",
+      "La visibilidad puede bajar ligeramente tras lluvias intensas."
+    ],
+    "en": [
+      "Crowded shallow zone with both divers and snorkelers.",
+      "Visibility can dip slightly after heavy tropical rains."
+    ]
+  },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Moalboal_2025-07-05_021.jpg/1280px-Moalboal_2025-07-05_021.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Moalboal Sardine Run — vista real del destino",
+        "en": "Moalboal Sardine Run — real destination highlight"
+      },
+      "alt": {
+        "es": "Moalboal Sardine Run, Moalboal, Cebú (Filipinas)",
+        "en": "Moalboal Sardine Run, Moalboal, Cebu (Philippines)"
+      },
+      "credit": "Wikimedia Commons · Moalboal",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Moalboal_Cebu_4.JPG/1280px-Moalboal_Cebu_4.JPG",
+      "type": "underwater",
+      "caption": {
+        "es": "Moalboal Sardine Run — vista real del destino",
+        "en": "Moalboal Sardine Run — real destination highlight"
+      },
+      "alt": {
+        "es": "Moalboal Sardine Run, Moalboal, Cebú (Filipinas)",
+        "en": "Moalboal Sardine Run, Moalboal, Cebu (Philippines)"
+      },
+      "credit": "Wikimedia Commons · Moalboal",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/3840px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga carey",
+        "en": "Highlight: Hawksbill sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga carey — fauna y buceo en Moalboal Sardine Run",
+        "en": "Hawksbill sea turtle — marine life & diving at Moalboal Sardine Run"
+      },
+      "credit": "Wikimedia Commons · Hawksbill sea turtle",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Gran_barracuda_%28Sphyraena_barracuda%29%2C_Yeda%2C_Arabia_Saudita%2C_2025-05-20%2C_DD_118.jpg/3840px-Gran_barracuda_%28Sphyraena_barracuda%29%2C_Yeda%2C_Arabia_Saudita%2C_2025-05-20%2C_DD_118.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Gran barracuda",
+        "en": "Highlight: Great barracuda"
+      },
+      "alt": {
+        "es": "Gran barracuda — fauna y buceo en Moalboal Sardine Run",
+        "en": "Great barracuda — marine life & diving at Moalboal Sardine Run"
+      },
+      "credit": "Wikimedia Commons · Great barracuda",
+      "width": 1280,
+      "height": 853
+    }
+  ],
+  "marineLifeDetailed": [
+    {
+      "id": "moalboal-sardine",
+      "name": {
+        "es": "Muros de sardinas y tortuga carey",
+        "en": "Bait balls of sardines & hawksbill turtles"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Cebú (CEB)",
+    "transferTime": {
+      "es": "Acceso coordinado con centros de buceo en Moalboal, Cebú.",
+      "en": "Access arranged through local dive centers in Moalboal, Cebu."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de salida entre inmersiones.",
+      "en": "Surface interval aboard the boat or at the shore base between dives."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 65,
+      "max": 115,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y confirma equipo requerido según temperatura del agua.",
+      "en": "Book ahead in peak season and confirm thermal gear requirements for the water temperature."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Philippines",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/philippines/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Moalboal Sardine Run (Moalboal, Cebú).",
+          "en": "Official directory of verified PADI dive centers operating trips to Moalboal Sardine Run (Moalboal, Cebu)."
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

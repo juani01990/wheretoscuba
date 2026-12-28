@@ -1,8 +1,47 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import GlobeCanvas from '../components/GlobeCanvas.astro';
+import { readFile } from 'node:fs/promises';
+import path from 'node:path';
+import type { SpotsIndexGeoJSON } from '../types/dive-site';
+
+const siteBase = (Astro.site?.toString() ?? 'https://wheretoscuba.com/').replace(/\/$/, '');
+const indexRaw = await readFile(path.join(process.cwd(), 'src', 'data', 'spots-index.geojson'), 'utf8');
+const spotsIndex = JSON.parse(indexRaw) as SpotsIndexGeoJSON;
+
+const title = 'WhereToScuba — Atlas 3D de 80 Sitios de Buceo del Mundo';
+const description =
+  'Descubre 80 destinos de buceo en un globo 3D interactivo. Filtra por mes, certificación mínima, país y tipo de inmersión con guías, fotos y operadores locales.';
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'WhereToScuba',
+    url: `${siteBase}/`,
+    description,
+    inLanguage: 'es',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: title,
+    url: `${siteBase}/`,
+    description,
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: spotsIndex.features.length,
+      itemListElement: spotsIndex.features.map((feature, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: feature.properties.name,
+        url: `${siteBase}/sitio/${encodeURIComponent(feature.properties.id)}/`,
+      })),
+    },
+  },
+];
 ---
 
-<BaseLayout>
+<BaseLayout title={title} description={description} canonical={`${siteBase}/`} jsonLd={jsonLd}>
   <GlobeCanvas />
 </BaseLayout>

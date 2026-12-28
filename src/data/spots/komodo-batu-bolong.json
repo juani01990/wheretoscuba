@@ -113,5 +113,161 @@
       "distancePct": 100,
       "depthM": 25.2
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Komodo_dragon_at_Komodo_National_Park.jpg/1280px-Komodo_dragon_at_Komodo_National_Park.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Batu Bolong — vista real del destino",
+        "en": "Batu Bolong — real destination highlight"
+      },
+      "alt": {
+        "es": "Batu Bolong, Parque Nacional de Komodo (Indonesia)",
+        "en": "Batu Bolong, Komodo National Park (Indonesia)"
+      },
+      "credit": "Wikimedia Commons · Komodo National Park"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/TE-2022-50000-belakang.jpg/1280px-TE-2022-50000-belakang.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Batu Bolong — vista real del destino",
+        "en": "Batu Bolong — real destination highlight"
+      },
+      "alt": {
+        "es": "Batu Bolong, Parque Nacional de Komodo (Indonesia)",
+        "en": "Batu Bolong, Komodo National Park (Indonesia)"
+      },
+      "credit": "Wikimedia Commons · Komodo National Park"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Dharavandhoo_Thila_-_Manata_Black_Pearl.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Manta raya de arrecife",
+        "en": "Highlight: Reef manta ray"
+      },
+      "alt": {
+        "es": "Manta raya de arrecife — fauna y buceo en Batu Bolong",
+        "en": "Reef manta ray — marine life & diving at Batu Bolong"
+      },
+      "credit": "Wikimedia Commons · Reef manta ray",
+      "width": 1029,
+      "height": 683
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/1280px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga carey",
+        "en": "Highlight: Hawksbill sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga carey — fauna y buceo en Batu Bolong",
+        "en": "Hawksbill sea turtle — marine life & diving at Batu Bolong"
+      },
+      "credit": "Wikimedia Commons · Hawksbill sea turtle",
+      "width": 1280,
+      "height": 853
+    }
+  ],
+  "current": "strong",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "drift_lovers",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Parque Nacional de Komodo (Indonesia) con profundidades entre 8 y 35 m.",
+      "Buena biodiversidad y relieve submarino atractivo para distintos perfiles.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Komodo National Park (Indonesia) spanning 8 to 35 m.",
+      "Rich biodiversity and compelling underwater topography.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 35 m): controlar bien consumo y tiempo de fondo.",
+      "Posibles corrientes variables; recomendable llevar boya de superficie (SMB)."
+    ],
+    "en": [
+      "Deep profile (up to 35 m): monitor air consumption and no-decompression limits.",
+      "Variable currents possible; carrying a surface marker buoy (SMB) is recommended."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "trevally-school",
+      "name": {
+        "es": "Bancos de carángidos y barracudas",
+        "en": "Schooling trevally & barracuda"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "fusiliers",
+      "name": {
+        "es": "Cardúmenes de fusileros y atunes",
+        "en": "Schools of fusiliers & tuna"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "sea-turtle",
+      "name": {
+        "es": "Tortuga carey / verde",
+        "en": "Hawksbill / green sea turtle"
+      },
+      "category": "turtle",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Parque Nacional de Komodo.",
+      "en": "Boat departure arranged through local dive centers in Komodo National Park."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Indonesia",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/indonesia/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Batu Bolong (Parque Nacional de Komodo).",
+          "en": "Official directory of verified PADI dive centers operating trips to Batu Bolong (Komodo National Park)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

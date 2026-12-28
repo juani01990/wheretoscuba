@@ -1,0 +1,265 @@
+{
+  "id": "arraial-do-cabo",
+  "name": "Ilha dos Porcos",
+  "country": {
+    "es": "Brasil",
+    "en": "Brazil"
+  },
+  "region": {
+    "es": "Arraial do Cabo, Río de Janeiro",
+    "en": "Arraial do Cabo, Rio de Janeiro"
+  },
+  "coordinates": [
+    -42.0122,
+    -22.9711
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 6,
+    "avg": 12,
+    "max": 20
+  },
+  "types": [
+    "reef",
+    "macro"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "shoulder"
+    },
+    {
+      "month": 2,
+      "rating": "shoulder"
+    },
+    {
+      "month": 3,
+      "rating": "good"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "shoulder"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "shoulder"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "good"
+    }
+  ],
+  "summary": {
+    "es": "Aguas turquesas protegidas por surgencias frías en la costa de Río de Janeiro, famosas por sus tortugas verdes, rayas y abundante vida costera.",
+    "en": "Turquoise bays fed by nutrient-rich upwelling off Rio de Janeiro, well known for green sea turtles, rays, and vibrant coastal reef life."
+  },
+  "headingDeg": 25,
+  "cameraPreset": {
+    "zoom": 4,
+    "pitch": 22,
+    "headingDeg": 25
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 20,
+      "depthM": 5.4
+    },
+    {
+      "distancePct": 40,
+      "depthM": 12
+    },
+    {
+      "distancePct": 65,
+      "depthM": 20
+    },
+    {
+      "distancePct": 85,
+      "depthM": 16
+    },
+    {
+      "distancePct": 100,
+      "depthM": 6
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "boat"
+  ],
+  "nearestChamberKm": 165,
+  "bestFor": [
+    "beginners",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Gran abundancia de tortugas verdes y buena biodiversidad.",
+      "Condiciones calmas protegidas del oleaje oceánico.",
+      "Costo muy competitivo respecto a otros destinos del Caribe."
+    ],
+    "en": [
+      "Abundant green sea turtles and rich reef diversity.",
+      "Sheltered calm bays protected from open-ocean swell.",
+      "Very affordable compared with many Caribbean destinations."
+    ]
+  },
+  "cons": {
+    "es": [
+      "La surgencia puede bajar la temperatura del agua a 16–19 °C incluso en verano.",
+      "Bastante afluencia de embarcaciones los fines de semana."
+    ],
+    "en": [
+      "Cold upwelling can drop water temps to 16–19 °C even in summer.",
+      "Busy boat traffic on weekends and holidays."
+    ]
+  },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Oven_S_Beach_Arraial_Do_Cabo_%28247765557%29.jpeg/1280px-Oven_S_Beach_Arraial_Do_Cabo_%28247765557%29.jpeg",
+      "type": "underwater",
+      "caption": {
+        "es": "Ilha dos Porcos — vista real del destino",
+        "en": "Ilha dos Porcos — real destination highlight"
+      },
+      "alt": {
+        "es": "Ilha dos Porcos, Arraial do Cabo, Río de Janeiro (Brasil)",
+        "en": "Ilha dos Porcos, Arraial do Cabo, Rio de Janeiro (Brazil)"
+      },
+      "credit": "Wikimedia Commons · Arraial do Cabo",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Praia_dos_Anjos.JPG/1280px-Praia_dos_Anjos.JPG",
+      "type": "underwater",
+      "caption": {
+        "es": "Ilha dos Porcos — vista real del destino",
+        "en": "Ilha dos Porcos — real destination highlight"
+      },
+      "alt": {
+        "es": "Ilha dos Porcos, Arraial do Cabo, Río de Janeiro (Brasil)",
+        "en": "Ilha dos Porcos, Arraial do Cabo, Rio de Janeiro (Brazil)"
+      },
+      "credit": "Wikimedia Commons · Arraial do Cabo",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/3840px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga carey",
+        "en": "Highlight: Hawksbill sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga carey — fauna y buceo en Ilha dos Porcos",
+        "en": "Hawksbill sea turtle — marine life & diving at Ilha dos Porcos"
+      },
+      "credit": "Wikimedia Commons · Hawksbill sea turtle",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — fauna y buceo en Ilha dos Porcos",
+        "en": "Coral reef — marine life & diving at Ilha dos Porcos"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "marineLifeDetailed": [
+    {
+      "id": "green-turtle",
+      "name": {
+        "es": "Tortuga verde",
+        "en": "Green sea turtle"
+      },
+      "category": "turtle",
+      "probability": "very_high"
+    },
+    {
+      "id": "seahorse-br",
+      "name": {
+        "es": "Caballito de mar y morenas",
+        "en": "Seahorses & moray eels"
+      },
+      "category": "macro",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Cabo Frio (CFB) / Río de Janeiro (GIG)",
+    "transferTime": {
+      "es": "Acceso coordinado con centros de buceo en Arraial do Cabo, Río de Janeiro.",
+      "en": "Access arranged through local dive centers in Arraial do Cabo, Rio de Janeiro."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de salida entre inmersiones.",
+      "en": "Surface interval aboard the boat or at the shore base between dives."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 75,
+      "max": 130,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y confirma equipo requerido según temperatura del agua.",
+      "en": "Book ahead in peak season and confirm thermal gear requirements for the water temperature."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Brazil",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/brazil/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Ilha dos Porcos (Arraial do Cabo, Río de Janeiro).",
+          "en": "Official directory of verified PADI dive centers operating trips to Ilha dos Porcos (Arraial do Cabo, Rio de Janeiro)."
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

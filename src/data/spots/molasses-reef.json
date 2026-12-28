@@ -112,5 +112,159 @@
       "distancePct": 100,
       "depthM": 3
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Winch_at_Molasses_Reef_20080309.jpg/1280px-Winch_at_Molasses_Reef_20080309.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Molasses Reef — vista real del destino",
+        "en": "Molasses Reef — real destination highlight"
+      },
+      "alt": {
+        "es": "Molasses Reef, Key Largo, Florida (Estados Unidos)",
+        "en": "Molasses Reef, Key Largo, Florida (United States)"
+      },
+      "credit": "Wikimedia Commons · Molasses Reef"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Pennekamp_Fish_1.jpg/1280px-Pennekamp_Fish_1.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Molasses Reef — vista real del destino",
+        "en": "Molasses Reef — real destination highlight"
+      },
+      "alt": {
+        "es": "Molasses Reef, Key Largo, Florida (Estados Unidos)",
+        "en": "Molasses Reef, Key Largo, Florida (United States)"
+      },
+      "credit": "Wikimedia Commons · Molasses Reef"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/1280px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga carey",
+        "en": "Highlight: Hawksbill sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga carey — fauna y buceo en Molasses Reef",
+        "en": "Hawksbill sea turtle — marine life & diving at Molasses Reef"
+      },
+      "credit": "Wikimedia Commons · Hawksbill sea turtle",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — fauna y buceo en Molasses Reef",
+        "en": "Coral reef — marine life & diving at Molasses Reef"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "beginners",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Key Largo, Florida (Estados Unidos) con profundidades entre 6 y 18 m.",
+      "Buena biodiversidad y relieve submarino atractivo para distintos perfiles.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Key Largo, Florida (United States) spanning 6 to 18 m.",
+      "Rich biodiversity and compelling underwater topography.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Conviene confirmar visibilidad y estado del mar con el centro local antes de salir."
+    ],
+    "en": [
+      "Check local visibility and sea conditions with your dive shop before departure."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "sea-turtle",
+      "name": {
+        "es": "Tortuga carey / verde",
+        "en": "Hawksbill / green sea turtle"
+      },
+      "category": "turtle",
+      "probability": "high"
+    },
+    {
+      "id": "tropical-reef",
+      "name": {
+        "es": "Peces ángel, loro y anthias",
+        "en": "Angelfish, parrotfish & anthias"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "hunting-predators",
+      "name": {
+        "es": "Peces león, langostas y pulpos",
+        "en": "Lionfish, lobsters & octopuses"
+      },
+      "category": "macro",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Key Largo, Florida.",
+      "en": "Boat departure arranged through local dive centers in Key Largo, Florida."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — United States",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/united-states/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Molasses Reef (Key Largo, Florida).",
+          "en": "Official directory of verified PADI dive centers operating trips to Molasses Reef (Key Largo, Florida)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

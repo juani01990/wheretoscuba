@@ -112,5 +112,160 @@
       "distancePct": 100,
       "depthM": 30.8
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Westbay2106.jpg/1280px-Westbay2106.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Mary's Place — vista real del destino",
+        "en": "Mary's Place — real destination highlight"
+      },
+      "alt": {
+        "es": "Mary's Place, Roatán, Islas de la Bahía (Honduras)",
+        "en": "Mary's Place, Roatan, Bay Islands (Honduras)"
+      },
+      "credit": "Wikimedia Commons · Roatán"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Bay_Islands_-_Roatan.PNG/1280px-Bay_Islands_-_Roatan.PNG",
+      "type": "underwater",
+      "caption": {
+        "es": "Mary's Place — vista real del destino",
+        "en": "Mary's Place — real destination highlight"
+      },
+      "alt": {
+        "es": "Mary's Place, Roatán, Islas de la Bahía (Honduras)",
+        "en": "Mary's Place, Roatan, Bay Islands (Honduras)"
+      },
+      "credit": "Wikimedia Commons · Roatán"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/1280px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga carey",
+        "en": "Highlight: Hawksbill sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga carey — fauna y buceo en Mary's Place",
+        "en": "Hawksbill sea turtle — marine life & diving at Mary's Place"
+      },
+      "credit": "Wikimedia Commons · Hawksbill sea turtle",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — fauna y buceo en Mary's Place",
+        "en": "Coral reef — marine life & diving at Mary's Place"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Roatán, Islas de la Bahía (Honduras) con profundidades entre 10 y 35 m.",
+      "Buena biodiversidad y relieve submarino atractivo para distintos perfiles.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Roatan, Bay Islands (Honduras) spanning 10 to 35 m.",
+      "Rich biodiversity and compelling underwater topography.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 35 m): controlar bien consumo y tiempo de fondo.",
+      "Conviene confirmar visibilidad y estado del mar con el centro local antes de salir."
+    ],
+    "en": [
+      "Deep profile (up to 35 m): monitor air consumption and no-decompression limits.",
+      "Check local visibility and sea conditions with your dive shop before departure."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "eagle-ray",
+      "name": {
+        "es": "Raya águila en el azul",
+        "en": "Spotted eagle ray in the blue"
+      },
+      "category": "ray",
+      "probability": "seasonal"
+    },
+    {
+      "id": "gorgonian-life",
+      "name": {
+        "es": "Peces de pared entre gorgonias",
+        "en": "Wall fish among sea fans"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "sea-turtle",
+      "name": {
+        "es": "Tortuga carey / verde",
+        "en": "Hawksbill / green sea turtle"
+      },
+      "category": "turtle",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Roatán, Islas de la Bahía.",
+      "en": "Boat departure arranged through local dive centers in Roatan, Bay Islands."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Honduras",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/honduras/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Mary's Place (Roatán, Islas de la Bahía).",
+          "en": "Official directory of verified PADI dive centers operating trips to Mary's Place (Roatan, Bay Islands)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

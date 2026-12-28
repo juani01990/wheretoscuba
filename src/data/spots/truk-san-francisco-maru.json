@@ -111,5 +111,153 @@
       "distancePct": 100,
       "depthM": 46.2
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://images.unsplash.com/photo-1700171982658-27b049fa74e7?auto=format&fit=crop&w=1280&q=85",
+      "type": "underwater",
+      "caption": {
+        "es": "San Francisco Maru — inmersión profunda en pecio",
+        "en": "San Francisco Maru — deep wreck dive"
+      },
+      "alt": {
+        "es": "San Francisco Maru, Laguna de Chuuk (Micronesia)",
+        "en": "San Francisco Maru, Chuuk Lagoon (Micronesia)"
+      },
+      "credit": "Leo Talabardon · Unsplash",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Truk_Islanders_in_full_dress_%28circa_1930s%29.jpg/1280px-Truk_Islanders_in_full_dress_%28circa_1930s%29.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "San Francisco Maru — vista real del destino",
+        "en": "San Francisco Maru — real destination highlight"
+      },
+      "alt": {
+        "es": "San Francisco Maru, Laguna de Chuuk (Truk) (Micronesia)",
+        "en": "San Francisco Maru, Chuuk (Truk) Lagoon (Micronesia)"
+      },
+      "credit": "Wikimedia Commons · Chuuk Lagoon"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Japanese_battleships_Yamato_and_Musashi_moored_in_Truk_Lagoon%2C_in_1943_%28L42-08.06.02%29.jpg/1280px-Japanese_battleships_Yamato_and_Musashi_moored_in_Truk_Lagoon%2C_in_1943_%28L42-08.06.02%29.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "San Francisco Maru — vista real del destino",
+        "en": "San Francisco Maru — real destination highlight"
+      },
+      "alt": {
+        "es": "San Francisco Maru, Laguna de Chuuk (Truk) (Micronesia)",
+        "en": "San Francisco Maru, Chuuk (Truk) Lagoon (Micronesia)"
+      },
+      "credit": "Wikimedia Commons · Chuuk Lagoon"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — fauna y buceo en San Francisco Maru",
+        "en": "Coral reef — marine life & diving at San Francisco Maru"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "wreck_lovers",
+    "photographers",
+    "liveaboard_fans"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Laguna de Chuuk (Truk) (Micronesia) con profundidades entre 42 y 60 m.",
+      "Estructura sumergida de gran interés histórico y abundante vida marina residente.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Chuuk (Truk) Lagoon (Micronesia) spanning 42 to 60 m.",
+      "Historic submerged structure rich with resident marine life.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 60 m): controlar bien consumo y tiempo de fondo.",
+      "Conviene confirmar visibilidad y estado del mar con el centro local antes de salir."
+    ],
+    "en": [
+      "Deep profile (up to 60 m): monitor air consumption and no-decompression limits.",
+      "Check local visibility and sea conditions with your dive shop before departure."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "batfish-wreck",
+      "name": {
+        "es": "Peces murciélago y pargos residentes",
+        "en": "Resident batfish & snappers"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "moray-eel",
+      "name": {
+        "es": "Morenas y meros en estructura",
+        "en": "Moray eels & groupers on hull"
+      },
+      "category": "reef_fish",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Laguna de Chuuk (Truk).",
+      "en": "Boat departure arranged through local dive centers in Chuuk (Truk) Lagoon."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Micronesia",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/micronesia/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a San Francisco Maru (Laguna de Chuuk (Truk)).",
+          "en": "Official directory of verified PADI dive centers operating trips to San Francisco Maru (Chuuk (Truk) Lagoon)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

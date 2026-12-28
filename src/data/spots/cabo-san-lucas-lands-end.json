@@ -1,0 +1,266 @@
+{
+  "id": "cabo-san-lucas-lands-end",
+  "name": "Land's End & Pelican Rock",
+  "country": {
+    "es": "México",
+    "en": "Mexico"
+  },
+  "region": {
+    "es": "Cabo San Lucas, Baja California Sur",
+    "en": "Cabo San Lucas, Baja California Sur"
+  },
+  "coordinates": [
+    -109.8981,
+    22.8758
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 6,
+    "avg": 15,
+    "max": 28
+  },
+  "types": [
+    "wall",
+    "pelagic",
+    "reef"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "shoulder"
+    },
+    {
+      "month": 2,
+      "rating": "shoulder"
+    },
+    {
+      "month": 3,
+      "rating": "shoulder"
+    },
+    {
+      "month": 4,
+      "rating": "shoulder"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "peak"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "good"
+    },
+    {
+      "month": 12,
+      "rating": "shoulder"
+    }
+  ],
+  "summary": {
+    "es": "Punto donde confluyen el Pacífico y el Mar de Cortés, famoso por sus cascadas de arena submarinas, bancos de peces tropicales y colonias de lobos marinos.",
+    "en": "Meeting point of the Pacific Ocean and Sea of Cortez, famous for underwater sandfalls, dense fish schools, and playful sea lions."
+  },
+  "headingDeg": 25,
+  "cameraPreset": {
+    "zoom": 4,
+    "pitch": 22,
+    "headingDeg": 25
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 20,
+      "depthM": 5.4
+    },
+    {
+      "distancePct": 40,
+      "depthM": 15
+    },
+    {
+      "distancePct": 65,
+      "depthM": 28
+    },
+    {
+      "distancePct": 85,
+      "depthM": 21.5
+    },
+    {
+      "distancePct": 100,
+      "depthM": 6
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "boat"
+  ],
+  "nearestChamberKm": 6,
+  "bestFor": [
+    "beginners",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Acceso en menos de 10 minutos desde la marina.",
+      "Combinación de paredes, roca volcánica y lobos marinos.",
+      "En temporada se escuchan cantos de ballenas jorobadas."
+    ],
+    "en": [
+      "Less than 10 minutes by boat from the marina.",
+      "Unique mix of sandfalls, volcanic walls, and sea lions.",
+      "Humpback whale songs often heard underwater in winter."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Mucho tráfico de embarcaciones en superficie cerca del Arco.",
+      "La visibilidad baja en invierno por floración de plancton."
+    ],
+    "en": [
+      "Heavy surface boat traffic near the Arch.",
+      "Visibility drops during winter plankton blooms."
+    ]
+  },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Cabo_San_Lucas_Los_Arcos_3.jpg/1280px-Cabo_San_Lucas_Los_Arcos_3.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Land's End & Pelican Rock — vista real del destino",
+        "en": "Land's End & Pelican Rock — real destination highlight"
+      },
+      "alt": {
+        "es": "Land's End & Pelican Rock, Cabo San Lucas, Baja California Sur (México)",
+        "en": "Land's End & Pelican Rock, Cabo San Lucas, Baja California Sur (Mexico)"
+      },
+      "credit": "Wikimedia Commons · Cabo San Lucas",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/CaboSanLucas_ISS012-E-7151_annotated.jpg/1280px-CaboSanLucas_ISS012-E-7151_annotated.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Land's End & Pelican Rock — vista real del destino",
+        "en": "Land's End & Pelican Rock — real destination highlight"
+      },
+      "alt": {
+        "es": "Land's End & Pelican Rock, Cabo San Lucas, Baja California Sur (México)",
+        "en": "Land's End & Pelican Rock, Cabo San Lucas, Baja California Sur (Mexico)"
+      },
+      "credit": "Wikimedia Commons · Cabo San Lucas",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Chilean_Devil_Ray.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Raya mobula",
+        "en": "Highlight: Sicklefin devil ray"
+      },
+      "alt": {
+        "es": "Raya mobula — fauna y buceo en Land's End & Pelican Rock",
+        "en": "Sicklefin devil ray — marine life & diving at Land's End & Pelican Rock"
+      },
+      "credit": "Wikimedia Commons · Sicklefin devil ray",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Gran_barracuda_%28Sphyraena_barracuda%29%2C_Yeda%2C_Arabia_Saudita%2C_2025-05-20%2C_DD_118.jpg/3840px-Gran_barracuda_%28Sphyraena_barracuda%29%2C_Yeda%2C_Arabia_Saudita%2C_2025-05-20%2C_DD_118.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Gran barracuda",
+        "en": "Highlight: Great barracuda"
+      },
+      "alt": {
+        "es": "Gran barracuda — fauna y buceo en Land's End & Pelican Rock",
+        "en": "Great barracuda — marine life & diving at Land's End & Pelican Rock"
+      },
+      "credit": "Wikimedia Commons · Great barracuda",
+      "width": 1280,
+      "height": 853
+    }
+  ],
+  "marineLifeDetailed": [
+    {
+      "id": "mobula-cabos",
+      "name": {
+        "es": "Rayas mobula y peces globo",
+        "en": "Mobula rays & pufferfish"
+      },
+      "category": "ray",
+      "probability": "high"
+    },
+    {
+      "id": "sealion-cabos",
+      "name": {
+        "es": "Lobo marino de California",
+        "en": "California sea lion"
+      },
+      "category": "mammal",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Los Cabos (SJD)",
+    "transferTime": {
+      "es": "Acceso coordinado con centros de buceo en Cabo San Lucas, Baja California Sur.",
+      "en": "Access arranged through local dive centers in Cabo San Lucas, Baja California Sur."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de salida entre inmersiones.",
+      "en": "Surface interval aboard the boat or at the shore base between dives."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 110,
+      "max": 170,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y confirma equipo requerido según temperatura del agua.",
+      "en": "Book ahead in peak season and confirm thermal gear requirements for the water temperature."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Mexico",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/mexico/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Land's End & Pelican Rock (Cabo San Lucas, Baja California Sur).",
+          "en": "Official directory of verified PADI dive centers operating trips to Land's End & Pelican Rock (Cabo San Lucas, Baja California Sur)."
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

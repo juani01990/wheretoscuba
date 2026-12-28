@@ -112,5 +112,162 @@
       "distancePct": 100,
       "depthM": 4
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Cabo_Pulmo.jpg/1280px-Cabo_Pulmo.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Cabo Pulmo — vista real del destino",
+        "en": "Cabo Pulmo — real destination highlight"
+      },
+      "alt": {
+        "es": "Cabo Pulmo, Mar de Cortés, Baja California Sur (México)",
+        "en": "Cabo Pulmo, Sea of Cortez, Baja California Sur (Mexico)"
+      },
+      "credit": "Wikimedia Commons · Cabo Pulmo National Park"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Gran_barracuda_%28Sphyraena_barracuda%29%2C_Yeda%2C_Arabia_Saudita%2C_2025-05-20%2C_DD_118.jpg/1280px-Gran_barracuda_%28Sphyraena_barracuda%29%2C_Yeda%2C_Arabia_Saudita%2C_2025-05-20%2C_DD_118.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Banco de barracudas",
+        "en": "Highlight: Great barracuda"
+      },
+      "alt": {
+        "es": "Banco de barracudas — fauna y buceo en Cabo Pulmo",
+        "en": "Great barracuda — marine life & diving at Cabo Pulmo"
+      },
+      "credit": "Wikimedia Commons · Great barracuda",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Chilean_Devil_Ray.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Raya mobula (diablo de mar)",
+        "en": "Highlight: Sicklefin devil ray"
+      },
+      "alt": {
+        "es": "Raya mobula (diablo de mar) — fauna y buceo en Cabo Pulmo",
+        "en": "Sicklefin devil ray — marine life & diving at Cabo Pulmo"
+      },
+      "credit": "Wikimedia Commons · Sicklefin devil ray",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — fauna y buceo en Cabo Pulmo",
+        "en": "Coral reef — marine life & diving at Cabo Pulmo"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "beginners",
+    "shark_seekers",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Mar de Cortés, Baja California Sur (México) con profundidades entre 8 y 24 m.",
+      "Alta probabilidad de encuentros con fauna pelágica en temporada.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Sea of Cortez, Baja California Sur (Mexico) spanning 8 to 24 m.",
+      "Strong odds of pelagic encounters during peak season.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Conviene confirmar visibilidad y estado del mar con el centro local antes de salir."
+    ],
+    "en": [
+      "Check local visibility and sea conditions with your dive shop before departure."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "sea-turtle",
+      "name": {
+        "es": "Tortuga carey / verde",
+        "en": "Hawksbill / green sea turtle"
+      },
+      "category": "turtle",
+      "probability": "high"
+    },
+    {
+      "id": "tropical-reef",
+      "name": {
+        "es": "Peces ángel, loro y anthias",
+        "en": "Angelfish, parrotfish & anthias"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "reef-shark",
+      "name": {
+        "es": "Tiburón de arrecife",
+        "en": "Reef shark"
+      },
+      "category": "shark",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Mar de Cortés, Baja California Sur.",
+      "en": "Boat departure arranged through local dive centers in Sea of Cortez, Baja California Sur."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Mexico",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/mexico/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Cabo Pulmo (Mar de Cortés, Baja California Sur).",
+          "en": "Official directory of verified PADI dive centers operating trips to Cabo Pulmo (Sea of Cortez, Baja California Sur)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

@@ -112,5 +112,160 @@
       "distancePct": 100,
       "depthM": 4
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Yap.png/1280px-Yap.png",
+      "type": "underwater",
+      "caption": {
+        "es": "Mi’l Channel — vista real del destino",
+        "en": "Mi’l Channel — real destination highlight"
+      },
+      "alt": {
+        "es": "Mi’l Channel, Isla de Yap (Micronesia)",
+        "en": "Mi’l Channel, Yap Island (Micronesia)"
+      },
+      "credit": "Wikimedia Commons · Yap"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Yap_Stone_Money.jpg/1280px-Yap_Stone_Money.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Mi’l Channel — vista real del destino",
+        "en": "Mi’l Channel — real destination highlight"
+      },
+      "alt": {
+        "es": "Mi’l Channel, Isla de Yap (Micronesia)",
+        "en": "Mi’l Channel, Yap Island (Micronesia)"
+      },
+      "credit": "Wikimedia Commons · Yap"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Dharavandhoo_Thila_-_Manata_Black_Pearl.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Manta raya de arrecife",
+        "en": "Highlight: Reef manta ray"
+      },
+      "alt": {
+        "es": "Manta raya de arrecife — fauna y buceo en Mi’l Channel",
+        "en": "Reef manta ray — marine life & diving at Mi’l Channel"
+      },
+      "credit": "Wikimedia Commons · Reef manta ray",
+      "width": 1029,
+      "height": 683
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Carcharhinus_amblyrhynchos_59687414.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón gris de arrecife",
+        "en": "Highlight: Grey reef shark"
+      },
+      "alt": {
+        "es": "Tiburón gris de arrecife — fauna y buceo en Mi’l Channel",
+        "en": "Grey reef shark — marine life & diving at Mi’l Channel"
+      },
+      "credit": "Wikimedia Commons · Grey reef shark",
+      "width": 1280,
+      "height": 960
+    }
+  ],
+  "current": "strong",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "beginners",
+    "shark_seekers",
+    "drift_lovers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Isla de Yap (Micronesia) con profundidades entre 8 y 25 m.",
+      "Alta probabilidad de encuentros con fauna pelágica en temporada.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Yap Island (Micronesia) spanning 8 to 25 m.",
+      "Strong odds of pelagic encounters during peak season.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Posibles corrientes variables; recomendable llevar boya de superficie (SMB)."
+    ],
+    "en": [
+      "Variable currents possible; carrying a surface marker buoy (SMB) is recommended."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "reef-shark",
+      "name": {
+        "es": "Tiburón de arrecife",
+        "en": "Reef shark"
+      },
+      "category": "shark",
+      "probability": "high"
+    },
+    {
+      "id": "pelagic-school",
+      "name": {
+        "es": "Bancos de barracudas y jureles",
+        "en": "Schooling barracuda & jacks"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "fusiliers",
+      "name": {
+        "es": "Cardúmenes de fusileros y atunes",
+        "en": "Schools of fusiliers & tuna"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Isla de Yap.",
+      "en": "Boat departure arranged through local dive centers in Yap Island."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Micronesia",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/micronesia/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Mi’l Channel (Isla de Yap).",
+          "en": "Official directory of verified PADI dive centers operating trips to Mi’l Channel (Yap Island)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

@@ -11,8 +11,8 @@
 
   <header class="spot-panel__header">
     <div class="spot-panel__heading">
-      <p class="spot-panel__location" data-spot-location></p>
-      <h2 class="spot-panel__title" data-spot-title></h2>
+      <p class="spot-panel__location" data-spot-location>Atlas de buceo</p>
+      <h2 class="spot-panel__title" data-spot-title>Sitio de buceo</h2>
     </div>
 
     <div class="spot-panel__actions">
@@ -59,36 +59,6 @@
       </div>
     </section>
 
-    <section class="spot-panel__section" data-spot-bathy-section hidden>
-      <div class="spot-panel__section-head">
-        <h3 class="spot-panel__section-title" data-spot-bathy-label>Perfil batimétrico</h3>
-        <button
-          type="button"
-          class="spot-focus-btn"
-          data-spot-focus-camera
-          hidden
-        >
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <circle cx="12" cy="12" r="3"></circle>
-            <path d="M12 2v4"></path>
-            <path d="M12 18v4"></path>
-            <path d="M2 12h4"></path>
-            <path d="M18 12h4"></path>
-          </svg>
-          <span data-spot-focus-label>Enfocar vista</span>
-        </button>
-      </div>
-      <div class="spot-bathy" data-spot-bathy></div>
-    </section>
-
     <section class="spot-panel__section">
       <h3 class="spot-panel__section-title" data-spot-types-label>Tipos de inmersión</h3>
       <ul class="spot-type-list" data-spot-types></ul>
@@ -99,46 +69,11 @@
       <p class="spot-panel__summary" data-spot-summary></p>
     </section>
 
-    <section class="spot-panel__section spot-before-go" data-spot-before-go>
-      <h3 class="spot-panel__section-title" data-spot-before-go-label>Antes de ir</h3>
-      <ul class="spot-before-go__list" data-spot-before-go-list></ul>
-    </section>
-
-    <section class="spot-panel__section" data-spot-best-for-section hidden>
-      <h3 class="spot-panel__section-title" data-spot-best-for-label>Ideal para</h3>
-      <ul class="spot-type-list" data-spot-best-for></ul>
-    </section>
-
-    <section class="spot-panel__section spot-pros-cons" data-spot-pros-cons-section hidden>
-      <div class="spot-pc-block spot-pc-block--pros" data-spot-pros-block hidden>
-        <h3 class="spot-panel__section-title" data-spot-pros-label>Lo mejor</h3>
-        <ul class="spot-pc-list" data-spot-pros></ul>
-      </div>
-      <div class="spot-pc-block spot-pc-block--cons" data-spot-cons-block hidden>
-        <h3 class="spot-panel__section-title" data-spot-cons-label>A tener en cuenta</h3>
-        <ul class="spot-pc-list" data-spot-cons></ul>
-      </div>
-    </section>
-
-    <section class="spot-panel__section" data-spot-fauna-section hidden>
-      <h3 class="spot-panel__section-title" data-spot-fauna-label>Fauna destacada</h3>
-      <ul class="spot-fauna-list" data-spot-fauna></ul>
-    </section>
-
-    <section class="spot-panel__section" data-spot-media-section hidden>
-      <h3 class="spot-panel__section-title" data-spot-media-label>Galería</h3>
-      <div class="spot-media-grid" data-spot-media></div>
-    </section>
-
-    <section class="spot-panel__section spot-logistics" data-spot-logistics-section hidden>
-      <h3 class="spot-panel__section-title" data-spot-logistics-label>Logística y acompañantes</h3>
-      <dl class="spot-logistics__list" data-spot-logistics></dl>
-    </section>
-
-    <section class="spot-panel__section spot-booking" data-spot-booking-section hidden>
-      <h3 class="spot-panel__section-title" data-spot-booking-label>Dónde reservar</h3>
-      <div class="spot-booking__content" data-spot-booking></div>
-    </section>
+    <div class="spot-panel__cta">
+      <a class="spot-card__btn spot-card__btn--primary spot-panel__detail-btn" data-spot-detail-link href="/?view=list">
+        Ver ficha completa
+      </a>
+    </div>
 
     <p class="spot-panel__coords" data-spot-coords></p>
   </div>

@@ -1,0 +1,17 @@
+{
+  "name": "WhereToScuba",
+  "short_name": "WhereToScuba",
+  "description": "Atlas 3D interactivo con 80 sitios de buceo del mundo, temporadas, profundidad, fauna marina y operadores locales.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1f2e",
+  "theme_color": "#0b1f2e",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

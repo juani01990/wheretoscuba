@@ -112,5 +112,147 @@
       "distancePct": 100,
       "depthM": 0
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Cenote_en_Chich%C3%A9n_Itz%C3%A1%2C_Yucat%C3%A1n%2C_M%C3%A9xico.jpg/1280px-Cenote_en_Chich%C3%A9n_Itz%C3%A1%2C_Yucat%C3%A1n%2C_M%C3%A9xico.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Cenote Calavera — caverna y cenote en Yucatán",
+        "en": "Cenote Calavera — cavern & cenote in Yucatán"
+      },
+      "alt": {
+        "es": "Cenote Calavera, Tulum, Quintana Roo (México)",
+        "en": "Cenote Calavera, Tulum, Quintana Roo (Mexico)"
+      },
+      "credit": "Wikimedia Commons · Yucatán cenote"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Mexico_Cenotes.jpg/1280px-Mexico_Cenotes.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Cenote Calavera — vista real del destino",
+        "en": "Cenote Calavera — real destination highlight"
+      },
+      "alt": {
+        "es": "Cenote Calavera, Tulum, Quintana Roo (México)",
+        "en": "Cenote Calavera, Tulum, Quintana Roo (Mexico)"
+      },
+      "credit": "Wikimedia Commons · Cenote"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Cenote_in_valladolid_mexico_%2821362599476%29.jpg/1280px-Cenote_in_valladolid_mexico_%2821362599476%29.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Cenote Calavera — vista real del destino",
+        "en": "Cenote Calavera — real destination highlight"
+      },
+      "alt": {
+        "es": "Cenote Calavera, Tulum, Quintana Roo (México)",
+        "en": "Cenote Calavera, Tulum, Quintana Roo (Mexico)"
+      },
+      "credit": "Wikimedia Commons · Cenote"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — inmersión en Cenote Calavera",
+        "en": "Coral reef — diving at Cenote Calavera"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "current": "none",
+  "entryTypes": [
+    "walk"
+  ],
+  "bestFor": [
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Tulum, Quintana Roo (México) con profundidades entre 6 y 22 m.",
+      "Visibilidad excepcional y formaciones geológicas únicas en agua protegida.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Tulum, Quintana Roo (Mexico) spanning 6 to 22 m.",
+      "Exceptional clarity and unique geological formations in sheltered water.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Entorno bajo techo que exige buen control de flotabilidad y guía certificado."
+    ],
+    "en": [
+      "Overhead environment requiring careful buoyancy control and a certified guide."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "blind-crustacean",
+      "name": {
+        "es": "Fauna adaptada a baja luz",
+        "en": "Low-light cavern fauna"
+      },
+      "category": "macro",
+      "probability": "seasonal"
+    },
+    {
+      "id": "cave-molly",
+      "name": {
+        "es": "Peces de agua dulce de caverna",
+        "en": "Freshwater cavern fish"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Acceso terrestre sencillo desde la zona de Tulum, Quintana Roo.",
+      "en": "Straightforward overland access from the Tulum, Quintana Roo area."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Mexico",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/mexico/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Cenote Calavera (Tulum, Quintana Roo).",
+          "en": "Official directory of verified PADI dive centers operating trips to Cenote Calavera (Tulum, Quintana Roo)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

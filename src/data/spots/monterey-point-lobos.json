@@ -1,0 +1,267 @@
+{
+  "id": "monterey-point-lobos",
+  "name": "Point Lobos",
+  "country": {
+    "es": "Estados Unidos",
+    "en": "United States"
+  },
+  "region": {
+    "es": "Monterey, California",
+    "en": "Monterey, California"
+  },
+  "coordinates": [
+    -121.9522,
+    36.5161
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 6,
+    "avg": 14,
+    "max": 24
+  },
+  "types": [
+    "reef",
+    "macro",
+    "wall"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "shoulder"
+    },
+    {
+      "month": 2,
+      "rating": "shoulder"
+    },
+    {
+      "month": 3,
+      "rating": "shoulder"
+    },
+    {
+      "month": 4,
+      "rating": "shoulder"
+    },
+    {
+      "month": 5,
+      "rating": "shoulder"
+    },
+    {
+      "month": 6,
+      "rating": "shoulder"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "good"
+    },
+    {
+      "month": 9,
+      "rating": "peak"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "good"
+    },
+    {
+      "month": 12,
+      "rating": "shoulder"
+    }
+  ],
+  "summary": {
+    "es": "Considerada la joya de la reserva marina de California: bosques gigantes de kelp bañados por rayos de luz, nutrias marinas, lobos marinos y peces roca.",
+    "en": "Widely called the crown jewel of California marine reserves: towering kelp forests, sea otters, harbor seals, and colorful temperate reef fish."
+  },
+  "headingDeg": 25,
+  "cameraPreset": {
+    "zoom": 4,
+    "pitch": 22,
+    "headingDeg": 25
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 20,
+      "depthM": 5.4
+    },
+    {
+      "distancePct": 40,
+      "depthM": 14
+    },
+    {
+      "distancePct": 65,
+      "depthM": 24
+    },
+    {
+      "distancePct": 85,
+      "depthM": 19
+    },
+    {
+      "distancePct": 100,
+      "depthM": 6
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "shore",
+    "boat"
+  ],
+  "nearestChamberKm": 12,
+  "bestFor": [
+    "beginners",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Bosques de kelp espectaculares para fotografía gran angular.",
+      "Nutrias marinas y focas frecuentes en superficie.",
+      "Acceso controlado con muy bajo impacto ambiental."
+    ],
+    "en": [
+      "Cathedral-like giant kelp forests for wide-angle photography.",
+      "Frequent sea otters and harbor seals at the surface.",
+      "Strictly managed daily diver permits keep reefs pristine."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Agua fría (10–14 °C): traje seco o semiseco de 7 mm imprescindible.",
+      "Los permisos diarios de reserva se agotan con semanas de antelación."
+    ],
+    "en": [
+      "Cold water (10–14 °C): drysuit or thick 7 mm wetsuit required.",
+      "Daily park diving permits often book out weeks ahead."
+    ]
+  },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Whaler%27s_Cove%2C_Point_Lobos%2C_CA%2C_US_-_May_2013.jpg/1280px-Whaler%27s_Cove%2C_Point_Lobos%2C_CA%2C_US_-_May_2013.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Point Lobos — vista real del destino",
+        "en": "Point Lobos — real destination highlight"
+      },
+      "alt": {
+        "es": "Point Lobos, Monterey, California (Estados Unidos)",
+        "en": "Point Lobos, Monterey, California (United States)"
+      },
+      "credit": "Wikimedia Commons · Point Lobos",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/CypressCoveTrail.jpg/1280px-CypressCoveTrail.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Point Lobos — vista real del destino",
+        "en": "Point Lobos — real destination highlight"
+      },
+      "alt": {
+        "es": "Point Lobos, Monterey, California (Estados Unidos)",
+        "en": "Point Lobos, Monterey, California (United States)"
+      },
+      "credit": "Wikimedia Commons · Point Lobos",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Sea_Otter_%28Enhydra_lutris%29_%2825169790524%29_crop.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Nutria marina",
+        "en": "Highlight: Sea otter"
+      },
+      "alt": {
+        "es": "Nutria marina — fauna y buceo en Point Lobos",
+        "en": "Sea otter — marine life & diving at Point Lobos"
+      },
+      "credit": "Wikimedia Commons · Sea otter",
+      "width": 922,
+      "height": 843
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Giantkelp2_300.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Bosque gigante de kelp",
+        "en": "Highlight: Giant kelp forest"
+      },
+      "alt": {
+        "es": "Bosque gigante de kelp — fauna y buceo en Point Lobos",
+        "en": "Giant kelp forest — marine life & diving at Point Lobos"
+      },
+      "credit": "Wikimedia Commons · Macrocystis pyrifera",
+      "width": 1271,
+      "height": 839
+    }
+  ],
+  "marineLifeDetailed": [
+    {
+      "id": "sea-otter",
+      "name": {
+        "es": "Nutria marina y foca de puerto",
+        "en": "Sea otter & harbor seal"
+      },
+      "category": "mammal",
+      "probability": "high"
+    },
+    {
+      "id": "garibaldi",
+      "name": {
+        "es": "Peces roca y estrellas de mar",
+        "en": "Rockfish & sea stars"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Monterey (MRY) / San José (SJC)",
+    "transferTime": {
+      "es": "Acceso coordinado con centros de buceo en Monterey, California.",
+      "en": "Access arranged through local dive centers in Monterey, California."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de salida entre inmersiones.",
+      "en": "Surface interval aboard the boat or at the shore base between dives."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 120,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y confirma equipo requerido según temperatura del agua.",
+      "en": "Book ahead in peak season and confirm thermal gear requirements for the water temperature."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — United States",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/united-states/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Point Lobos (Monterey, California).",
+          "en": "Official directory of verified PADI dive centers operating trips to Point Lobos (Monterey, California)."
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

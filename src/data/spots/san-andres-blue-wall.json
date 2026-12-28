@@ -1,0 +1,265 @@
+{
+  "id": "san-andres-blue-wall",
+  "name": "Blue Wall",
+  "country": {
+    "es": "Colombia",
+    "en": "Colombia"
+  },
+  "region": {
+    "es": "San Andrés y Providencia",
+    "en": "San Andrés & Providencia"
+  },
+  "coordinates": [
+    -81.7375,
+    12.5025
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 15,
+    "avg": 26,
+    "max": 40
+  },
+  "types": [
+    "wall",
+    "reef"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "good"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "good"
+    },
+    {
+      "month": 7,
+      "rating": "good"
+    },
+    {
+      "month": 8,
+      "rating": "shoulder"
+    },
+    {
+      "month": 9,
+      "rating": "shoulder"
+    },
+    {
+      "month": 10,
+      "rating": "shoulder"
+    },
+    {
+      "month": 11,
+      "rating": "shoulder"
+    },
+    {
+      "month": 12,
+      "rating": "good"
+    }
+  ],
+  "summary": {
+    "es": "Pared vertical caribeña de agua cristalina en el suroeste de San Andrés, cubierta de esponjas tubulares, gorgonias y frecuentes avistamientos de rayas águila.",
+    "en": "Vertical Caribbean drop-off off southwestern San Andrés draped in tube sponges and sea fans with regular spotted eagle ray sightings."
+  },
+  "headingDeg": 25,
+  "cameraPreset": {
+    "zoom": 4,
+    "pitch": 22,
+    "headingDeg": 25
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 20,
+      "depthM": 13.5
+    },
+    {
+      "distancePct": 40,
+      "depthM": 26
+    },
+    {
+      "distancePct": 65,
+      "depthM": 40
+    },
+    {
+      "distancePct": 85,
+      "depthM": 33
+    },
+    {
+      "distancePct": 100,
+      "depthM": 15
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "boat"
+  ],
+  "nearestChamberKm": 12,
+  "bestFor": [
+    "photographers",
+    "drift_lovers"
+  ],
+  "pros": {
+    "es": [
+      "Visibilidad habitualmente superior a 30 m.",
+      "Agua cálida todo el año (26–29 °C).",
+      "Fácil acceso en lancha desde la isla."
+    ],
+    "en": [
+      "Visibility regularly exceeding 30 m.",
+      "Warm tropical water year-round (26–29 °C).",
+      "Short boat ride from the island."
+    ]
+  },
+  "cons": {
+    "es": [
+      "La pared cae bruscamente hacia el abismo: vigilar la profundidad.",
+      "En otoño puede haber lluvias y viento del oeste."
+    ],
+    "en": [
+      "Steep vertical drop-off requires careful depth monitoring.",
+      "Autumn months bring occasional rain and west winds."
+    ]
+  },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/ESC_large_ISS006_ISS006-E-14568-NurSanAndres.jpg/1280px-ESC_large_ISS006_ISS006-E-14568-NurSanAndres.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Blue Wall — vista real del destino",
+        "en": "Blue Wall — real destination highlight"
+      },
+      "alt": {
+        "es": "Blue Wall, San Andrés y Providencia (Colombia)",
+        "en": "Blue Wall, San Andrés & Providencia (Colombia)"
+      },
+      "credit": "Wikimedia Commons · San Andrés (island)",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/San_Andres_Island_Colombia.png/1280px-San_Andres_Island_Colombia.png",
+      "type": "underwater",
+      "caption": {
+        "es": "Blue Wall — vista real del destino",
+        "en": "Blue Wall — real destination highlight"
+      },
+      "alt": {
+        "es": "Blue Wall, San Andrés y Providencia (Colombia)",
+        "en": "Blue Wall, San Andrés & Providencia (Colombia)"
+      },
+      "credit": "Wikimedia Commons · San Andrés (island)",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/3840px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga carey",
+        "en": "Highlight: Hawksbill sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga carey — fauna y buceo en Blue Wall",
+        "en": "Hawksbill sea turtle — marine life & diving at Blue Wall"
+      },
+      "credit": "Wikimedia Commons · Hawksbill sea turtle",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Caribbean_reef_sharks2.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón de arrecife del Caribe",
+        "en": "Highlight: Caribbean reef shark"
+      },
+      "alt": {
+        "es": "Tiburón de arrecife del Caribe — fauna y buceo en Blue Wall",
+        "en": "Caribbean reef shark — marine life & diving at Blue Wall"
+      },
+      "credit": "Wikimedia Commons · Caribbean reef shark",
+      "width": 1024,
+      "height": 824
+    }
+  ],
+  "marineLifeDetailed": [
+    {
+      "id": "eagle-ray",
+      "name": {
+        "es": "Raya águila pintada",
+        "en": "Spotted eagle ray"
+      },
+      "category": "ray",
+      "probability": "high"
+    },
+    {
+      "id": "reef-shark",
+      "name": {
+        "es": "Tiburón de arrecife del Caribe",
+        "en": "Caribbean reef shark"
+      },
+      "category": "shark",
+      "probability": "seasonal"
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "San Andrés (ADZ)",
+    "transferTime": {
+      "es": "Acceso coordinado con centros de buceo en San Andrés y Providencia.",
+      "en": "Access arranged through local dive centers in San Andrés & Providencia."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de salida entre inmersiones.",
+      "en": "Surface interval aboard the boat or at the shore base between dives."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 85,
+      "max": 145,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y confirma equipo requerido según temperatura del agua.",
+      "en": "Book ahead in peak season and confirm thermal gear requirements for the water temperature."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Colombia",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/colombia/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Blue Wall (San Andrés y Providencia).",
+          "en": "Official directory of verified PADI dive centers operating trips to Blue Wall (San Andrés & Providencia)."
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

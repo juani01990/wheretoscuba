@@ -111,5 +111,151 @@
       "distancePct": 100,
       "depthM": 17.6
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/87/MS_Zenobia_listing.jpg/1280px-MS_Zenobia_listing.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "MS Zenobia — vista real del destino",
+        "en": "MS Zenobia — real destination highlight"
+      },
+      "alt": {
+        "es": "MS Zenobia, Lárnaca, Mar Mediterráneo (Chipre)",
+        "en": "MS Zenobia, Larnaca, Mediterranean Sea (Cyprus)"
+      },
+      "credit": "Wikimedia Commons · MS Zenobia"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/MS_Zenobia_Captins_Car.jpg/1280px-MS_Zenobia_Captins_Car.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "MS Zenobia — vista real del destino",
+        "en": "MS Zenobia — real destination highlight"
+      },
+      "alt": {
+        "es": "MS Zenobia, Lárnaca, Mar Mediterráneo (Chipre)",
+        "en": "MS Zenobia, Larnaca, Mediterranean Sea (Cyprus)"
+      },
+      "credit": "Wikimedia Commons · MS Zenobia"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Mero_%28Epinephelus_marginatus%29%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-15%2C_DD_34.jpg/1280px-Mero_%28Epinephelus_marginatus%29%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-15%2C_DD_34.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Mero mediterráneo",
+        "en": "Highlight: Dusky grouper"
+      },
+      "alt": {
+        "es": "Mero mediterráneo — fauna y buceo en MS Zenobia",
+        "en": "Dusky grouper — marine life & diving at MS Zenobia"
+      },
+      "credit": "Wikimedia Commons · Dusky grouper",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — inmersión en MS Zenobia",
+        "en": "Coral reef — diving at MS Zenobia"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "wreck_lovers",
+    "photographers",
+    "liveaboard_fans"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Lárnaca, Mar Mediterráneo (Chipre) con profundidades entre 16 y 42 m.",
+      "Estructura sumergida de gran interés histórico y abundante vida marina residente."
+    ],
+    "en": [
+      "Standout dive site in Larnaca, Mediterranean Sea (Cyprus) spanning 16 to 42 m.",
+      "Historic submerged structure rich with resident marine life."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 42 m): controlar bien consumo y tiempo de fondo.",
+      "Conviene confirmar visibilidad y estado del mar con el centro local antes de salir."
+    ],
+    "en": [
+      "Deep profile (up to 42 m): monitor air consumption and no-decompression limits.",
+      "Check local visibility and sea conditions with your dive shop before departure."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "batfish-wreck",
+      "name": {
+        "es": "Peces murciélago y pargos residentes",
+        "en": "Resident batfish & snappers"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "moray-eel",
+      "name": {
+        "es": "Morenas y meros en estructura",
+        "en": "Moray eels & groupers on hull"
+      },
+      "category": "reef_fish",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Lárnaca, Mar Mediterráneo.",
+      "en": "Boat departure arranged through local dive centers in Larnaca, Mediterranean Sea."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Cyprus",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/cyprus/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a MS Zenobia (Lárnaca, Mar Mediterráneo).",
+          "en": "Official directory of verified PADI dive centers operating trips to MS Zenobia (Larnaca, Mediterranean Sea)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

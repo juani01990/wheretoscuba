@@ -204,6 +204,66 @@
       "en": "Snorkeling the atoll reefs and birdwatching at Half Moon Caye."
     }
   },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Great_Blue_Hole.jpg/1280px-Great_Blue_Hole.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Great Blue Hole — vista real del destino",
+        "en": "Great Blue Hole — real destination highlight"
+      },
+      "alt": {
+        "es": "Great Blue Hole, Atolón Lighthouse Reef (Belice)",
+        "en": "Great Blue Hole, Lighthouse Reef Atoll (Belize)"
+      },
+      "credit": "Wikimedia Commons · Great Blue Hole"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1682687982167-d7fb3ed8541d?auto=format&fit=crop&w=1280&q=85",
+      "type": "underwater",
+      "caption": {
+        "es": "Great Blue Hole — inmersión entre paredes y cavernas",
+        "en": "Great Blue Hole — diving along limestone walls & caverns"
+      },
+      "alt": {
+        "es": "Buceador descendiendo en el Great Blue Hole, Atolón Lighthouse Reef (Belice)",
+        "en": "Diver descending inside the Great Blue Hole, Lighthouse Reef Atoll (Belize)"
+      },
+      "credit": "NEOM · Unsplash",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Caribbean_reef_sharks2.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón de arrecife del Caribe",
+        "en": "Highlight: Caribbean reef shark"
+      },
+      "alt": {
+        "es": "Tiburón de arrecife del Caribe — fauna y buceo en Great Blue Hole",
+        "en": "Caribbean reef shark — marine life & diving at Great Blue Hole"
+      },
+      "credit": "Wikimedia Commons · Caribbean reef shark",
+      "width": 1024,
+      "height": 824
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/1280px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga carey",
+        "en": "Highlight: Hawksbill sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga carey — fauna y buceo en Great Blue Hole",
+        "en": "Hawksbill sea turtle — marine life & diving at Great Blue Hole"
+      },
+      "credit": "Wikimedia Commons · Hawksbill sea turtle",
+      "width": 1280,
+      "height": 853
+    }
+  ],
   "booking": {
     "priceRangeUsd": {
       "min": 280,
@@ -219,6 +279,56 @@
       "en": "Confirm sea conditions 48 h ahead; operators cancel crossings during strong swells."
     },
     "operators": [
+      {
+        "name": "Amigos del Mar",
+        "type": "dive_center",
+        "url": "https://amigosdive.com/",
+        "location": {
+          "es": "San Pedro, Ambergris Caye",
+          "en": "San Pedro, Ambergris Caye"
+        },
+        "description": {
+          "es": "Uno de los operadores más antiguos de Ambergris Caye (desde 1984), especializado en salidas de día completo al Blue Hole y Turneffe.",
+          "en": "One of Ambergris Caye's oldest dive shops (since 1984), specializing in full-day Blue Hole and Turneffe trips."
+        },
+        "languages": [
+          "EN",
+          "ES"
+        ],
+        "ratings": {
+          "google": {
+            "score": 4.7,
+            "reviewCount": 490
+          }
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      },
+      {
+        "name": "Belize Diving Services",
+        "type": "dive_center",
+        "url": "https://www.belizedivingservices.com/",
+        "location": {
+          "es": "Caye Caulker, Belice",
+          "en": "Caye Caulker, Belize"
+        },
+        "description": {
+          "es": "Centro reconocido por su enfoque estricto en seguridad, buceo técnico y grupos reducidos hacia los atolones exteriores.",
+          "en": "Well-regarded shop known for strict safety standards, technical diving, and smaller groups to the outer atolls."
+        },
+        "languages": [
+          "EN",
+          "ES"
+        ],
+        "ratings": {
+          "google": {
+            "score": 4.8,
+            "reviewCount": 130
+          }
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      },
       {
         "name": "PADI Dive Shop Locator — Belize",
         "type": "marketplace",

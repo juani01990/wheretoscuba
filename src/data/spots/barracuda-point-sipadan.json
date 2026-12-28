@@ -114,5 +114,162 @@
       "distancePct": 100,
       "depthM": 31.5
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Pulau_Sipadan.jpg/1280px-Pulau_Sipadan.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Barracuda Point — vista real del destino",
+        "en": "Barracuda Point — real destination highlight"
+      },
+      "alt": {
+        "es": "Barracuda Point, Isla Sipadan, Sabah (Malasia)",
+        "en": "Barracuda Point, Sipadan Island, Sabah (Malaysia)"
+      },
+      "credit": "Wikimedia Commons · Sipadan"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Sipadan_island.jpg/1280px-Sipadan_island.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Barracuda Point — vista real del destino",
+        "en": "Barracuda Point — real destination highlight"
+      },
+      "alt": {
+        "es": "Barracuda Point, Isla Sipadan, Sabah (Malasia)",
+        "en": "Barracuda Point, Sipadan Island, Sabah (Malaysia)"
+      },
+      "credit": "Wikimedia Commons · Sipadan"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Gran_barracuda_%28Sphyraena_barracuda%29%2C_Yeda%2C_Arabia_Saudita%2C_2025-05-20%2C_DD_118.jpg/1280px-Gran_barracuda_%28Sphyraena_barracuda%29%2C_Yeda%2C_Arabia_Saudita%2C_2025-05-20%2C_DD_118.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Banco de barracudas",
+        "en": "Highlight: Great barracuda"
+      },
+      "alt": {
+        "es": "Banco de barracudas — fauna y buceo en Barracuda Point",
+        "en": "Great barracuda — marine life & diving at Barracuda Point"
+      },
+      "credit": "Wikimedia Commons · Great barracuda",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg/1280px-Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga verde",
+        "en": "Highlight: Green sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga verde — fauna y buceo en Barracuda Point",
+        "en": "Green sea turtle — marine life & diving at Barracuda Point"
+      },
+      "credit": "Wikimedia Commons · Green sea turtle",
+      "width": 1280,
+      "height": 853
+    }
+  ],
+  "current": "strong",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "shark_seekers",
+    "drift_lovers",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Isla Sipadan, Sabah (Malasia) con profundidades entre 10 y 35 m.",
+      "Alta probabilidad de encuentros con fauna pelágica en temporada.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Sipadan Island, Sabah (Malaysia) spanning 10 to 35 m.",
+      "Strong odds of pelagic encounters during peak season.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 35 m): controlar bien consumo y tiempo de fondo.",
+      "Posibles corrientes variables; recomendable llevar boya de superficie (SMB)."
+    ],
+    "en": [
+      "Deep profile (up to 35 m): monitor air consumption and no-decompression limits.",
+      "Variable currents possible; carrying a surface marker buoy (SMB) is recommended."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "eagle-ray",
+      "name": {
+        "es": "Raya águila en el azul",
+        "en": "Spotted eagle ray in the blue"
+      },
+      "category": "ray",
+      "probability": "seasonal"
+    },
+    {
+      "id": "gorgonian-life",
+      "name": {
+        "es": "Peces de pared entre gorgonias",
+        "en": "Wall fish among sea fans"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "fusiliers",
+      "name": {
+        "es": "Cardúmenes de fusileros y atunes",
+        "en": "Schools of fusiliers & tuna"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Isla Sipadan, Sabah.",
+      "en": "Boat departure arranged through local dive centers in Sipadan Island, Sabah."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Malaysia",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/malaysia/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Barracuda Point (Isla Sipadan, Sabah).",
+          "en": "Official directory of verified PADI dive centers operating trips to Barracuda Point (Sipadan Island, Sabah)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

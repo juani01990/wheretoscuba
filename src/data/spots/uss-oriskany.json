@@ -112,5 +112,160 @@
       "distancePct": 100,
       "depthM": 23.1
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/USS_Oriskany_%28CVA-34%29_near_Midway_Atoll_1967.jpg/1280px-USS_Oriskany_%28CVA-34%29_near_Midway_Atoll_1967.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "USS Oriskany — vista real del destino",
+        "en": "USS Oriskany — real destination highlight"
+      },
+      "alt": {
+        "es": "USS Oriskany, Pensacola, Florida (Estados Unidos)",
+        "en": "USS Oriskany, Pensacola, Florida (United States)"
+      },
+      "credit": "Wikimedia Commons · USS Oriskany"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/USS_Oriskany_%28CV-34%29_underway_at_sea_on_6_December_1950_%28NH_97408%29.jpg/1280px-USS_Oriskany_%28CV-34%29_underway_at_sea_on_6_December_1950_%28NH_97408%29.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "USS Oriskany — vista real del destino",
+        "en": "USS Oriskany — real destination highlight"
+      },
+      "alt": {
+        "es": "USS Oriskany, Pensacola, Florida (Estados Unidos)",
+        "en": "USS Oriskany, Pensacola, Florida (United States)"
+      },
+      "credit": "Wikimedia Commons · USS Oriskany"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Gran_barracuda_%28Sphyraena_barracuda%29%2C_Yeda%2C_Arabia_Saudita%2C_2025-05-20%2C_DD_118.jpg/1280px-Gran_barracuda_%28Sphyraena_barracuda%29%2C_Yeda%2C_Arabia_Saudita%2C_2025-05-20%2C_DD_118.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Banco de barracudas",
+        "en": "Highlight: Great barracuda"
+      },
+      "alt": {
+        "es": "Banco de barracudas — fauna y buceo en USS Oriskany",
+        "en": "Great barracuda — marine life & diving at USS Oriskany"
+      },
+      "credit": "Wikimedia Commons · Great barracuda",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/1280px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga carey",
+        "en": "Highlight: Hawksbill sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga carey — fauna y buceo en USS Oriskany",
+        "en": "Hawksbill sea turtle — marine life & diving at USS Oriskany"
+      },
+      "credit": "Wikimedia Commons · Hawksbill sea turtle",
+      "width": 1280,
+      "height": 853
+    }
+  ],
+  "current": "moderate",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "wreck_lovers",
+    "drift_lovers",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Pensacola, Florida (Estados Unidos) con profundidades entre 21 y 45 m.",
+      "Estructura sumergida de gran interés histórico y abundante vida marina residente."
+    ],
+    "en": [
+      "Standout dive site in Pensacola, Florida (United States) spanning 21 to 45 m.",
+      "Historic submerged structure rich with resident marine life."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 45 m): controlar bien consumo y tiempo de fondo.",
+      "Posibles corrientes variables; recomendable llevar boya de superficie (SMB)."
+    ],
+    "en": [
+      "Deep profile (up to 45 m): monitor air consumption and no-decompression limits.",
+      "Variable currents possible; carrying a surface marker buoy (SMB) is recommended."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "batfish-wreck",
+      "name": {
+        "es": "Peces murciélago y pargos residentes",
+        "en": "Resident batfish & snappers"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "moray-eel",
+      "name": {
+        "es": "Morenas y meros en estructura",
+        "en": "Moray eels & groupers on hull"
+      },
+      "category": "reef_fish",
+      "probability": "high"
+    },
+    {
+      "id": "fusiliers",
+      "name": {
+        "es": "Cardúmenes de fusileros y atunes",
+        "en": "Schools of fusiliers & tuna"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Pensacola, Florida.",
+      "en": "Boat departure arranged through local dive centers in Pensacola, Florida."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — United States",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/united-states/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a USS Oriskany (Pensacola, Florida).",
+          "en": "Official directory of verified PADI dive centers operating trips to USS Oriskany (Pensacola, Florida)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

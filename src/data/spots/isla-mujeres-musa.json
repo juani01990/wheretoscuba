@@ -1,0 +1,256 @@
+{
+  "id": "isla-mujeres-musa",
+  "name": "MUSA Museo Subacuático",
+  "country": {
+    "es": "México",
+    "en": "Mexico"
+  },
+  "region": {
+    "es": "Cancún / Isla Mujeres",
+    "en": "Cancún / Isla Mujeres"
+  },
+  "coordinates": [
+    -86.7372,
+    21.1961
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 4,
+    "avg": 8,
+    "max": 10
+  },
+  "types": [
+    "reef",
+    "macro"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "good"
+    },
+    {
+      "month": 2,
+      "rating": "good"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "good"
+    },
+    {
+      "month": 8,
+      "rating": "shoulder"
+    },
+    {
+      "month": 9,
+      "rating": "shoulder"
+    },
+    {
+      "month": 10,
+      "rating": "shoulder"
+    },
+    {
+      "month": 11,
+      "rating": "good"
+    },
+    {
+      "month": 12,
+      "rating": "good"
+    }
+  ],
+  "summary": {
+    "es": "Más de 500 esculturas sumergidas a tamaño real concebidas como arrecife artificial para aliviar la presión turística sobre los corales naturales de Manchones.",
+    "en": "Over 500 life-sized submerged sculptures functioning as an artificial reef to relieve diver pressure on natural reefs around Cancún and Isla Mujeres."
+  },
+  "headingDeg": 25,
+  "cameraPreset": {
+    "zoom": 4,
+    "pitch": 22,
+    "headingDeg": 25
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 20,
+      "depthM": 3.6
+    },
+    {
+      "distancePct": 40,
+      "depthM": 8
+    },
+    {
+      "distancePct": 65,
+      "depthM": 10
+    },
+    {
+      "distancePct": 85,
+      "depthM": 9
+    },
+    {
+      "distancePct": 100,
+      "depthM": 4
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "boat"
+  ],
+  "nearestChamberKm": 18,
+  "bestFor": [
+    "beginners",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Muy poco profundo e ideal para principiantes y bautismos.",
+      "Escenario fotográfico único en el mundo.",
+      "Agua cálida y generalmente buena visibilidad."
+    ],
+    "en": [
+      "Very shallow and ideal for beginners and Discover Scuba.",
+      "One-of-a-kind underwater photography setting.",
+      "Warm water and consistently good visibility."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Corrientes suaves pero constantes sobre el arenal.",
+      "Muy popular entre excursiones de snorkel y buceo."
+    ],
+    "en": [
+      "Gentle but steady current across the sandy bottom.",
+      "Popular with both snorkel and scuba tours."
+    ]
+  },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/DSCN0626_%2814108251890%29.jpg/1280px-DSCN0626_%2814108251890%29.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "MUSA Museo Subacuático — vista real del destino",
+        "en": "MUSA Museo Subacuático — real destination highlight"
+      },
+      "alt": {
+        "es": "MUSA Museo Subacuático, Cancún / Isla Mujeres (México)",
+        "en": "MUSA Museo Subacuático, Cancún / Isla Mujeres (Mexico)"
+      },
+      "credit": "Wikimedia Commons · Cancún Underwater Museum",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Volkswagen_Underwater_%2821722501543%29.jpg/1280px-Volkswagen_Underwater_%2821722501543%29.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "MUSA Museo Subacuático — vista real del destino",
+        "en": "MUSA Museo Subacuático — real destination highlight"
+      },
+      "alt": {
+        "es": "MUSA Museo Subacuático, Cancún / Isla Mujeres (México)",
+        "en": "MUSA Museo Subacuático, Cancún / Isla Mujeres (Mexico)"
+      },
+      "credit": "Wikimedia Commons · Cancún Underwater Museum",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/3840px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga carey",
+        "en": "Highlight: Hawksbill sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga carey — fauna y buceo en MUSA Museo Subacuático",
+        "en": "Hawksbill sea turtle — marine life & diving at MUSA Museo Subacuático"
+      },
+      "credit": "Wikimedia Commons · Hawksbill sea turtle",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — fauna y buceo en MUSA Museo Subacuático",
+        "en": "Coral reef — marine life & diving at MUSA Museo Subacuático"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "marineLifeDetailed": [
+    {
+      "id": "angel-musa",
+      "name": {
+        "es": "Peces ángel, sargentos y langostas",
+        "en": "Angelfish, sergeant majors & lobsters"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Cancún (CUN)",
+    "transferTime": {
+      "es": "Acceso coordinado con centros de buceo en Cancún / Isla Mujeres.",
+      "en": "Access arranged through local dive centers in Cancún / Isla Mujeres."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de salida entre inmersiones.",
+      "en": "Surface interval aboard the boat or at the shore base between dives."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 145,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y confirma equipo requerido según temperatura del agua.",
+      "en": "Book ahead in peak season and confirm thermal gear requirements for the water temperature."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Mexico",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/mexico/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a MUSA Museo Subacuático (Cancún / Isla Mujeres).",
+          "en": "Official directory of verified PADI dive centers operating trips to MUSA Museo Subacuático (Cancún / Isla Mujeres)."
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

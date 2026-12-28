@@ -113,5 +113,160 @@
       "distancePct": 100,
       "depthM": 30.8
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Tubbataha_Shark.jpg/1280px-Tubbataha_Shark.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Shark Airport — vista real del destino",
+        "en": "Shark Airport — real destination highlight"
+      },
+      "alt": {
+        "es": "Shark Airport, Mar de Sulú, Tubbataha (Filipinas)",
+        "en": "Shark Airport, Sulu Sea, Tubbataha (Philippines)"
+      },
+      "credit": "Wikimedia Commons · Tubbataha Reef"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Tubbataha_Reefs_Natural_Park-112055.jpg/1280px-Tubbataha_Reefs_Natural_Park-112055.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Shark Airport — vista real del destino",
+        "en": "Shark Airport — real destination highlight"
+      },
+      "alt": {
+        "es": "Shark Airport, Mar de Sulú, Tubbataha (Filipinas)",
+        "en": "Shark Airport, Sulu Sea, Tubbataha (Philippines)"
+      },
+      "credit": "Wikimedia Commons · Tubbataha Reef"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Carcharhinus_amblyrhynchos_59687414.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón gris de arrecife",
+        "en": "Highlight: Grey reef shark"
+      },
+      "alt": {
+        "es": "Tiburón gris de arrecife — fauna y buceo en Shark Airport",
+        "en": "Grey reef shark — marine life & diving at Shark Airport"
+      },
+      "credit": "Wikimedia Commons · Grey reef shark",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Scalloped_hammerhead_shark_%28Sphyrna_lewini%29_Costa_Rica_%28cropped%29.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón martillo festoneado",
+        "en": "Highlight: Scalloped hammerhead"
+      },
+      "alt": {
+        "es": "Tiburón martillo festoneado — fauna y buceo en Shark Airport",
+        "en": "Scalloped hammerhead — marine life & diving at Shark Airport"
+      },
+      "credit": "Wikimedia Commons · Scalloped hammerhead",
+      "width": 1280,
+      "height": 786
+    }
+  ],
+  "current": "strong",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "shark_seekers",
+    "drift_lovers",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Mar de Sulú, Tubbataha (Filipinas) con profundidades entre 10 y 35 m.",
+      "Alta probabilidad de encuentros con fauna pelágica en temporada."
+    ],
+    "en": [
+      "Standout dive site in Sulu Sea, Tubbataha (Philippines) spanning 10 to 35 m.",
+      "Strong odds of pelagic encounters during peak season."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 35 m): controlar bien consumo y tiempo de fondo.",
+      "Posibles corrientes variables; recomendable llevar boya de superficie (SMB)."
+    ],
+    "en": [
+      "Deep profile (up to 35 m): monitor air consumption and no-decompression limits.",
+      "Variable currents possible; carrying a surface marker buoy (SMB) is recommended."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "eagle-ray",
+      "name": {
+        "es": "Raya águila en el azul",
+        "en": "Spotted eagle ray in the blue"
+      },
+      "category": "ray",
+      "probability": "seasonal"
+    },
+    {
+      "id": "gorgonian-life",
+      "name": {
+        "es": "Peces de pared entre gorgonias",
+        "en": "Wall fish among sea fans"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "reef-shark",
+      "name": {
+        "es": "Tiburón de arrecife",
+        "en": "Reef shark"
+      },
+      "category": "shark",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Mar de Sulú, Tubbataha.",
+      "en": "Boat departure arranged through local dive centers in Sulu Sea, Tubbataha."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Philippines",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/philippines/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Shark Airport (Mar de Sulú, Tubbataha).",
+          "en": "Official directory of verified PADI dive centers operating trips to Shark Airport (Sulu Sea, Tubbataha)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

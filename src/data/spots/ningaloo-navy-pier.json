@@ -1,0 +1,257 @@
+{
+  "id": "ningaloo-navy-pier",
+  "name": "Navy Pier",
+  "country": {
+    "es": "Australia",
+    "en": "Australia"
+  },
+  "region": {
+    "es": "Exmouth, Australia Occidental",
+    "en": "Exmouth, Western Australia"
+  },
+  "coordinates": [
+    114.1722,
+    -21.8197
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 4,
+    "avg": 10,
+    "max": 15
+  },
+  "types": [
+    "macro",
+    "night",
+    "reef"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "shoulder"
+    },
+    {
+      "month": 2,
+      "rating": "shoulder"
+    },
+    {
+      "month": 3,
+      "rating": "good"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "good"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "shoulder"
+    },
+    {
+      "month": 12,
+      "rating": "shoulder"
+    }
+  ],
+  "summary": {
+    "es": "Considerada una de las mejores inmersiones de muelle del mundo: sus pilotes albergan una densidad asombrosa de peces rana, escorpión, tiburones nodriza y barracudas.",
+    "en": "Widely ranked among the world’s top pier dives, its pilings shelter an extraordinary density of frogfish, scorpionfish, wobbegong sharks, and barracuda."
+  },
+  "headingDeg": 25,
+  "cameraPreset": {
+    "zoom": 4,
+    "pitch": 22,
+    "headingDeg": 25
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 20,
+      "depthM": 3.6
+    },
+    {
+      "distancePct": 40,
+      "depthM": 10
+    },
+    {
+      "distancePct": 65,
+      "depthM": 15
+    },
+    {
+      "distancePct": 85,
+      "depthM": 12.5
+    },
+    {
+      "distancePct": 100,
+      "depthM": 4
+    }
+  ],
+  "current": "moderate",
+  "entryTypes": [
+    "shore"
+  ],
+  "nearestChamberKm": 1120,
+  "bestFor": [
+    "beginners",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Inmersión poco profunda con enorme concentración de fauna.",
+      "Acceso exclusivo guiado en ventana de marea.",
+      "Fácil combinar con snorkel con tiburón ballena en Ningaloo."
+    ],
+    "en": [
+      "Shallow dive bursting with fish and macro life.",
+      "Controlled guided access during slack tide windows.",
+      "Easy to pair with Ningaloo whale shark expeditions."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Solo se permite bucear con el operador autorizado.",
+      "La corriente impide entrar fuera de las ventanas exactas de marea."
+    ],
+    "en": [
+      "Exclusive permit restricts diving to the authorized operator.",
+      "Strong tides limit dives to narrow slack-water windows."
+    ]
+  },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Ningaloo.jpg/1280px-Ningaloo.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Navy Pier — vista real del destino",
+        "en": "Navy Pier — real destination highlight"
+      },
+      "alt": {
+        "es": "Navy Pier, Exmouth, Australia Occidental (Australia)",
+        "en": "Navy Pier, Exmouth, Western Australia (Australia)"
+      },
+      "credit": "Wikimedia Commons · Ningaloo Coast",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Whale_shark_Australia.jpg/1280px-Whale_shark_Australia.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Navy Pier — vista real del destino",
+        "en": "Navy Pier — real destination highlight"
+      },
+      "alt": {
+        "es": "Navy Pier, Exmouth, Australia Occidental (Australia)",
+        "en": "Navy Pier, Exmouth, Western Australia (Australia)"
+      },
+      "credit": "Wikimedia Commons · Ningaloo Coast",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Red_lionfish_near_Gilli_Banta_Island.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Pez león",
+        "en": "Highlight: Lionfish"
+      },
+      "alt": {
+        "es": "Pez león — fauna y buceo en Navy Pier",
+        "en": "Lionfish — marine life & diving at Navy Pier"
+      },
+      "credit": "Wikimedia Commons · Pterois",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Similan_Dive_Center_-_great_whale_shark.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón ballena",
+        "en": "Highlight: Whale shark"
+      },
+      "alt": {
+        "es": "Tiburón ballena — fauna y buceo en Navy Pier",
+        "en": "Whale shark — marine life & diving at Navy Pier"
+      },
+      "credit": "Wikimedia Commons · Whale shark",
+      "width": 1000,
+      "height": 500
+    }
+  ],
+  "marineLifeDetailed": [
+    {
+      "id": "wobbegong",
+      "name": {
+        "es": "Tiburón alfombra, pez piedra y pez león",
+        "en": "Wobbegong shark, stonefish & lionfish"
+      },
+      "category": "macro",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Learmonth / Exmouth (LEA)",
+    "transferTime": {
+      "es": "Acceso coordinado con centros de buceo en Exmouth, Australia Occidental.",
+      "en": "Access arranged through local dive centers in Exmouth, Western Australia."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de salida entre inmersiones.",
+      "en": "Surface interval aboard the boat or at the shore base between dives."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 135,
+      "max": 200,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y confirma equipo requerido según temperatura del agua.",
+      "en": "Book ahead in peak season and confirm thermal gear requirements for the water temperature."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Australia",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/australia/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Navy Pier (Exmouth, Australia Occidental).",
+          "en": "Official directory of verified PADI dive centers operating trips to Navy Pier (Exmouth, Western Australia)."
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

@@ -1,8 +1,14 @@
 ---
 import { ALL_DIVE_TYPES, CERT_ORDER } from '../lib/spots/filters';
 import { formatCertLabel, formatDiveTypeLabel } from '../lib/spots/labels';
+import { readFile } from 'node:fs/promises';
+import path from 'node:path';
+import type { SpotsIndexGeoJSON } from '../types/dive-site';
 import MonthTimeline from './MonthTimeline.astro';
 import DiveTypeIcon from './DiveTypeIcon.astro';
+
+const indexRaw = await readFile(path.join(process.cwd(), 'src', 'data', 'spots-index.geojson'), 'utf8');
+const spotsIndex = JSON.parse(indexRaw) as SpotsIndexGeoJSON;
 ---
 
 <section
@@ -13,8 +19,8 @@ import DiveTypeIcon from './DiveTypeIcon.astro';
 >
   <div class="spot-list-view__inner">
     <div class="spot-list-view__header">
-      <h1 class="spot-list-view__title" data-list-title>Destinos de buceo</h1>
-      <p class="spot-list-view__subtitle" data-list-count aria-live="polite"></p>
+      <h2 class="spot-list-view__title" data-list-title>Destinos de buceo</h2>
+      <p class="spot-list-view__subtitle" data-list-count aria-live="polite">{spotsIndex.features.length} sitios encontrados</p>
     </div>
     <p class="spot-list-view__filter-summary" data-list-filter-summary aria-live="polite"></p>
 
@@ -64,7 +70,17 @@ import DiveTypeIcon from './DiveTypeIcon.astro';
       <button type="button" class="list-filters__clear" data-list-clear hidden>Limpiar filtros</button>
     </div>
 
-    <div class="spot-list-view__groups" data-spot-list-groups></div>
+    <div class="spot-list-view__groups" data-spot-list-groups>
+      <ul class="sr-only" aria-label="Índice de destinos de buceo">
+        {spotsIndex.features.map((feature) => (
+          <li>
+            <a href={`/sitio/${encodeURIComponent(feature.properties.id)}/`}>
+              {feature.properties.name} — {feature.properties.country.es}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
 
     <div class="spot-list-view__empty" data-list-empty hidden>
       <p class="filter-empty__title" data-list-empty-title>No hay sitios que coincidan</p>

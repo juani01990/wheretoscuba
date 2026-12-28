@@ -1,0 +1,256 @@
+{
+  "id": "zakynthos-keri-caves",
+  "name": "Keri Caves",
+  "country": {
+    "es": "Grecia",
+    "en": "Greece"
+  },
+  "region": {
+    "es": "Zante, Islas Jónicas",
+    "en": "Zakynthos, Ionian Islands"
+  },
+  "coordinates": [
+    20.8225,
+    37.6561
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 5,
+    "avg": 14,
+    "max": 24
+  },
+  "types": [
+    "cavern_cenote",
+    "wall"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "shoulder"
+    },
+    {
+      "month": 2,
+      "rating": "shoulder"
+    },
+    {
+      "month": 3,
+      "rating": "shoulder"
+    },
+    {
+      "month": 4,
+      "rating": "shoulder"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "peak"
+    },
+    {
+      "month": 10,
+      "rating": "good"
+    },
+    {
+      "month": 11,
+      "rating": "shoulder"
+    },
+    {
+      "month": 12,
+      "rating": "shoulder"
+    }
+  ],
+  "summary": {
+    "es": "Arcos, grutas y cavernas de roca caliza en aguas jónicas color cobalto con haces de luz natural y avistamientos ocasionales de tortuga boba.",
+    "en": "Limestone arches and sunlit caverns in cobalt-blue Ionian waters with dramatic light beams and occasional loggerhead sea turtles."
+  },
+  "headingDeg": 25,
+  "cameraPreset": {
+    "zoom": 4,
+    "pitch": 22,
+    "headingDeg": 25
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 20,
+      "depthM": 4.5
+    },
+    {
+      "distancePct": 40,
+      "depthM": 14
+    },
+    {
+      "distancePct": 65,
+      "depthM": 24
+    },
+    {
+      "distancePct": 85,
+      "depthM": 19
+    },
+    {
+      "distancePct": 100,
+      "depthM": 5
+    }
+  ],
+  "current": "none",
+  "entryTypes": [
+    "boat"
+  ],
+  "nearestChamberKm": 18,
+  "bestFor": [
+    "beginners",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Excelente visibilidad y agua cálida en verano (24–27 °C).",
+      "Geología espectacular de cavernas abiertas y arcos.",
+      "Apto para buceadores recreativos."
+    ],
+    "en": [
+      "Superb visibility and warm summer water (24–27 °C).",
+      "Dramatic open caverns and natural limestone arches.",
+      "Accessible to recreational divers."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Menor densidad de peces que en reservas tropicales.",
+      "Bastante tráfico náutico en julio y agosto."
+    ],
+    "en": [
+      "Lower fish density than tropical marine reserves.",
+      "Busy tourist boat traffic in July and August."
+    ]
+  },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Zakintos_-_panorama.jpg/1280px-Zakintos_-_panorama.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Keri Caves — vista real del destino",
+        "en": "Keri Caves — real destination highlight"
+      },
+      "alt": {
+        "es": "Keri Caves, Zante, Islas Jónicas (Grecia)",
+        "en": "Keri Caves, Zakynthos, Ionian Islands (Greece)"
+      },
+      "credit": "Wikimedia Commons · Zakynthos",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/2019_Dimos_Zakynthou.png/1280px-2019_Dimos_Zakynthou.png",
+      "type": "underwater",
+      "caption": {
+        "es": "Keri Caves — vista real del destino",
+        "en": "Keri Caves — real destination highlight"
+      },
+      "alt": {
+        "es": "Keri Caves, Zante, Islas Jónicas (Grecia)",
+        "en": "Keri Caves, Zakynthos, Ionian Islands (Greece)"
+      },
+      "credit": "Wikimedia Commons · Zakynthos",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/3840px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga carey",
+        "en": "Highlight: Hawksbill sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga carey — fauna y buceo en Keri Caves",
+        "en": "Hawksbill sea turtle — marine life & diving at Keri Caves"
+      },
+      "credit": "Wikimedia Commons · Hawksbill sea turtle",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Mero_%28Epinephelus_marginatus%29%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-15%2C_DD_34.jpg/3840px-Mero_%28Epinephelus_marginatus%29%2C_Cabo_de_Palos%2C_Espa%C3%B1a%2C_2022-07-15%2C_DD_34.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Mero mediterráneo",
+        "en": "Highlight: Dusky grouper"
+      },
+      "alt": {
+        "es": "Mero mediterráneo — fauna y buceo en Keri Caves",
+        "en": "Dusky grouper — marine life & diving at Keri Caves"
+      },
+      "credit": "Wikimedia Commons · Dusky grouper",
+      "width": 1280,
+      "height": 853
+    }
+  ],
+  "marineLifeDetailed": [
+    {
+      "id": "caretta-greece",
+      "name": {
+        "es": "Tortuga boba y pulpos",
+        "en": "Loggerhead turtle & octopuses"
+      },
+      "category": "turtle",
+      "probability": "seasonal"
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Zakynthos (ZTH)",
+    "transferTime": {
+      "es": "Acceso coordinado con centros de buceo en Zante, Islas Jónicas.",
+      "en": "Access arranged through local dive centers in Zakynthos, Ionian Islands."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de salida entre inmersiones.",
+      "en": "Surface interval aboard the boat or at the shore base between dives."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 70,
+      "max": 120,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y confirma equipo requerido según temperatura del agua.",
+      "en": "Book ahead in peak season and confirm thermal gear requirements for the water temperature."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Greece",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/greece/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Keri Caves (Zante, Islas Jónicas).",
+          "en": "Official directory of verified PADI dive centers operating trips to Keri Caves (Zakynthos, Ionian Islands)."
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

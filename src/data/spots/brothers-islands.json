@@ -113,5 +113,162 @@
       "distancePct": 100,
       "depthM": 35.2
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Tihama_on_the_Red_Sea_near_Khaukha%2C_Yemen.jpg/1280px-Tihama_on_the_Red_Sea_near_Khaukha%2C_Yemen.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Brothers Islands — vista real del destino",
+        "en": "Brothers Islands — real destination highlight"
+      },
+      "alt": {
+        "es": "Brothers Islands, Mar Rojo Sur (Egipto)",
+        "en": "Brothers Islands, Southern Red Sea (Egypt)"
+      },
+      "credit": "Wikimedia Commons · Red Sea"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Empty_Coast_in_Farasan_Island.jpg/1280px-Empty_Coast_in_Farasan_Island.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Brothers Islands — vista real del destino",
+        "en": "Brothers Islands — real destination highlight"
+      },
+      "alt": {
+        "es": "Brothers Islands, Mar Rojo Sur (Egipto)",
+        "en": "Brothers Islands, Southern Red Sea (Egypt)"
+      },
+      "credit": "Wikimedia Commons · Red Sea"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Oceanic_Whitetip_Shark_%28cropped%29.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón oceánico de puntas blancas",
+        "en": "Highlight: Oceanic whitetip shark"
+      },
+      "alt": {
+        "es": "Tiburón oceánico de puntas blancas — fauna y buceo en Brothers Islands",
+        "en": "Oceanic whitetip shark — marine life & diving at Brothers Islands"
+      },
+      "credit": "Wikimedia Commons · Oceanic whitetip shark",
+      "width": 1280,
+      "height": 780
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Scalloped_hammerhead_shark_%28Sphyrna_lewini%29_Costa_Rica_%28cropped%29.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón martillo festoneado",
+        "en": "Highlight: Scalloped hammerhead"
+      },
+      "alt": {
+        "es": "Tiburón martillo festoneado — fauna y buceo en Brothers Islands",
+        "en": "Scalloped hammerhead — marine life & diving at Brothers Islands"
+      },
+      "credit": "Wikimedia Commons · Scalloped hammerhead",
+      "width": 1280,
+      "height": 786
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "wreck_lovers",
+    "shark_seekers",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Mar Rojo Sur (Egipto) con profundidades entre 12 y 40 m.",
+      "Estructura sumergida de gran interés histórico y abundante vida marina residente.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Southern Red Sea (Egypt) spanning 12 to 40 m.",
+      "Historic submerged structure rich with resident marine life.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 40 m): controlar bien consumo y tiempo de fondo.",
+      "Conviene confirmar visibilidad y estado del mar con el centro local antes de salir."
+    ],
+    "en": [
+      "Deep profile (up to 40 m): monitor air consumption and no-decompression limits.",
+      "Check local visibility and sea conditions with your dive shop before departure."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "eagle-ray",
+      "name": {
+        "es": "Raya águila en el azul",
+        "en": "Spotted eagle ray in the blue"
+      },
+      "category": "ray",
+      "probability": "seasonal"
+    },
+    {
+      "id": "gorgonian-life",
+      "name": {
+        "es": "Peces de pared entre gorgonias",
+        "en": "Wall fish among sea fans"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "reef-shark",
+      "name": {
+        "es": "Tiburón de arrecife",
+        "en": "Reef shark"
+      },
+      "category": "shark",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Mar Rojo Sur.",
+      "en": "Boat departure arranged through local dive centers in Southern Red Sea."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Egypt",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/egypt/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Brothers Islands (Mar Rojo Sur).",
+          "en": "Official directory of verified PADI dive centers operating trips to Brothers Islands (Southern Red Sea)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

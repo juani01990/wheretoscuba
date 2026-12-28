@@ -1,0 +1,258 @@
+{
+  "id": "similan-elephant-head-rock",
+  "name": "Elephant Head Rock",
+  "country": {
+    "es": "Tailandia",
+    "en": "Thailand"
+  },
+  "region": {
+    "es": "Islas Similan, Mar de Andamán",
+    "en": "Similan Islands, Andaman Sea"
+  },
+  "coordinates": [
+    97.6386,
+    8.6347
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 10,
+    "avg": 22,
+    "max": 35
+  },
+  "types": [
+    "pinnacle",
+    "drift",
+    "reef"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "shoulder"
+    },
+    {
+      "month": 6,
+      "rating": "shoulder"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "shoulder"
+    },
+    {
+      "month": 9,
+      "rating": "shoulder"
+    },
+    {
+      "month": 10,
+      "rating": "shoulder"
+    },
+    {
+      "month": 11,
+      "rating": "good"
+    },
+    {
+      "month": 12,
+      "rating": "good"
+    }
+  ],
+  "summary": {
+    "es": "Gigantescos bloques de granito apilados que forman pasadizos y arcos sumergidos con excelente visibilidad en el parque nacional de las islas Similan.",
+    "en": "Colossal granite boulders stacked into underwater swim-throughs and arches bathed in clear Andaman Sea visibility."
+  },
+  "headingDeg": 25,
+  "cameraPreset": {
+    "zoom": 4,
+    "pitch": 22,
+    "headingDeg": 25
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 20,
+      "depthM": 9
+    },
+    {
+      "distancePct": 40,
+      "depthM": 22
+    },
+    {
+      "distancePct": 65,
+      "depthM": 35
+    },
+    {
+      "distancePct": 85,
+      "depthM": 28.5
+    },
+    {
+      "distancePct": 100,
+      "depthM": 10
+    }
+  ],
+  "current": "moderate",
+  "entryTypes": [
+    "liveaboard",
+    "boat"
+  ],
+  "nearestChamberKm": 95,
+  "bestFor": [
+    "photographers",
+    "drift_lovers"
+  ],
+  "pros": {
+    "es": [
+      "Topografía espectacular de cañones y túneles de granito.",
+      "Agua cálida (27–29 °C) y visibilidad frecuente de 25–30 m.",
+      "Ideal en vida a bordo junto a Richelieu Rock."
+    ],
+    "en": [
+      "Dramatic granite canyon and swim-through topography.",
+      "Warm water (27–29 °C) and frequent 25–30 m visibility.",
+      "Pairs effortlessly with Richelieu Rock on liveaboards."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Parque cerrado de mayo a octubre por el monzón.",
+      "Corrientes impredecibles entre los bloques de roca."
+    ],
+    "en": [
+      "National park closed May–October for monsoon season.",
+      "Swirling currents can run between granite boulders."
+    ]
+  },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Similan_islands.png/1280px-Similan_islands.png",
+      "type": "underwater",
+      "caption": {
+        "es": "Elephant Head Rock — vista real del destino",
+        "en": "Elephant Head Rock — real destination highlight"
+      },
+      "alt": {
+        "es": "Elephant Head Rock, Islas Similan, Mar de Andamán (Tailandia)",
+        "en": "Elephant Head Rock, Similan Islands, Andaman Sea (Thailand)"
+      },
+      "credit": "Wikimedia Commons · Similan Islands",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Similan_Island_01_%28MK%29.jpg/1280px-Similan_Island_01_%28MK%29.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Elephant Head Rock — vista real del destino",
+        "en": "Elephant Head Rock — real destination highlight"
+      },
+      "alt": {
+        "es": "Elephant Head Rock, Islas Similan, Mar de Andamán (Tailandia)",
+        "en": "Elephant Head Rock, Similan Islands, Andaman Sea (Thailand)"
+      },
+      "credit": "Wikimedia Commons · Similan Islands",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Gran_barracuda_%28Sphyraena_barracuda%29%2C_Yeda%2C_Arabia_Saudita%2C_2025-05-20%2C_DD_118.jpg/3840px-Gran_barracuda_%28Sphyraena_barracuda%29%2C_Yeda%2C_Arabia_Saudita%2C_2025-05-20%2C_DD_118.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Gran barracuda",
+        "en": "Highlight: Great barracuda"
+      },
+      "alt": {
+        "es": "Gran barracuda — fauna y buceo en Elephant Head Rock",
+        "en": "Great barracuda — marine life & diving at Elephant Head Rock"
+      },
+      "credit": "Wikimedia Commons · Great barracuda",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Red_lionfish_near_Gilli_Banta_Island.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Pez león",
+        "en": "Highlight: Lionfish"
+      },
+      "alt": {
+        "es": "Pez león — fauna y buceo en Elephant Head Rock",
+        "en": "Lionfish — marine life & diving at Elephant Head Rock"
+      },
+      "credit": "Wikimedia Commons · Pterois",
+      "width": 1280,
+      "height": 960
+    }
+  ],
+  "marineLifeDetailed": [
+    {
+      "id": "similan-barracuda",
+      "name": {
+        "es": "Barracudas, jureles y peces león",
+        "en": "Barracuda, jacks & lionfish"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Phuket (HKT)",
+    "transferTime": {
+      "es": "Acceso coordinado con centros de buceo en Islas Similan, Mar de Andamán.",
+      "en": "Access arranged through local dive centers in Similan Islands, Andaman Sea."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de salida entre inmersiones.",
+      "en": "Surface interval aboard the boat or at the shore base between dives."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 130,
+      "max": 210,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y confirma equipo requerido según temperatura del agua.",
+      "en": "Book ahead in peak season and confirm thermal gear requirements for the water temperature."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Thailand",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/thailand/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Elephant Head Rock (Islas Similan, Mar de Andamán).",
+          "en": "Official directory of verified PADI dive centers operating trips to Elephant Head Rock (Similan Islands, Andaman Sea)."
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

@@ -111,5 +111,153 @@
       "distancePct": 100,
       "depthM": 11
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Chuuk_islands_%28satellite%29.JPG/1280px-Chuuk_islands_%28satellite%29.JPG",
+      "type": "underwater",
+      "caption": {
+        "es": "Fujikawa Maru — vista real del destino",
+        "en": "Fujikawa Maru — real destination highlight"
+      },
+      "alt": {
+        "es": "Fujikawa Maru, Laguna de Chuuk (Truk) (Micronesia)",
+        "en": "Fujikawa Maru, Chuuk (Truk) Lagoon (Micronesia)"
+      },
+      "credit": "Wikimedia Commons · Chuuk Lagoon"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Truk_Islanders_in_full_dress_%28circa_1930s%29.jpg/1280px-Truk_Islanders_in_full_dress_%28circa_1930s%29.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Fujikawa Maru — vista real del destino",
+        "en": "Fujikawa Maru — real destination highlight"
+      },
+      "alt": {
+        "es": "Fujikawa Maru, Laguna de Chuuk (Truk) (Micronesia)",
+        "en": "Fujikawa Maru, Chuuk (Truk) Lagoon (Micronesia)"
+      },
+      "credit": "Wikimedia Commons · Chuuk Lagoon"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Pez_murci%C3%A9lago_orbicular_%28Platax_orbicularis%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-19%2C_DD_01.jpg/1280px-Pez_murci%C3%A9lago_orbicular_%28Platax_orbicularis%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-19%2C_DD_01.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Pez murciélago",
+        "en": "Highlight: Orbicular batfish"
+      },
+      "alt": {
+        "es": "Pez murciélago — fauna y buceo en Fujikawa Maru",
+        "en": "Orbicular batfish — marine life & diving at Fujikawa Maru"
+      },
+      "credit": "Wikimedia Commons · Platax orbicularis",
+      "width": 1280,
+      "height": 927
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — fauna y buceo en Fujikawa Maru",
+        "en": "Coral reef — marine life & diving at Fujikawa Maru"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "wreck_lovers",
+    "photographers",
+    "liveaboard_fans"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Laguna de Chuuk (Truk) (Micronesia) con profundidades entre 10 y 35 m.",
+      "Estructura sumergida de gran interés histórico y abundante vida marina residente.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Chuuk (Truk) Lagoon (Micronesia) spanning 10 to 35 m.",
+      "Historic submerged structure rich with resident marine life.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 35 m): controlar bien consumo y tiempo de fondo.",
+      "Conviene confirmar visibilidad y estado del mar con el centro local antes de salir."
+    ],
+    "en": [
+      "Deep profile (up to 35 m): monitor air consumption and no-decompression limits.",
+      "Check local visibility and sea conditions with your dive shop before departure."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "batfish-wreck",
+      "name": {
+        "es": "Peces murciélago y pargos residentes",
+        "en": "Resident batfish & snappers"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "moray-eel",
+      "name": {
+        "es": "Morenas y meros en estructura",
+        "en": "Moray eels & groupers on hull"
+      },
+      "category": "reef_fish",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Laguna de Chuuk (Truk).",
+      "en": "Boat departure arranged through local dive centers in Chuuk (Truk) Lagoon."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Micronesia",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/micronesia/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Fujikawa Maru (Laguna de Chuuk (Truk)).",
+          "en": "Official directory of verified PADI dive centers operating trips to Fujikawa Maru (Chuuk (Truk) Lagoon)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

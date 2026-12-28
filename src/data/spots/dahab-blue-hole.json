@@ -112,5 +112,161 @@
       "distancePct": 100,
       "depthM": 49.3
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Blue_Whole%2C_Dahab.jpg/1280px-Blue_Whole%2C_Dahab.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Dahab Blue Hole — vista real del destino",
+        "en": "Dahab Blue Hole — real destination highlight"
+      },
+      "alt": {
+        "es": "Dahab Blue Hole, Sinaí, Mar Rojo (Egipto)",
+        "en": "Dahab Blue Hole, Sinai, Red Sea (Egypt)"
+      },
+      "credit": "Wikimedia Commons · Blue Hole (Red Sea)"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Dahab_Blue_Hole_Arc_2009.jpg/1280px-Dahab_Blue_Hole_Arc_2009.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Dahab Blue Hole — vista real del destino",
+        "en": "Dahab Blue Hole — real destination highlight"
+      },
+      "alt": {
+        "es": "Dahab Blue Hole, Sinaí, Mar Rojo (Egipto)",
+        "en": "Dahab Blue Hole, Sinai, Red Sea (Egypt)"
+      },
+      "credit": "Wikimedia Commons · Blue Hole (Red Sea)"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Red_lionfish_near_Gilli_Banta_Island.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Pez león",
+        "en": "Highlight: Lionfish"
+      },
+      "alt": {
+        "es": "Pez león — fauna y buceo en Dahab Blue Hole",
+        "en": "Lionfish — marine life & diving at Dahab Blue Hole"
+      },
+      "credit": "Wikimedia Commons · Pterois",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — fauna y buceo en Dahab Blue Hole",
+        "en": "Coral reef — marine life & diving at Dahab Blue Hole"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "current": "none",
+  "entryTypes": [
+    "walk"
+  ],
+  "bestFor": [
+    "photographers",
+    "liveaboard_fans"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Sinaí, Mar Rojo (Egipto) con profundidades entre 10 y 56 m.",
+      "Visibilidad excepcional y formaciones geológicas únicas en agua protegida.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Sinai, Red Sea (Egypt) spanning 10 to 56 m.",
+      "Exceptional clarity and unique geological formations in sheltered water.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 56 m): controlar bien consumo y tiempo de fondo.",
+      "Entorno bajo techo que exige buen control de flotabilidad y guía certificado."
+    ],
+    "en": [
+      "Deep profile (up to 56 m): monitor air consumption and no-decompression limits.",
+      "Overhead environment requiring careful buoyancy control and a certified guide."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "eagle-ray",
+      "name": {
+        "es": "Raya águila en el azul",
+        "en": "Spotted eagle ray in the blue"
+      },
+      "category": "ray",
+      "probability": "seasonal"
+    },
+    {
+      "id": "gorgonian-life",
+      "name": {
+        "es": "Peces de pared entre gorgonias",
+        "en": "Wall fish among sea fans"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "blind-crustacean",
+      "name": {
+        "es": "Fauna adaptada a baja luz",
+        "en": "Low-light cavern fauna"
+      },
+      "category": "macro",
+      "probability": "seasonal"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Acceso terrestre sencillo desde la zona de Sinaí, Mar Rojo.",
+      "en": "Straightforward overland access from the Sinai, Red Sea area."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Egypt",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/egypt/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Dahab Blue Hole (Sinaí, Mar Rojo).",
+          "en": "Official directory of verified PADI dive centers operating trips to Dahab Blue Hole (Sinai, Red Sea)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

@@ -113,5 +113,160 @@
       "distancePct": 100,
       "depthM": 4
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Giant_Tortoise.JPG/1280px-Giant_Tortoise.JPG",
+      "type": "underwater",
+      "caption": {
+        "es": "Cousin Island — vista real del destino",
+        "en": "Cousin Island — real destination highlight"
+      },
+      "alt": {
+        "es": "Cousin Island, Islas Interiores, Praslin (Seychelles)",
+        "en": "Cousin Island, Inner Islands, Praslin (Seychelles)"
+      },
+      "credit": "Wikimedia Commons · Cousin Island"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/White-tailed_tropicbird_%28Phaethon_lepturus%29.jpg/1280px-White-tailed_tropicbird_%28Phaethon_lepturus%29.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Cousin Island — vista real del destino",
+        "en": "Cousin Island — real destination highlight"
+      },
+      "alt": {
+        "es": "Cousin Island, Islas Interiores, Praslin (Seychelles)",
+        "en": "Cousin Island, Inner Islands, Praslin (Seychelles)"
+      },
+      "credit": "Wikimedia Commons · Cousin Island"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/1280px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga carey",
+        "en": "Highlight: Hawksbill sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga carey — fauna y buceo en Cousin Island",
+        "en": "Hawksbill sea turtle — marine life & diving at Cousin Island"
+      },
+      "credit": "Wikimedia Commons · Hawksbill sea turtle",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — fauna y buceo en Cousin Island",
+        "en": "Coral reef — marine life & diving at Cousin Island"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "beginners",
+    "shark_seekers",
+    "macro_lovers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Islas Interiores, Praslin (Seychelles) con profundidades entre 8 y 24 m.",
+      "Alta probabilidad de encuentros con fauna pelágica en temporada.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Inner Islands, Praslin (Seychelles) spanning 8 to 24 m.",
+      "Strong odds of pelagic encounters during peak season.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Conviene confirmar visibilidad y estado del mar con el centro local antes de salir."
+    ],
+    "en": [
+      "Check local visibility and sea conditions with your dive shop before departure."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "sea-turtle",
+      "name": {
+        "es": "Tortuga carey / verde",
+        "en": "Hawksbill / green sea turtle"
+      },
+      "category": "turtle",
+      "probability": "high"
+    },
+    {
+      "id": "tropical-reef",
+      "name": {
+        "es": "Peces ángel, loro y anthias",
+        "en": "Angelfish, parrotfish & anthias"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "reef-shark",
+      "name": {
+        "es": "Tiburón de arrecife",
+        "en": "Reef shark"
+      },
+      "category": "shark",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Islas Interiores, Praslin.",
+      "en": "Boat departure arranged through local dive centers in Inner Islands, Praslin."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Seychelles",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/seychelles/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Cousin Island (Islas Interiores, Praslin).",
+          "en": "Official directory of verified PADI dive centers operating trips to Cousin Island (Inner Islands, Praslin)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

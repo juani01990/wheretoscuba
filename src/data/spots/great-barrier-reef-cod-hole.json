@@ -1,0 +1,256 @@
+{
+  "id": "great-barrier-reef-cod-hole",
+  "name": "Cod Hole",
+  "country": {
+    "es": "Australia",
+    "en": "Australia"
+  },
+  "region": {
+    "es": "Ribbon Reefs, Gran Barrera de Coral",
+    "en": "Ribbon Reefs, Great Barrier Reef"
+  },
+  "coordinates": [
+    145.6611,
+    -14.6667
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 10,
+    "avg": 18,
+    "max": 25
+  },
+  "types": [
+    "reef",
+    "pelagic"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "shoulder"
+    },
+    {
+      "month": 2,
+      "rating": "shoulder"
+    },
+    {
+      "month": 3,
+      "rating": "shoulder"
+    },
+    {
+      "month": 4,
+      "rating": "shoulder"
+    },
+    {
+      "month": 5,
+      "rating": "shoulder"
+    },
+    {
+      "month": 6,
+      "rating": "good"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "peak"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "good"
+    },
+    {
+      "month": 12,
+      "rating": "shoulder"
+    }
+  ],
+  "summary": {
+    "es": "Sitio legendario del norte de la Gran Barrera de Coral famoso por sus enormes meros patata residentes que nadan con calma junto a los buceadores.",
+    "en": "Legendary northern Great Barrier Reef site famous for giant resident potato cod (groupers) that cruise calmly beside divers."
+  },
+  "headingDeg": 25,
+  "cameraPreset": {
+    "zoom": 4,
+    "pitch": 22,
+    "headingDeg": 25
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 20,
+      "depthM": 9
+    },
+    {
+      "distancePct": 40,
+      "depthM": 18
+    },
+    {
+      "distancePct": 65,
+      "depthM": 25
+    },
+    {
+      "distancePct": 85,
+      "depthM": 21.5
+    },
+    {
+      "distancePct": 100,
+      "depthM": 10
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "liveaboard"
+  ],
+  "nearestChamberKm": 280,
+  "bestFor": [
+    "beginners",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Corales remotos en mucho mejor estado que en los arrecifes cercanos a Cairns.",
+      "Encuentros seguros y cercanos con enormes meros patata.",
+      "Excelente visibilidad en invierno austral."
+    ],
+    "en": [
+      "Remote Ribbon Reef corals in far better health than inner reefs.",
+      "Up-close encounters with giant resident potato cod.",
+      "Clear visibility during the dry austral winter."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Accesible casi exclusivamente mediante liveaboard.",
+      "Costo elevado por la lejanía desde puerto."
+    ],
+    "en": [
+      "Accessible almost exclusively via multi-day liveaboard.",
+      "Higher cost due to remote northern reef location."
+    ]
+  },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/ISS-45_StoryOfWater%2C_Great_Barrier_Reef%2C_Australia.jpg/1280px-ISS-45_StoryOfWater%2C_Great_Barrier_Reef%2C_Australia.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Cod Hole — vista real del destino",
+        "en": "Cod Hole — real destination highlight"
+      },
+      "alt": {
+        "es": "Cod Hole, Ribbon Reefs, Gran Barrera de Coral (Australia)",
+        "en": "Cod Hole, Ribbon Reefs, Great Barrier Reef (Australia)"
+      },
+      "credit": "Wikimedia Commons · Great Barrier Reef",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Part_of_Great_Barrier_Reef_from_Helicopter.jpg/1280px-Part_of_Great_Barrier_Reef_from_Helicopter.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Cod Hole — vista real del destino",
+        "en": "Cod Hole — real destination highlight"
+      },
+      "alt": {
+        "es": "Cod Hole, Ribbon Reefs, Gran Barrera de Coral (Australia)",
+        "en": "Cod Hole, Ribbon Reefs, Great Barrier Reef (Australia)"
+      },
+      "credit": "Wikimedia Commons · Great Barrier Reef",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — fauna y buceo en Cod Hole",
+        "en": "Coral reef — marine life & diving at Cod Hole"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Carcharhinus_amblyrhynchos_59687414.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón gris de arrecife",
+        "en": "Highlight: Grey reef shark"
+      },
+      "alt": {
+        "es": "Tiburón gris de arrecife — fauna y buceo en Cod Hole",
+        "en": "Grey reef shark — marine life & diving at Cod Hole"
+      },
+      "credit": "Wikimedia Commons · Grey reef shark",
+      "width": 1280,
+      "height": 960
+    }
+  ],
+  "marineLifeDetailed": [
+    {
+      "id": "potato-cod",
+      "name": {
+        "es": "Mero patata gigante y tiburón de arrecife",
+        "en": "Potato cod & reef sharks"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Cairns (CNS)",
+    "transferTime": {
+      "es": "Acceso coordinado con centros de buceo en Ribbon Reefs, Gran Barrera de Coral.",
+      "en": "Access arranged through local dive centers in Ribbon Reefs, Great Barrier Reef."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de salida entre inmersiones.",
+      "en": "Surface interval aboard the boat or at the shore base between dives."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 260,
+      "max": 390,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y confirma equipo requerido según temperatura del agua.",
+      "en": "Book ahead in peak season and confirm thermal gear requirements for the water temperature."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Australia",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/australia/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Cod Hole (Ribbon Reefs, Gran Barrera de Coral).",
+          "en": "Official directory of verified PADI dive centers operating trips to Cod Hole (Ribbon Reefs, Great Barrier Reef)."
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

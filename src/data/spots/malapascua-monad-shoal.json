@@ -1,0 +1,256 @@
+{
+  "id": "malapascua-monad-shoal",
+  "name": "Monad Shoal",
+  "country": {
+    "es": "Filipinas",
+    "en": "Philippines"
+  },
+  "region": {
+    "es": "Isla Malapascua, Cebú",
+    "en": "Malapascua Island, Cebu"
+  },
+  "coordinates": [
+    124.1972,
+    11.3075
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 16,
+    "avg": 26,
+    "max": 32
+  },
+  "types": [
+    "pelagic",
+    "pinnacle"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "good"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "shoulder"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "shoulder"
+    },
+    {
+      "month": 9,
+      "rating": "shoulder"
+    },
+    {
+      "month": 10,
+      "rating": "shoulder"
+    },
+    {
+      "month": 11,
+      "rating": "good"
+    },
+    {
+      "month": 12,
+      "rating": "good"
+    }
+  ],
+  "summary": {
+    "es": "El lugar más confiable del planeta para observar tiburones zorro pelágicos al amanecer mientras acuden a las estaciones de limpieza del banco sumergido.",
+    "en": "The world’s most reliable dive site to encounter pelagic thresher sharks visiting submerged cleaning stations at dawn."
+  },
+  "headingDeg": 25,
+  "cameraPreset": {
+    "zoom": 4,
+    "pitch": 22,
+    "headingDeg": 25
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 20,
+      "depthM": 14.4
+    },
+    {
+      "distancePct": 40,
+      "depthM": 26
+    },
+    {
+      "distancePct": 65,
+      "depthM": 32
+    },
+    {
+      "distancePct": 85,
+      "depthM": 29
+    },
+    {
+      "distancePct": 100,
+      "depthM": 16
+    }
+  ],
+  "current": "moderate",
+  "entryTypes": [
+    "boat"
+  ],
+  "nearestChamberKm": 135,
+  "bestFor": [
+    "photographers",
+    "shark_seekers"
+  ],
+  "pros": {
+    "es": [
+      "Altísima probabilidad de ver tiburones zorro al amanecer.",
+      "Ambiente isleño dedicado casi exclusivamente al buceo.",
+      "Fácil combinar con inmersiones macro cercanas."
+    ],
+    "en": [
+      "Unmatched probability of dawn thresher shark sightings.",
+      "Charming island community centered around scuba diving.",
+      "Pairs easily with nearby macro reef dives."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Salidas muy tempranas (alrededor de las 4:30–5:00 AM).",
+      "Sin uso de flash ni linternas frente a los tiburones por protocolo de conservación."
+    ],
+    "en": [
+      "Very early boat departures (around 4:30–5:00 AM).",
+      "No strobes or torches allowed near sharks under conservation rules."
+    ]
+  },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Malapascua_%28island%29%2C_Tropical_lagoon%2C_Pure_tropical_bliss%2C_Philippines.jpg/1280px-Malapascua_%28island%29%2C_Tropical_lagoon%2C_Pure_tropical_bliss%2C_Philippines.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Monad Shoal — vista real del destino",
+        "en": "Monad Shoal — real destination highlight"
+      },
+      "alt": {
+        "es": "Monad Shoal, Isla Malapascua, Cebú (Filipinas)",
+        "en": "Monad Shoal, Malapascua Island, Cebu (Philippines)"
+      },
+      "credit": "Wikimedia Commons · Malapascua",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Malapascua_Island%2C_Sunset_on_the_beach_with_palms%2C_Philippines.jpg/1280px-Malapascua_Island%2C_Sunset_on_the_beach_with_palms%2C_Philippines.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Monad Shoal — vista real del destino",
+        "en": "Monad Shoal — real destination highlight"
+      },
+      "alt": {
+        "es": "Monad Shoal, Isla Malapascua, Cebú (Filipinas)",
+        "en": "Monad Shoal, Malapascua Island, Cebu (Philippines)"
+      },
+      "credit": "Wikimedia Commons · Malapascua",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Pelagic_thresher_shark_%28Alopias_pelagicus%29.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón zorro",
+        "en": "Highlight: Thresher shark"
+      },
+      "alt": {
+        "es": "Tiburón zorro — fauna y buceo en Monad Shoal",
+        "en": "Thresher shark — marine life & diving at Monad Shoal"
+      },
+      "credit": "Wikimedia Commons · Thresher shark",
+      "width": 1280,
+      "height": 1599
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Dharavandhoo_Thila_-_Manata_Black_Pearl.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Manta raya de arrecife",
+        "en": "Highlight: Reef manta ray"
+      },
+      "alt": {
+        "es": "Manta raya de arrecife — fauna y buceo en Monad Shoal",
+        "en": "Reef manta ray — marine life & diving at Monad Shoal"
+      },
+      "credit": "Wikimedia Commons · Reef manta ray",
+      "width": 1029,
+      "height": 683
+    }
+  ],
+  "marineLifeDetailed": [
+    {
+      "id": "thresher-malapascua",
+      "name": {
+        "es": "Tiburón zorro pelágico",
+        "en": "Pelagic thresher shark"
+      },
+      "category": "shark",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Cebú (CEB)",
+    "transferTime": {
+      "es": "Acceso coordinado con centros de buceo en Isla Malapascua, Cebú.",
+      "en": "Access arranged through local dive centers in Malapascua Island, Cebu."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de salida entre inmersiones.",
+      "en": "Surface interval aboard the boat or at the shore base between dives."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 85,
+      "max": 145,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y confirma equipo requerido según temperatura del agua.",
+      "en": "Book ahead in peak season and confirm thermal gear requirements for the water temperature."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Philippines",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/philippines/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Monad Shoal (Isla Malapascua, Cebú).",
+          "en": "Official directory of verified PADI dive centers operating trips to Monad Shoal (Malapascua Island, Cebu)."
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

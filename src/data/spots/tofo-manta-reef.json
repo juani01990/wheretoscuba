@@ -1,0 +1,257 @@
+{
+  "id": "tofo-manta-reef",
+  "name": "Manta Reef",
+  "country": {
+    "es": "Mozambique",
+    "en": "Mozambique"
+  },
+  "region": {
+    "es": "Praia do Tofo, Inhambane",
+    "en": "Tofo Beach, Inhambane"
+  },
+  "coordinates": [
+    35.5653,
+    -23.8542
+  ],
+  "minCert": "advanced",
+  "depthM": {
+    "min": 18,
+    "avg": 23,
+    "max": 28
+  },
+  "types": [
+    "pelagic",
+    "reef",
+    "drift"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "peak"
+    },
+    {
+      "month": 2,
+      "rating": "peak"
+    },
+    {
+      "month": 3,
+      "rating": "peak"
+    },
+    {
+      "month": 4,
+      "rating": "good"
+    },
+    {
+      "month": 5,
+      "rating": "good"
+    },
+    {
+      "month": 6,
+      "rating": "shoulder"
+    },
+    {
+      "month": 7,
+      "rating": "shoulder"
+    },
+    {
+      "month": 8,
+      "rating": "shoulder"
+    },
+    {
+      "month": 9,
+      "rating": "good"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "peak"
+    },
+    {
+      "month": 12,
+      "rating": "peak"
+    }
+  ],
+  "summary": {
+    "es": "Estación de limpieza legendaria en el Índico africano donde mantas raya de arrecife y oceánicas comparten aguas ricas en plancton con tiburones ballena.",
+    "en": "Legendary Indian Ocean cleaning station where reef and oceanic manta rays glide over plankton-rich waters alongside passing whale sharks."
+  },
+  "headingDeg": 25,
+  "cameraPreset": {
+    "zoom": 4,
+    "pitch": 22,
+    "headingDeg": 25
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 20,
+      "depthM": 16.2
+    },
+    {
+      "distancePct": 40,
+      "depthM": 23
+    },
+    {
+      "distancePct": 65,
+      "depthM": 28
+    },
+    {
+      "distancePct": 85,
+      "depthM": 25.5
+    },
+    {
+      "distancePct": 100,
+      "depthM": 18
+    }
+  ],
+  "current": "moderate",
+  "entryTypes": [
+    "boat"
+  ],
+  "nearestChamberKm": 420,
+  "bestFor": [
+    "photographers",
+    "shark_seekers"
+  ],
+  "pros": {
+    "es": [
+      "Encuentros inolvidables con megafauna (mantas y tiburón ballena).",
+      "Playas vírgenes y ambiente relajado.",
+      "Ballenas jorobadas entre junio y octubre."
+    ],
+    "en": [
+      "Memorable megafauna encounters with mantas and whale sharks.",
+      "Unspoiled beaches and laid-back dive village vibe.",
+      "Humpback whales migrate past from June to October."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Cámara hiperbárica distante; buen seguro de buceo indispensable.",
+      "Visibilidad moderada (10–20 m) cuando abunda el plancton."
+    ],
+    "en": [
+      "Remote hyperbaric chamber; solid dive insurance essential.",
+      "Moderate visibility (10–20 m) during plankton blooms."
+    ]
+  },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Praia_do_Tofo_Moz_view_2008.jpg/1280px-Praia_do_Tofo_Moz_view_2008.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Manta Reef — vista real del destino",
+        "en": "Manta Reef — real destination highlight"
+      },
+      "alt": {
+        "es": "Manta Reef, Praia do Tofo, Inhambane (Mozambique)",
+        "en": "Manta Reef, Tofo Beach, Inhambane (Mozambique)"
+      },
+      "credit": "Wikimedia Commons · Tofo Beach",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Dharavandhoo_Thila_-_Manata_Black_Pearl.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Manta raya de arrecife",
+        "en": "Highlight: Reef manta ray"
+      },
+      "alt": {
+        "es": "Manta raya de arrecife — fauna y buceo en Manta Reef",
+        "en": "Reef manta ray — marine life & diving at Manta Reef"
+      },
+      "credit": "Wikimedia Commons · Reef manta ray",
+      "width": 1029,
+      "height": 683
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Similan_Dive_Center_-_great_whale_shark.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón ballena",
+        "en": "Highlight: Whale shark"
+      },
+      "alt": {
+        "es": "Tiburón ballena — fauna y buceo en Manta Reef",
+        "en": "Whale shark — marine life & diving at Manta Reef"
+      },
+      "credit": "Wikimedia Commons · Whale shark",
+      "width": 1000,
+      "height": 500
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — fauna y buceo en Manta Reef",
+        "en": "Coral reef — marine life & diving at Manta Reef"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "marineLifeDetailed": [
+    {
+      "id": "tofo-manta",
+      "name": {
+        "es": "Mantas raya y tiburón ballena",
+        "en": "Manta rays & whale sharks"
+      },
+      "category": "ray",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Inhambane (INH)",
+    "transferTime": {
+      "es": "Acceso coordinado con centros de buceo en Praia do Tofo, Inhambane.",
+      "en": "Access arranged through local dive centers in Tofo Beach, Inhambane."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de salida entre inmersiones.",
+      "en": "Surface interval aboard the boat or at the shore base between dives."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 90,
+      "max": 150,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y confirma equipo requerido según temperatura del agua.",
+      "en": "Book ahead in peak season and confirm thermal gear requirements for the water temperature."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Mozambique",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/mozambique/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Manta Reef (Praia do Tofo, Inhambane).",
+          "en": "Official directory of verified PADI dive centers operating trips to Manta Reef (Tofo Beach, Inhambane)."
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

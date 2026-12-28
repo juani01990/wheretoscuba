@@ -55,8 +55,9 @@ export function renderBathymetrySvg(
       ? `Perfil batimétrico con profundidad mínima ${depthM.min} m, media ${depthM.avg} m y máxima ${depthM.max} m`
       : `Bathymetry profile with min depth ${depthM.min} m, average ${depthM.avg} m, and max ${depthM.max} m`;
 
-  const surfaceText = locale === 'es' ? '0 m' : '0 m';
-  const avgText = locale === 'es' ? `avg ${depthM.avg}m` : `avg ${depthM.avg}m`;
+  const surfaceText = '0 m';
+  const avgText = locale === 'es' ? `Media ${depthM.avg} m` : `Avg ${depthM.avg} m`;
+  const maxText = locale === 'es' ? `Máx ${deepest.depthM} m` : `Max ${deepest.depthM} m`;
 
   return `<svg class="spot-bathy__svg" viewBox="0 0 ${width} ${height}" role="img" aria-label="${escapeAttr(ariaLabel)}">
     <defs>
@@ -90,6 +91,6 @@ export function renderBathymetrySvg(
 
     <!-- Deepest point highlight -->
     <circle cx="${deepest.x.toFixed(1)}" cy="${deepest.y.toFixed(1)}" r="4" fill="#e05a2b" stroke="#f3ecdc" stroke-width="1.5" />
-    <text x="${maxLabelX.toFixed(1)}" y="${maxLabelY.toFixed(1)}" text-anchor="${labelAnchor}" class="spot-bathy__peak">max ${deepest.depthM} m</text>
+    <text x="${maxLabelX.toFixed(1)}" y="${maxLabelY.toFixed(1)}" text-anchor="${labelAnchor}" class="spot-bathy__peak">${maxText}</text>
   </svg>`;
 }

@@ -113,5 +113,162 @@
       "distancePct": 100,
       "depthM": 21.6
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Landaa_Giraavaru_vue_du_ciel.JPG/1280px-Landaa_Giraavaru_vue_du_ciel.JPG",
+      "type": "underwater",
+      "caption": {
+        "es": "Maaya Thila — vista aérea de atolón en Maldivas",
+        "en": "Maaya Thila — aerial view of Maldives atoll"
+      },
+      "alt": {
+        "es": "Maaya Thila, Atolón Ari Norte (Maldivas)",
+        "en": "Maaya Thila, North Ari Atoll (Maldives)"
+      },
+      "credit": "Wikimedia Commons · Maldives"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/75/Spit_in_rasdhukuramathi_atoll_maldives.jpg/1280px-Spit_in_rasdhukuramathi_atoll_maldives.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Maaya Thila — vista real del destino",
+        "en": "Maaya Thila — real destination highlight"
+      },
+      "alt": {
+        "es": "Maaya Thila, Atolón Ari Norte (Maldivas)",
+        "en": "Maaya Thila, North Ari Atoll (Maldives)"
+      },
+      "credit": "Wikimedia Commons · Alif Alif Atoll"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Carcharhinus_amblyrhynchos_59687414.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón gris de arrecife",
+        "en": "Highlight: Grey reef shark"
+      },
+      "alt": {
+        "es": "Tiburón gris de arrecife — fauna y buceo en Maaya Thila",
+        "en": "Grey reef shark — marine life & diving at Maaya Thila"
+      },
+      "credit": "Wikimedia Commons · Grey reef shark",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Red_lionfish_near_Gilli_Banta_Island.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Pez león",
+        "en": "Highlight: Lionfish"
+      },
+      "alt": {
+        "es": "Pez león — fauna y buceo en Maaya Thila",
+        "en": "Lionfish — marine life & diving at Maaya Thila"
+      },
+      "credit": "Wikimedia Commons · Pterois",
+      "width": 1280,
+      "height": 960
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "beginners",
+    "shark_seekers",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Atolón Ari Norte (Maldivas) con profundidades entre 6 y 30 m.",
+      "Alta probabilidad de encuentros con fauna pelágica en temporada.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in North Ari Atoll (Maldives) spanning 6 to 30 m.",
+      "Strong odds of pelagic encounters during peak season.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 30 m): controlar bien consumo y tiempo de fondo.",
+      "Conviene confirmar visibilidad y estado del mar con el centro local antes de salir."
+    ],
+    "en": [
+      "Deep profile (up to 30 m): monitor air consumption and no-decompression limits.",
+      "Check local visibility and sea conditions with your dive shop before departure."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "trevally-school",
+      "name": {
+        "es": "Bancos de carángidos y barracudas",
+        "en": "Schooling trevally & barracuda"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "hunting-predators",
+      "name": {
+        "es": "Peces león, langostas y pulpos",
+        "en": "Lionfish, lobsters & octopuses"
+      },
+      "category": "macro",
+      "probability": "very_high"
+    },
+    {
+      "id": "reef-shark",
+      "name": {
+        "es": "Tiburón de arrecife",
+        "en": "Reef shark"
+      },
+      "category": "shark",
+      "probability": "high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Atolón Ari Norte.",
+      "en": "Boat departure arranged through local dive centers in North Ari Atoll."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Maldives",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/maldives/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Maaya Thila (Atolón Ari Norte).",
+          "en": "Official directory of verified PADI dive centers operating trips to Maaya Thila (North Ari Atoll)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

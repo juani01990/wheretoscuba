@@ -113,5 +113,160 @@
       "distancePct": 100,
       "depthM": 25.2
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ko_Surin.png/1280px-Ko_Surin.png",
+      "type": "underwater",
+      "caption": {
+        "es": "Richelieu Rock — vista real del destino",
+        "en": "Richelieu Rock — real destination highlight"
+      },
+      "alt": {
+        "es": "Richelieu Rock, Mar de Andamán, Surin (Tailandia)",
+        "en": "Richelieu Rock, Andaman Sea, Surin (Thailand)"
+      },
+      "credit": "Wikimedia Commons · Richelieu Rock"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Richelieu_Rock.jpg/1280px-Richelieu_Rock.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Richelieu Rock — vista real del destino",
+        "en": "Richelieu Rock — real destination highlight"
+      },
+      "alt": {
+        "es": "Richelieu Rock, Mar de Andamán, Surin (Tailandia)",
+        "en": "Richelieu Rock, Andaman Sea, Surin (Thailand)"
+      },
+      "credit": "Wikimedia Commons · Richelieu Rock"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Similan_Dive_Center_-_great_whale_shark.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón ballena",
+        "en": "Highlight: Whale shark"
+      },
+      "alt": {
+        "es": "Tiburón ballena — fauna y buceo en Richelieu Rock",
+        "en": "Whale shark — marine life & diving at Richelieu Rock"
+      },
+      "credit": "Wikimedia Commons · Whale shark",
+      "width": 1000,
+      "height": 500
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Gran_barracuda_%28Sphyraena_barracuda%29%2C_Yeda%2C_Arabia_Saudita%2C_2025-05-20%2C_DD_118.jpg/1280px-Gran_barracuda_%28Sphyraena_barracuda%29%2C_Yeda%2C_Arabia_Saudita%2C_2025-05-20%2C_DD_118.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Banco de barracudas",
+        "en": "Highlight: Great barracuda"
+      },
+      "alt": {
+        "es": "Banco de barracudas — fauna y buceo en Richelieu Rock",
+        "en": "Great barracuda — marine life & diving at Richelieu Rock"
+      },
+      "credit": "Wikimedia Commons · Great barracuda",
+      "width": 1280,
+      "height": 853
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "shark_seekers",
+    "macro_lovers",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Mar de Andamán, Surin (Tailandia) con profundidades entre 10 y 35 m.",
+      "Alta probabilidad de encuentros con fauna pelágica en temporada."
+    ],
+    "en": [
+      "Standout dive site in Andaman Sea, Surin (Thailand) spanning 10 to 35 m.",
+      "Strong odds of pelagic encounters during peak season."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 35 m): controlar bien consumo y tiempo de fondo.",
+      "Conviene confirmar visibilidad y estado del mar con el centro local antes de salir."
+    ],
+    "en": [
+      "Deep profile (up to 35 m): monitor air consumption and no-decompression limits.",
+      "Check local visibility and sea conditions with your dive shop before departure."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "trevally-school",
+      "name": {
+        "es": "Bancos de carángidos y barracudas",
+        "en": "Schooling trevally & barracuda"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "reef-shark",
+      "name": {
+        "es": "Tiburón de arrecife",
+        "en": "Reef shark"
+      },
+      "category": "shark",
+      "probability": "high"
+    },
+    {
+      "id": "pelagic-school",
+      "name": {
+        "es": "Bancos de barracudas y jureles",
+        "en": "Schooling barracuda & jacks"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Mar de Andamán, Surin.",
+      "en": "Boat departure arranged through local dive centers in Andaman Sea, Surin."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Thailand",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/thailand/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Richelieu Rock (Mar de Andamán, Surin).",
+          "en": "Official directory of verified PADI dive centers operating trips to Richelieu Rock (Andaman Sea, Surin)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

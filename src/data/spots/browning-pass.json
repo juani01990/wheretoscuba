@@ -113,5 +113,160 @@
       "distancePct": 100,
       "depthM": 26.4
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Port_Hardy.jpg/1280px-Port_Hardy.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Browning Pass — vista real del destino",
+        "en": "Browning Pass — real destination highlight"
+      },
+      "alt": {
+        "es": "Browning Pass, Isla de Vancouver, Columbia Británica (Canadá)",
+        "en": "Browning Pass, Vancouver Island, British Columbia (Canada)"
+      },
+      "credit": "Wikimedia Commons · Port Hardy"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9d/Hardydeer.JPG/1280px-Hardydeer.JPG",
+      "type": "underwater",
+      "caption": {
+        "es": "Browning Pass — vista real del destino",
+        "en": "Browning Pass — real destination highlight"
+      },
+      "alt": {
+        "es": "Browning Pass, Isla de Vancouver, Columbia Británica (Canadá)",
+        "en": "Browning Pass, Vancouver Island, British Columbia (Canada)"
+      },
+      "credit": "Wikimedia Commons · Port Hardy"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — inmersión en Browning Pass",
+        "en": "Coral reef — diving at Browning Pass"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/1280px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga carey",
+        "en": "Highlight: Hawksbill sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga carey — inmersión en Browning Pass",
+        "en": "Hawksbill sea turtle — diving at Browning Pass"
+      },
+      "credit": "Wikimedia Commons · Hawksbill sea turtle",
+      "width": 1280,
+      "height": 853
+    }
+  ],
+  "current": "moderate",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "drift_lovers",
+    "macro_lovers",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Isla de Vancouver, Columbia Británica (Canadá) con profundidades entre 10 y 30 m.",
+      "Paraíso de fotografía macro con especies crípticas poco habituales."
+    ],
+    "en": [
+      "Standout dive site in Vancouver Island, British Columbia (Canada) spanning 10 to 30 m.",
+      "Macro photography haven with rare cryptic species."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 30 m): controlar bien consumo y tiempo de fondo.",
+      "Posibles corrientes variables; recomendable llevar boya de superficie (SMB)."
+    ],
+    "en": [
+      "Deep profile (up to 30 m): monitor air consumption and no-decompression limits.",
+      "Variable currents possible; carrying a surface marker buoy (SMB) is recommended."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "eagle-ray",
+      "name": {
+        "es": "Raya águila en el azul",
+        "en": "Spotted eagle ray in the blue"
+      },
+      "category": "ray",
+      "probability": "seasonal"
+    },
+    {
+      "id": "gorgonian-life",
+      "name": {
+        "es": "Peces de pared entre gorgonias",
+        "en": "Wall fish among sea fans"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "fusiliers",
+      "name": {
+        "es": "Cardúmenes de fusileros y atunes",
+        "en": "Schools of fusiliers & tuna"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Isla de Vancouver, Columbia Británica.",
+      "en": "Boat departure arranged through local dive centers in Vancouver Island, British Columbia."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Canada",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/canada/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Browning Pass (Isla de Vancouver, Columbia Británica).",
+          "en": "Official directory of verified PADI dive centers operating trips to Browning Pass (Vancouver Island, British Columbia)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

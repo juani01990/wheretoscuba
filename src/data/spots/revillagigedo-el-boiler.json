@@ -112,5 +112,159 @@
       "distancePct": 100,
       "depthM": 27.4
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Declaratoria_Oficial_de_Patrimonio_Mundial_del_Archipi%C3%A9lago_de_Revillagigedo.jpg/1280px-Declaratoria_Oficial_de_Patrimonio_Mundial_del_Archipi%C3%A9lago_de_Revillagigedo.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "El Boiler — vista real del destino",
+        "en": "El Boiler — real destination highlight"
+      },
+      "alt": {
+        "es": "El Boiler, Archipiélago de Revillagigedo (México)",
+        "en": "El Boiler, Revillagigedo Archipelago (Mexico)"
+      },
+      "credit": "Wikimedia Commons · Revillagigedo Islands"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/San_Benedicto_Island.jpg/1280px-San_Benedicto_Island.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "El Boiler — vista real del destino",
+        "en": "El Boiler — real destination highlight"
+      },
+      "alt": {
+        "es": "El Boiler, Archipiélago de Revillagigedo (México)",
+        "en": "El Boiler, Revillagigedo Archipelago (Mexico)"
+      },
+      "credit": "Wikimedia Commons · Revillagigedo Islands"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Manta_birostris-Thailand4.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Manta raya oceánica gigante",
+        "en": "Highlight: Giant oceanic manta ray"
+      },
+      "alt": {
+        "es": "Manta raya oceánica gigante — fauna y buceo en El Boiler",
+        "en": "Giant oceanic manta ray — marine life & diving at El Boiler"
+      },
+      "credit": "Wikimedia Commons · Giant oceanic manta ray",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Scalloped_hammerhead_shark_%28Sphyrna_lewini%29_Costa_Rica_%28cropped%29.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón martillo festoneado",
+        "en": "Highlight: Scalloped hammerhead"
+      },
+      "alt": {
+        "es": "Tiburón martillo festoneado — fauna y buceo en El Boiler",
+        "en": "Scalloped hammerhead — marine life & diving at El Boiler"
+      },
+      "credit": "Wikimedia Commons · Scalloped hammerhead",
+      "width": 1280,
+      "height": 786
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "boat"
+  ],
+  "bestFor": [
+    "shark_seekers",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Archipiélago de Revillagigedo (México) con profundidades entre 12 y 38 m.",
+      "Alta probabilidad de encuentros con fauna pelágica en temporada."
+    ],
+    "en": [
+      "Standout dive site in Revillagigedo Archipelago (Mexico) spanning 12 to 38 m.",
+      "Strong odds of pelagic encounters during peak season."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 38 m): controlar bien consumo y tiempo de fondo.",
+      "Conviene confirmar visibilidad y estado del mar con el centro local antes de salir."
+    ],
+    "en": [
+      "Deep profile (up to 38 m): monitor air consumption and no-decompression limits.",
+      "Check local visibility and sea conditions with your dive shop before departure."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "reef-shark",
+      "name": {
+        "es": "Tiburón de arrecife",
+        "en": "Reef shark"
+      },
+      "category": "shark",
+      "probability": "high"
+    },
+    {
+      "id": "pelagic-school",
+      "name": {
+        "es": "Bancos de barracudas y jureles",
+        "en": "Schooling barracuda & jacks"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "trevally-school",
+      "name": {
+        "es": "Bancos de carángidos y barracudas",
+        "en": "Schooling trevally & barracuda"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Salida en embarcación desde centros locales en Archipiélago de Revillagigedo.",
+      "en": "Boat departure arranged through local dive centers in Revillagigedo Archipelago."
+    },
+    "typicalDiveDurationMin": 40,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — Mexico",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/mexico/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a El Boiler (Archipiélago de Revillagigedo).",
+          "en": "Official directory of verified PADI dive centers operating trips to El Boiler (Revillagigedo Archipelago)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }

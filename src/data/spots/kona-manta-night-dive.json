@@ -1,0 +1,256 @@
+{
+  "id": "kona-manta-night-dive",
+  "name": "Kona Manta Night Dive",
+  "country": {
+    "es": "Estados Unidos",
+    "en": "United States"
+  },
+  "region": {
+    "es": "Isla Grande, Hawái",
+    "en": "Big Island, Hawaii"
+  },
+  "coordinates": [
+    -156.0539,
+    19.7206
+  ],
+  "minCert": "open_water",
+  "depthM": {
+    "min": 8,
+    "avg": 12,
+    "max": 16
+  },
+  "types": [
+    "night",
+    "pelagic"
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "rating": "good"
+    },
+    {
+      "month": 2,
+      "rating": "good"
+    },
+    {
+      "month": 3,
+      "rating": "good"
+    },
+    {
+      "month": 4,
+      "rating": "peak"
+    },
+    {
+      "month": 5,
+      "rating": "peak"
+    },
+    {
+      "month": 6,
+      "rating": "peak"
+    },
+    {
+      "month": 7,
+      "rating": "peak"
+    },
+    {
+      "month": 8,
+      "rating": "peak"
+    },
+    {
+      "month": 9,
+      "rating": "peak"
+    },
+    {
+      "month": 10,
+      "rating": "peak"
+    },
+    {
+      "month": 11,
+      "rating": "good"
+    },
+    {
+      "month": 12,
+      "rating": "good"
+    }
+  ],
+  "summary": {
+    "es": "Una de las inmersiones nocturnas más célebres del planeta: potentes focos atraen plancton y decenas de mantas raya de arrecife ejecutan acrobacias a centímetros.",
+    "en": "One of the world’s most famous night dives: underwater lights attract plankton, drawing reef manta rays that barrel-roll inches above seated divers."
+  },
+  "headingDeg": 25,
+  "cameraPreset": {
+    "zoom": 4,
+    "pitch": 22,
+    "headingDeg": 25
+  },
+  "bathymetryProfile": [
+    {
+      "distancePct": 0,
+      "depthM": 0
+    },
+    {
+      "distancePct": 20,
+      "depthM": 7.2
+    },
+    {
+      "distancePct": 40,
+      "depthM": 12
+    },
+    {
+      "distancePct": 65,
+      "depthM": 16
+    },
+    {
+      "distancePct": 85,
+      "depthM": 14
+    },
+    {
+      "distancePct": 100,
+      "depthM": 8
+    }
+  ],
+  "current": "mild",
+  "entryTypes": [
+    "boat"
+  ],
+  "nearestChamberKm": 14,
+  "bestFor": [
+    "beginners",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Probabilidad muy alta de avistamiento durante todo el año.",
+      "Poca profundidad y fondo arenoso cómodo.",
+      "Espectáculo único para buceadores nocturnos."
+    ],
+    "en": [
+      "Very high year-round sighting odds.",
+      "Shallow sandy site suitable for Open Water divers.",
+      "Unforgettable underwater ballet with gentle filter-feeders."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Sitio muy concurrido con varios grupos rodeando las luces.",
+      "No está permitido tocar ni obstruir la trayectoria de las mantas."
+    ],
+    "en": [
+      "Busy site with several boats sharing the light circle.",
+      "Strict no-touch policy to protect the mantas."
+    ]
+  },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Kona_Mauka.jpg/1280px-Kona_Mauka.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Kona Manta Night Dive — vista real del destino",
+        "en": "Kona Manta Night Dive — real destination highlight"
+      },
+      "alt": {
+        "es": "Kona Manta Night Dive, Isla Grande, Hawái (Estados Unidos)",
+        "en": "Kona Manta Night Dive, Big Island, Hawaii (United States)"
+      },
+      "credit": "Wikimedia Commons · Kailua-Kona, Hawaii",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Entrevue_de_l%27expedition_de_M._Kotzebue_avec_le_roi_Tammeamea_dans_l%27ile_d%27Ovayhi%2C_Iles_Sandwich.jpg/1280px-Entrevue_de_l%27expedition_de_M._Kotzebue_avec_le_roi_Tammeamea_dans_l%27ile_d%27Ovayhi%2C_Iles_Sandwich.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Kona Manta Night Dive — vista real del destino",
+        "en": "Kona Manta Night Dive — real destination highlight"
+      },
+      "alt": {
+        "es": "Kona Manta Night Dive, Isla Grande, Hawái (Estados Unidos)",
+        "en": "Kona Manta Night Dive, Big Island, Hawaii (United States)"
+      },
+      "credit": "Wikimedia Commons · Kailua-Kona, Hawaii",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Dharavandhoo_Thila_-_Manata_Black_Pearl.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Manta raya de arrecife",
+        "en": "Highlight: Reef manta ray"
+      },
+      "alt": {
+        "es": "Manta raya de arrecife — fauna y buceo en Kona Manta Night Dive",
+        "en": "Reef manta ray — marine life & diving at Kona Manta Night Dive"
+      },
+      "credit": "Wikimedia Commons · Reef manta ray",
+      "width": 1029,
+      "height": 683
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Manta_birostris-Thailand4.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Manta raya oceánica gigante",
+        "en": "Highlight: Giant oceanic manta ray"
+      },
+      "alt": {
+        "es": "Manta raya oceánica gigante — fauna y buceo en Kona Manta Night Dive",
+        "en": "Giant oceanic manta ray — marine life & diving at Kona Manta Night Dive"
+      },
+      "credit": "Wikimedia Commons · Giant oceanic manta ray",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "marineLifeDetailed": [
+    {
+      "id": "kona-manta",
+      "name": {
+        "es": "Manta raya de arrecife",
+        "en": "Reef manta ray"
+      },
+      "category": "ray",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Kona (KOA)",
+    "transferTime": {
+      "es": "Acceso coordinado con centros de buceo en Isla Grande, Hawái.",
+      "en": "Access arranged through local dive centers in Big Island, Hawaii."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de salida entre inmersiones.",
+      "en": "Surface interval aboard the boat or at the shore base between dives."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 145,
+      "max": 220,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y confirma equipo requerido según temperatura del agua.",
+      "en": "Book ahead in peak season and confirm thermal gear requirements for the water temperature."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — United States",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/united-states/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Kona Manta Night Dive (Isla Grande, Hawái).",
+          "en": "Official directory of verified PADI dive centers operating trips to Kona Manta Night Dive (Big Island, Hawaii)."
+        },
+        "verifiedAt": "2026-12-28",
+        "isAffiliate": false
+      }
+    ]
+  }
+}

@@ -113,5 +113,212 @@
       "distancePct": 100,
       "depthM": 31.5
     }
+  ],
+  "current": "strong",
+  "entryTypes": [
+    "boat"
+  ],
+  "nearestChamberKm": 45,
+  "bestFor": [
+    "drift_lovers",
+    "shark_seekers",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Alta concentración de tiburones grises de arrecife, napoleones y bancos de barracudas en una sola inmersión.",
+      "Visibilidad habitualmente excelente (25–40 m) sobre la meseta coralina.",
+      "Uso de reef hook para observar la acción pelágica con comodidad."
+    ],
+    "en": [
+      "High concentration of gray reef sharks, Napoleon wrasse, and barracuda schools on a single dive.",
+      "Consistently strong visibility (25–40 m) over the coral plateau.",
+      "Reef-hook diving lets you watch the pelagic show comfortably."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Corrientes intensas y cambiantes: exige experiencia en deriva y dominio del reef hook.",
+      "Traslado en lancha de 45–60 min desde Koror.",
+      "Costo elevado de permisos de buceo de las Islas Rock."
+    ],
+    "en": [
+      "Strong, shifting currents require drift experience and reef-hook comfort.",
+      "45–60 min speedboat ride from Koror.",
+      "Rock Islands diving permits add to total trip costs."
+    ]
+  },
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Ngerukewid-2016-aerial-view-Luka-Peternel.jpg/1280px-Ngerukewid-2016-aerial-view-Luka-Peternel.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Blue Corner — vista real del destino",
+        "en": "Blue Corner — real destination highlight"
+      },
+      "alt": {
+        "es": "Blue Corner, Islas Rock (Palaos)",
+        "en": "Blue Corner, Rock Islands (Palau)"
+      },
+      "credit": "Wikimedia Commons · Rock Islands (Palau)"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Rock-Islands-Palau-1-2016-aerial-view-Luka-Peternel.jpg/1280px-Rock-Islands-Palau-1-2016-aerial-view-Luka-Peternel.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Blue Corner — vista real del destino",
+        "en": "Blue Corner — real destination highlight"
+      },
+      "alt": {
+        "es": "Blue Corner, Islas Rock (Palaos)",
+        "en": "Blue Corner, Rock Islands (Palau)"
+      },
+      "credit": "Wikimedia Commons · Rock Islands (Palau)"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Carcharhinus_amblyrhynchos_59687414.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tiburón gris de arrecife",
+        "en": "Highlight: Grey reef shark"
+      },
+      "alt": {
+        "es": "Tiburón gris de arrecife — fauna y buceo en Blue Corner",
+        "en": "Grey reef shark — marine life & diving at Blue Corner"
+      },
+      "credit": "Wikimedia Commons · Grey reef shark",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Gran_barracuda_%28Sphyraena_barracuda%29%2C_Yeda%2C_Arabia_Saudita%2C_2025-05-20%2C_DD_118.jpg/1280px-Gran_barracuda_%28Sphyraena_barracuda%29%2C_Yeda%2C_Arabia_Saudita%2C_2025-05-20%2C_DD_118.jpg",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Banco de barracudas",
+        "en": "Highlight: Great barracuda"
+      },
+      "alt": {
+        "es": "Banco de barracudas — fauna y buceo en Blue Corner",
+        "en": "Great barracuda — marine life & diving at Blue Corner"
+      },
+      "credit": "Wikimedia Commons · Great barracuda",
+      "width": 1280,
+      "height": 853
+    }
+  ],
+  "logistics": {
+    "nearestAirport": "Koror / Airai (ROR)",
+    "transferTime": {
+      "es": "45–60 min en lancha rápida desde Malakal Harbor",
+      "en": "45–60 min speedboat ride from Malakal Harbor"
+    },
+    "typicalDiveDurationMin": 45,
+    "surfaceIntervalNote": {
+      "es": "Descanso y almuerzo en las playas protegidas de las Islas Rock.",
+      "en": "Lunch and surface interval on sheltered beaches in the Rock Islands."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 180,
+      "max": 260,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones (permiso de las Islas Rock aparte).",
+        "en": "Indicative for a 2-tank trip (Rock Islands permit separate)."
+      }
+    },
+    "bookingTip": {
+      "es": "Los mejores avistamientos de corriente ocurren en luna nueva y llena.",
+      "en": "Peak pelagic action coincides with stronger tides around new and full moons."
+    },
+    "operators": [
+      {
+        "name": "Sam's Tours Palau",
+        "type": "dive_center",
+        "url": "https://www.samstours.com/",
+        "location": {
+          "es": "Malakal Harbor, Koror",
+          "en": "Malakal Harbor, Koror"
+        },
+        "description": {
+          "es": "Centro PADI 5-Star IDC multipremiado con flota propia, biólogos marinos y salidas diarias a Blue Corner.",
+          "en": "Multi-award-winning PADI 5-Star IDC center with custom boats, marine biologists, and daily Blue Corner trips."
+        },
+        "languages": [
+          "EN",
+          "JA",
+          "DE"
+        ],
+        "ratings": {
+          "google": {
+            "score": 4.6
+          },
+          "tripadvisor": {
+            "score": 4.5
+          }
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      },
+      {
+        "name": "Fish 'n Fins Palau",
+        "type": "dive_center",
+        "url": "https://www.fishnfins.com/",
+        "location": {
+          "es": "Koror, Palaos",
+          "en": "Koror, Palau"
+        },
+        "description": {
+          "es": "Pioneros en buceo en Palaos desde 1972; ofrecen nitrox gratuito, soporte técnico y liveaboard Ocean Hunter.",
+          "en": "Palau diving pioneers since 1972 offering free nitrox, tech support, and the Ocean Hunter liveaboard fleet."
+        },
+        "languages": [
+          "EN",
+          "DE",
+          "JA",
+          "ES"
+        ],
+        "ratings": {
+          "google": {
+            "score": 4.7
+          },
+          "tripadvisor": {
+            "score": 4.8
+          }
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "eagle-ray",
+      "name": {
+        "es": "Raya águila en el azul",
+        "en": "Spotted eagle ray in the blue"
+      },
+      "category": "ray",
+      "probability": "seasonal"
+    },
+    {
+      "id": "gorgonian-life",
+      "name": {
+        "es": "Peces de pared entre gorgonias",
+        "en": "Wall fish among sea fans"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "fusiliers",
+      "name": {
+        "es": "Cardúmenes de fusileros y atunes",
+        "en": "Schools of fusiliers & tuna"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
   ]
 }

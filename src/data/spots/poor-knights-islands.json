@@ -113,5 +113,162 @@
       "distancePct": 100,
       "depthM": 0
     }
-  ]
+  ],
+  "media": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Xeronema.jpg/1280px-Xeronema.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Poor Knights Islands — vista real del destino",
+        "en": "Poor Knights Islands — real destination highlight"
+      },
+      "alt": {
+        "es": "Poor Knights Islands, Northland, Tutukaka (Nueva Zelanda)",
+        "en": "Poor Knights Islands, Northland, Tutukaka (New Zealand)"
+      },
+      "credit": "Wikimedia Commons · Poor Knights Islands"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Bullershearwater.jpg/1280px-Bullershearwater.jpg",
+      "type": "underwater",
+      "caption": {
+        "es": "Poor Knights Islands — vista real del destino",
+        "en": "Poor Knights Islands — real destination highlight"
+      },
+      "alt": {
+        "es": "Poor Knights Islands, Northland, Tutukaka (Nueva Zelanda)",
+        "en": "Poor Knights Islands, Northland, Tutukaka (New Zealand)"
+      },
+      "credit": "Wikimedia Commons · Poor Knights Islands"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Arrecife de coral",
+        "en": "Highlight: Coral reef"
+      },
+      "alt": {
+        "es": "Arrecife de coral — fauna y buceo en Poor Knights Islands",
+        "en": "Coral reef — marine life & diving at Poor Knights Islands"
+      },
+      "credit": "Wikimedia Commons · Coral reef",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/1280px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+      "type": "wildlife",
+      "caption": {
+        "es": "Highlight: Tortuga carey",
+        "en": "Highlight: Hawksbill sea turtle"
+      },
+      "alt": {
+        "es": "Tortuga carey — inmersión en Poor Knights Islands",
+        "en": "Hawksbill sea turtle — diving at Poor Knights Islands"
+      },
+      "credit": "Wikimedia Commons · Hawksbill sea turtle",
+      "width": 1280,
+      "height": 853
+    }
+  ],
+  "current": "none",
+  "entryTypes": [
+    "walk"
+  ],
+  "bestFor": [
+    "beginners",
+    "macro_lovers",
+    "photographers"
+  ],
+  "pros": {
+    "es": [
+      "Escenario destacado en Northland, Tutukaka (Nueva Zelanda) con profundidades entre 8 y 30 m.",
+      "Paraíso de fotografía macro con especies crípticas poco habituales.",
+      "Amplia ventana de buena temporada durante gran parte del año."
+    ],
+    "en": [
+      "Standout dive site in Northland, Tutukaka (New Zealand) spanning 8 to 30 m.",
+      "Macro photography haven with rare cryptic species.",
+      "Generous good-season window across most of the year."
+    ]
+  },
+  "cons": {
+    "es": [
+      "Inmersión profunda (hasta 30 m): controlar bien consumo y tiempo de fondo.",
+      "Entorno bajo techo que exige buen control de flotabilidad y guía certificado."
+    ],
+    "en": [
+      "Deep profile (up to 30 m): monitor air consumption and no-decompression limits.",
+      "Overhead environment requiring careful buoyancy control and a certified guide."
+    ]
+  },
+  "marineLifeDetailed": [
+    {
+      "id": "cave-molly",
+      "name": {
+        "es": "Peces de agua dulce de caverna",
+        "en": "Freshwater cavern fish"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    },
+    {
+      "id": "eagle-ray",
+      "name": {
+        "es": "Raya águila en el azul",
+        "en": "Spotted eagle ray in the blue"
+      },
+      "category": "ray",
+      "probability": "seasonal"
+    },
+    {
+      "id": "gorgonian-life",
+      "name": {
+        "es": "Peces de pared entre gorgonias",
+        "en": "Wall fish among sea fans"
+      },
+      "category": "reef_fish",
+      "probability": "very_high"
+    }
+  ],
+  "logistics": {
+    "transferTime": {
+      "es": "Acceso terrestre sencillo desde la zona de Northland, Tutukaka.",
+      "en": "Straightforward overland access from the Northland, Tutukaka area."
+    },
+    "typicalDiveDurationMin": 50,
+    "surfaceIntervalNote": {
+      "es": "Descanso en embarcación o punto de entrada entre inmersiones según el operador.",
+      "en": "Surface interval aboard the boat or at the entry point depending on the operator."
+    }
+  },
+  "booking": {
+    "priceRangeUsd": {
+      "min": 95,
+      "max": 185,
+      "unit": "two_tank_trip",
+      "note": {
+        "es": "Orientativo para salida de 2 inmersiones con guía local (tasas aparte).",
+        "en": "Indicative for a guided 2-tank dive trip (park fees extra)."
+      }
+    },
+    "bookingTip": {
+      "es": "Reserva con antelación en temporada pico y consulta si se requiere equipo técnico o permisos de parque.",
+      "en": "Book ahead during peak season and check whether park permits or specialized gear are required."
+    },
+    "operators": [
+      {
+        "name": "PADI Dive Shop Locator — New Zealand",
+        "type": "marketplace",
+        "url": "https://www.padi.com/dive-shops/new-zealand/",
+        "description": {
+          "es": "Directorio oficial de centros PADI verificados para coordinar salidas a Poor Knights Islands (Northland, Tutukaka).",
+          "en": "Official directory of verified PADI dive centers operating trips to Poor Knights Islands (Northland, Tutukaka)."
+        },
+        "verifiedAt": "2026-12-25",
+        "isAffiliate": false
+      }
+    ]
+  }
 }
